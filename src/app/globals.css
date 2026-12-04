@@ -1,0 +1,170 @@
+@import "tailwindcss";
+@import "../vendor/scrollcraft/scrollcraft.css" layer(base);
+
+/* =============================================================================
+   GARTS Africa design system
+   -----------------------------------------------------------------------------
+   Direction: Editorial Intelligence (A) + Spatial Intelligence (B), with warmth
+   from African Innovation (C). Paper ground, forest and midnight grounds for
+   contrast chapters, one amber accent per ground. GARTS blue (from the globe
+   mark) is kept as the data colour for maps and charts so the brand stays
+   recognisable.
+
+   Two families: Instrument Serif for editorial display, Manrope for everything
+   else. Mono only for genuine data (coordinates, indices, figures).
+   ========================================================================== */
+
+:root {
+  /* palette ------------------------------------------------------------- */
+  --g-paper: #f5f3ec;        /* warm white canvas */
+  --g-paper-2: #ebe8dd;      /* sunken paper */
+  --g-sand: #dcd3bd;
+  --g-sage: #a9b8a3;
+  --g-slate: #4c5a63;
+  --g-forest: #123628;       /* primary */
+  --g-forest-2: #1b4a37;
+  --g-forest-ink: #0c241b;
+  --g-midnight: #0d1c2e;     /* secondary */
+  --g-midnight-2: #15283f;
+  --g-amber: #f0a530;        /* the one accent */
+  --g-amber-deep: #9a5a00;   /* accent stop for text on paper (AA) */
+  --g-blue: #085196;         /* GARTS globe blue: data colour */
+  --g-blue-bright: #5aa2e6;  /* data colour on dark grounds */
+  --g-ink: #13201a;          /* near-black, forest tinted */
+  --g-ink-soft: #4b5750;
+
+  /* scrollcraft roles (paper ground by default) -------------------------- */
+  --sc-canvas: var(--g-paper);
+  --sc-surface: #fbfaf6;
+  --sc-ink: var(--g-ink);
+  --sc-ink-soft: var(--g-ink-soft);
+  --sc-accent: var(--g-amber);
+  --sc-accent-ink: var(--g-forest-ink);
+  --sc-shadow-color: 150 30% 12%;
+
+  --sc-font-display: var(--font-serif), "Iowan Old Style", Georgia, serif;
+  --sc-font-text: var(--font-sans), system-ui, sans-serif;
+  --sc-font-mono: var(--font-mono), ui-monospace, monospace;
+
+  --sc-maxw: 88rem;
+  --sc-r-sm: 4px;
+  --sc-r-md: 8px;
+  --sc-r-lg: 14px;
+
+  --header-h: 4.5rem;
+}
+
+/* Tailwind theme bridge --------------------------------------------------- */
+@theme inline {
+  --color-paper: var(--g-paper);
+  --color-paper-2: var(--g-paper-2);
+  --color-sand: var(--g-sand);
+  --color-sage: var(--g-sage);
+  --color-slate: var(--g-slate);
+  --color-forest: var(--g-forest);
+  --color-forest-2: var(--g-forest-2);
+  --color-midnight: var(--g-midnight);
+  --color-midnight-2: var(--g-midnight-2);
+  --color-amber: var(--g-amber);
+  --color-amber-deep: var(--g-amber-deep);
+  --color-garts-blue: var(--g-blue);
+  --color-ink: var(--sc-ink);
+  --color-ink-soft: var(--sc-ink-soft);
+  --color-canvas: var(--sc-canvas);
+  --color-surface: var(--sc-surface);
+  --color-accent: var(--sc-accent);
+  --color-accent-ink: var(--sc-accent-ink);
+  --color-accent-text: var(--accent-text);
+  --color-data: var(--data);
+  --color-hairline: var(--sc-hairline);
+  --color-hairline-strong: var(--sc-hairline-strong);
+
+  --font-serif: var(--sc-font-display);
+  --font-sans: var(--sc-font-text);
+  --font-mono: var(--sc-font-mono);
+
+  --text-t-xs: var(--sc-t-xs);
+  --text-t-sm: var(--sc-t-sm);
+  --text-t-base: var(--sc-t-base);
+  --text-t-lg: var(--sc-t-lg);
+  --text-t-xl: var(--sc-t-xl);
+  --text-t-2xl: var(--sc-t-2xl);
+  --text-t-3xl: var(--sc-t-3xl);
+  --text-t-4xl: var(--sc-t-4xl);
+
+  --spacing-gutter: var(--sc-gutter);
+  --spacing-section: var(--sc-section);
+  --spacing-header: var(--header-h);
+  --max-width-site: var(--sc-maxw);
+  --max-width-measure: var(--sc-measure);
+
+  --radius-sm: var(--sc-r-sm);
+  --radius-md: var(--sc-r-md);
+  --radius-lg: var(--sc-r-lg);
+
+  --shadow-e1: var(--sc-e1);
+  --shadow-e2: var(--sc-e2);
+  --shadow-e3: var(--sc-e3);
+
+  --ease-out-expo: var(--sc-ease-out);
+}
+
+@layer components {
+/* Ground families. Restate `color` with the token (taste.md: inherited colour
+   is computed on body, so redefining the token alone does not re-ink text). */
+.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfaf6; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber-deep); --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #46524b; --accent-text: var(--g-amber-deep); --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-forest { --sc-canvas: var(--g-forest); --sc-surface: var(--g-forest-2); --sc-ink: #f1efe6; --sc-ink-soft: #b9c7bc; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --sc-shadow-color: 150 45% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-midnight { --sc-canvas: var(--g-midnight); --sc-surface: var(--g-midnight-2); --sc-ink: #eef1f4; --sc-ink-soft: #a9b6c4; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-midnight); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --sc-shadow-color: 215 50% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
+
+:root { --accent-text: var(--g-amber-deep); --data: var(--g-blue); }
+
+/* Base ----------------------------------------------------------------- */
+html { scroll-padding-top: calc(var(--header-h) + 1rem); }
+body { background: var(--sc-canvas); color: var(--sc-ink); }
+
+/* Without JS, flow reveals must never hide content. The inline head script
+   adds `.js` before first paint. */
+html:not(.js) [data-sc-in],
+html:not(.js) [data-sc-stagger] > * { opacity: 1; transform: none; }
+html:not(.js) [data-sc-cue] { opacity: 1; }
+
+/* Instrument Serif has a single weight: keep it at 400 and never synthesise. */
+.sc-display, .font-serif { font-weight: 400; font-synthesis: none; }
+.sc-display em, .font-serif em { font-style: italic; }
+
+/* Light text on dark grounds needs compensation (taste.md). */
+:is(.ground-forest, .ground-midnight) { letter-spacing: 0.002em; }
+:is(.ground-forest, .ground-midnight) .sc-body { line-height: 1.68; }
+
+/* Prose for long-form pages (case studies, insights). */
+.prose-garts { max-width: var(--sc-measure); font-size: var(--sc-t-base); line-height: var(--sc-leading-body); color: var(--sc-ink); text-wrap: pretty; }
+.prose-garts > * + * { margin-top: 1.1em; }
+.prose-garts h2 { font-family: var(--sc-font-display); font-size: var(--sc-t-xl); line-height: 1.1; letter-spacing: var(--sc-track-snug); margin-top: 2.2em; }
+.prose-garts h3 { font-weight: 650; font-size: var(--sc-t-lg); margin-top: 1.8em; }
+.prose-garts ul { list-style: none; padding: 0; }
+.prose-garts ul > li { position: relative; padding-left: 1.4em; }
+.prose-garts ul > li::before { content: ""; position: absolute; left: 0; top: 0.72em; width: 0.6em; height: 1px; background: currentColor; opacity: 0.55; }
+.prose-garts a { color: var(--accent-text); text-decoration: underline; }
+
+/* Interactive states shared by every pressable thing. */
+.pressable { transition: transform var(--sc-d-fast) var(--sc-ease-out), background-color var(--sc-d-fast) var(--sc-ease-out), color var(--sc-d-fast) var(--sc-ease-out), border-color var(--sc-d-fast) var(--sc-ease-out); }
+.pressable:active { transform: translateY(1px) scale(0.985); }
+.pressable:disabled, .pressable[aria-disabled="true"] { opacity: 0.5; cursor: not-allowed; }
+
+/* Hairline link underline that grows on hover (fine pointers only). */
+.link-line { background-image: linear-gradient(currentColor, currentColor); background-size: 0% 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size var(--sc-d-base) var(--sc-ease-out); }
+@media (hover: hover) and (pointer: fine) { .link-line:hover { background-size: 100% 1px; } }
+.link-line:focus-visible { background-size: 100% 1px; }
+
+/* Topographic line work used as the recurring spatial identity. */
+.contours { color: currentColor; pointer-events: none; }
+.contours path { fill: none; stroke: currentColor; vector-effect: non-scaling-stroke; }
+
+/* Visually hidden but available to assistive tech. */
+.sr-only-focusable:not(:focus):not(:focus-within) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pressable, .link-line { transition-duration: 1ms; }
+}
+}

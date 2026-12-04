@@ -1,0 +1,2938 @@
+[
+  {
+    "slug": "surp-ii-iycf-kap-final-evaluation",
+    "legacySlug": "af-2-iycf-kap-final-evaluation",
+    "sourceUrl": "https://gartsafrica.com/projects/af-2-iycf-kap-final-evaluation/",
+    "title": "IYCF Knowledge, Attitudes and Practices Final Evaluation, Somalia Urban Resilience Project II",
+    "summary": "Final KAP evaluation of infant and young child feeding, health, nutrition and hygiene practices under the World Bank-funded SURP-II (AF2) in Mogadishu, Baidoa and Garowe.",
+    "client": null,
+    "funder": "World Bank, Federal Government of Somalia",
+    "partners": [
+      "BRCIS consortium",
+      "International Organization for Migration (IOM)"
+    ],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Mogadishu District",
+      "Baidoa District",
+      "Garowe District"
+    ],
+    "year": "2025",
+    "duration": "45 days (September to November 2025)",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "gender",
+      "health",
+      "infant-and-young-child-feeding",
+      "nutrition",
+      "wash"
+    ],
+    "challenge": [
+      "Through the Somalia Urban Resilience Project Phase II (SURP-II), the World Bank supports the Federal Government of Somalia and the Federal Member States of Puntland and South West State, as well as the Banadir Regional Administration, to strengthen local government service delivery and widen access to urban infrastructure and services. The project includes a Contingent Emergency Response Component (CERC), with IOM leading implementation of CERC activities.",
+      "The AF2 project responds to urgent urban health needs in post-conflict settings, aiming to build resilience by promoting optimal health practices and a supportive environment across diverse communities. The evaluation set out to document change in knowledge, attitudes and practices on health, nutrition and hygiene among communities in Mogadishu, Baidoa and Garowe."
+    ],
+    "approach": [
+      "Enumerators visited the locations where internally displaced people (IDPs) and host community members were based and administered individual surveys using KoBo Collect on mobile devices. The team also ran focus group discussions and key informant interviews with stakeholders mapped during the inception phase.",
+      "Quantitative analysis produced descriptive statistics (frequencies, proportions and averages) for each question. Qualitative data was thematically coded against the research questions and used to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "A draft report was shared with the project team for comment and additional information, then refined into the final evaluation report."
+    ],
+    "methods": [
+      "Household and individual KAP survey (KoBo Collect)",
+      "Focus group discussions",
+      "Key informant interviews",
+      "Descriptive statistics",
+      "Thematic coding of qualitative data"
+    ],
+    "deliverables": [
+      "Draft evaluation report",
+      "Final evaluation report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Districts covered",
+        "value": "3"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 35,000"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "dmdp-ii-banana-value-chain-baseline",
+    "legacySlug": "baseline_survey_dmdp_programme",
+    "sourceUrl": "https://gartsafrica.com/projects/baseline_survey_dmdp_programme/",
+    "title": "Baseline Survey for the DMDP II Greening of the Banana Value Chain Project",
+    "summary": "Baseline survey for the Danida-funded DMDP II project, which supports banana farmers in Taveta Sub-county to adopt green, environment-friendly technologies and practices.",
+    "client": null,
+    "funder": "Ministry of Foreign Affairs of Denmark (Danida)",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Taveta Sub-county",
+      "Taita Taveta County"
+    ],
+    "year": "2022",
+    "duration": "30 days (July to August 2022)",
+    "type": "baseline",
+    "sectors": [
+      "agriculture-food-systems",
+      "climate-environment"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "enterprise"
+    ],
+    "challenge": [
+      "The Danida Market Development Partnership (DMDP) II project, \"Greening of the Banana Value Chain\", runs for five years (1 July 2020 to 30 June 2025) in Taveta Sub-county, Kenya. It builds on DMDP I by supporting farmers to adopt green technologies and environment-friendly practices, including demonstration farms that model how these technologies can be integrated into banana orchards.",
+      "The programme needed a baseline to benchmark its indicators at the start of implementation."
+    ],
+    "approach": [
+      "GARTS refined the survey tools, built the mobile survey tools, supported data collection, and led data analysis and report development.",
+      "Before analysis, the team ran cross-tabulations of related variables to check consistency and the internal logic of responses, correcting errors. Descriptive statistics (frequencies, proportions and averages) were generated for each indicator.",
+      "Qualitative data from focus group discussions and key informant interviews was thematically coded: passages linked by a common idea were indexed into categories to build a framework of themes, focusing on the aspects most relevant to the assessment questions and objectives."
+    ],
+    "outcome": [
+      "The baseline report established reference values for the programme's indicators against which DMDP II progress can be measured."
+    ],
+    "methods": [
+      "Mobile household survey",
+      "Focus group discussions",
+      "Key informant interviews",
+      "Cross-tabulation and consistency checks",
+      "Descriptive statistics",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Refined survey tools",
+      "Mobile survey tools",
+      "Baseline survey report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "30"
+      },
+      {
+        "label": "Programme period",
+        "value": "July 2020 to June 2025"
+      },
+      {
+        "label": "Contract value",
+        "value": "KES 2,800,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2022_10_IMG_20220726_134114_265.jpg",
+        "alt": "A heavy bunch of green bananas hanging from a banana plant in a mulched orchard"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "butere-wash-endline-evaluation",
+    "legacySlug": "butere_evaluation_wash_kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/butere_evaluation_wash_kenya/",
+    "title": "Butere WASH Program Area (WPA) Endline Evaluation",
+    "summary": "End-of-programme evaluation of an integrated WASH and community mobilisation programme in households, schools, churches and health facilities across Butere Sub-County, Kakamega.",
+    "client": "LWSC",
+    "funder": "Living Water International",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Butere Sub-County",
+      "Kakamega County"
+    ],
+    "year": null,
+    "duration": "60 days",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "gis-climate"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "health"
+    ],
+    "challenge": [
+      "LWSC implemented the Butere WASH Program Area (WPA) between 2013 and 2021 with funding from Living Water International, working in households, schools, churches and health facilities in Butere Sub-County, Kakamega County. A 2012 baseline benchmarked indicators in three thematic areas: access to safe, clean water; adoption of good sanitation and hygiene behaviours; and community mobilisation through gospel proclamation.",
+      "Originally designed to run for five years (2013 to 2017), the programme was extended for a further four years (2017 to 2021) following a 2017 mid-term review. It integrated WASH with community mobilisation and gospel proclamation (CM and GP) interventions across schools, churches, health facilities and the wider community.",
+      "LWSC commissioned the endline to assess the programme's relevance, effectiveness, efficiency, impact and sustainability; draw out lessons and good practice; measure knowledge, attitudes and practices on Christian witness, water, sanitation and hygiene; and lay the foundations for an adaptable WPA exit guide to inform the phase-out of future WPAs."
+    ],
+    "approach": [
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria (relevance, effectiveness, efficiency, impact, coherence and sustainability). A desk study and document review informed the survey tools and kept evaluation questions aligned with the programme's objectives, outputs, outcomes and earlier assessments. This was followed by semi-structured interviews, focus group discussions and key informant interviews.",
+      "Enumerators were recruited and trained, and translations were agreed jointly so questions were asked consistently. Role-play pre-testing checked the tools for consistency and flow before final revisions. Data collection ran for 20 days.",
+      "Data was cleaned to remove improbable or impossible responses, outliers and inconsistencies. Descriptive statistics were generated for each question, and qualitative themes were coded and used to triangulate the quantitative findings. WPA data was also mapped across the sub-county."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team, and their comments were incorporated into the final evaluation report. An interactive map of the Butere WPA was published alongside the evaluation."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Household KAP survey",
+      "Semi-structured interviews",
+      "Focus group discussions",
+      "Key informant interviews",
+      "OECD-DAC evaluation criteria",
+      "Mapping of WPA data"
+    ],
+    "deliverables": [
+      "Survey tools",
+      "Final evaluation report",
+      "Interactive programme map"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "60"
+      },
+      {
+        "label": "Field data collection",
+        "value": "20 days"
+      },
+      {
+        "label": "Programme period evaluated",
+        "value": "2013 to 2021"
+      },
+      {
+        "label": "Contract value",
+        "value": "KES 3,500,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2021_08_IMG-20210719-WA0003.jpg",
+        "alt": "Two girls and an older woman at a hand-pump borehole outside a rural primary school, filling yellow and orange water containers"
+      },
+      {
+        "file": "2021_08_LWSC-Butere-Map.png",
+        "alt": "Map of Butere Sub-County outlined in red on satellite imagery, with clusters of blue markers and icons for water points, schools and health facilities"
+      }
+    ],
+    "caseStudyStrength": "full",
+    "featuredCandidate": true,
+    "featured": true
+  },
+  {
+    "slug": "unhcr-refugee-education-tpm-puntland",
+    "legacySlug": "education_refugees_tpm_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/education_refugees_tpm_somalia/",
+    "title": "Third-Party Monitoring of Education Support to Refugees and Asylum Seekers, Puntland",
+    "summary": "Third-party monitoring of a UNHCR project providing education assistance to refugee and asylum-seeker children in Bossaso, Qardho, Galkacyo and Garowe districts.",
+    "client": null,
+    "funder": "UNHCR",
+    "partners": [],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Bossaso District",
+      "Qardho District",
+      "Galkacyo District",
+      "Garowe District"
+    ],
+    "year": "2020",
+    "duration": "20 days (October 2020)",
+    "type": "third-party-monitoring",
+    "sectors": [
+      "education-social-development",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "enterprise"
+    ],
+    "challenge": [
+      "The project addressed the education needs of primary and secondary school-aged refugee and asylum-seeker children, ensuring access to equitable, quality basic education before and during the COVID-19 pandemic. It also strengthened the capacity and coordination of Puntland's Ministry of Education and Higher Education (MOE&HE) to integrate refugee and asylum-seeker education data into the ministry's management information system (MIS)."
+    ],
+    "approach": [
+      "The monitoring used quantitative methods with primary and secondary data. Beneficiaries were interviewed remotely by phone using a structured questionnaire captured in KoBo Collect, targeting household heads, spouses or another knowledgeable adult. Respondents were drawn by systematic random sampling from the beneficiary master list so the sample was statistically representative.",
+      "Enumerators were trained on methodology, interview technique and ethics, and informed consent was obtained from every respondent, with privacy and confidentiality protected. Mobile data capture removed manual data entry and reduced errors.",
+      "A GARTS consultant led data analysis and report development: descriptive statistics and cross-tabulations by respondent group, triangulated with programme records such as payment sheets and beneficiary lists, and presented in tables and charts."
+    ],
+    "outcome": [
+      "A third-party monitoring report for the project's monitoring activities."
+    ],
+    "methods": [
+      "Remote phone survey (KoBo Collect)",
+      "Systematic random sampling from beneficiary master list",
+      "Document review",
+      "Descriptive statistics and cross-tabulation"
+    ],
+    "deliverables": [
+      "Third-party monitoring report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "20"
+      },
+      {
+        "label": "Districts covered",
+        "value": "4"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 28,000"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "thin",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "unhcr-education-shelter-tpm-baidoa",
+    "legacySlug": "education_shelter_tpm_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/education_shelter_tpm_somalia/",
+    "title": "Third-Party Monitoring of Education and Shelter Support, Baidoa",
+    "summary": "Third-party monitoring of a UNHCR project supporting durable solutions for returnees, IDPs and host communities in Baidoa through access to education and permanent shelter.",
+    "client": null,
+    "funder": "UNHCR",
+    "partners": [],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Baidoa District"
+    ],
+    "year": "2020",
+    "duration": "25 days (October 2020)",
+    "type": "third-party-monitoring",
+    "sectors": [
+      "governance-humanitarian",
+      "education-social-development"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "enterprise"
+    ],
+    "challenge": [
+      "The project sought durable solutions for returnees, internally displaced people and vulnerable host communities by providing access to basic services, including education and permanent shelter, for displacement-affected communities in Baidoa."
+    ],
+    "approach": [
+      "The monitoring used quantitative methods with primary and secondary data. Beneficiaries were interviewed remotely by phone using a structured questionnaire captured in KoBo Collect, targeting household heads, spouses or another knowledgeable adult. Respondents were selected by systematic random sampling from the beneficiary master list to give a statistically representative sample.",
+      "Enumerators were trained on methodology, interview technique and ethics; informed consent was obtained from all respondents and their privacy and confidentiality protected.",
+      "A GARTS consultant led data analysis and report development, using descriptive statistics and cross-tabulations by respondent group, triangulated with programme documents and beneficiary lists and presented in tables and charts."
+    ],
+    "outcome": [
+      "A third-party monitoring report for the project's monitoring activities."
+    ],
+    "methods": [
+      "Remote phone survey (KoBo Collect)",
+      "Systematic random sampling from beneficiary master list",
+      "Document review",
+      "Descriptive statistics and cross-tabulation"
+    ],
+    "deliverables": [
+      "Third-party monitoring report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "25"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 35,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2017_10_IMG-20170929-WA0002.jpg",
+        "alt": "A woman fills yellow jerrycans at a water tank on dry, rocky ground, with makeshift shelters of a displacement settlement behind her"
+      }
+    ],
+    "caseStudyStrength": "thin",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "lisha-kwa-maarifa-school-feeding-midterm-evaluation",
+    "legacySlug": "evaluation-of-school-feeding-program-in-kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation-of-school-feeding-program-in-kenya/",
+    "title": "Mid-Term Evaluation of the Lisha Kwa Maarifa School Feeding Programme",
+    "summary": "Mid-term nutritional, cognitive and school-performance evaluation of a homegrown school feeding programme in Migori, Homa Bay and Nyamira counties, compared against 2022 data.",
+    "client": "Rise Against Hunger International and Rural Family Hope Foundation, Kenya",
+    "funder": null,
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Migori County",
+      "Homa Bay County",
+      "Nyamira County"
+    ],
+    "year": "2025",
+    "duration": "55 days (May to June 2025)",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition",
+      "education-social-development",
+      "agriculture-food-systems"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "education",
+      "nutrition",
+      "wash"
+    ],
+    "challenge": [
+      "Lisha Kwa Maarifa (LKM) is a homegrown school feeding programme: it sources locally available food from smallholder farmers to stimulate rural economic development, with school gardens and strong community partnerships at the heart of its sustainability strategy.",
+      "The mid-term evaluation was a key milestone for assessing progress towards the programme's objectives, identifying challenges and guiding adaptations, so that the programme strengthens its contribution to child nutrition, education and rural livelihoods."
+    ],
+    "approach": [
+      "The 2025 survey covered pupils' diets; anthropometry (height, weight and age); school performance (academic scores and ranking); farmers' socio-economic data (income, acreage and production volumes); pupils' cognitive performance (memory, problem solving and decision-making); enrolment; water access and availability; school kitchen gardens; and hygiene promotion and health education. Results were compared with earlier data from 2022.",
+      "The mixed-methods design drew on Kenya Ministry of Education school feeding policies and guidelines and UNICEF JMP guidance and questionnaires for WASH in Schools. A desk study and document review shaped the tools and aligned the questions with LKM's thematic areas. In each school, the team interviewed the head teacher or principal (or, if unavailable, the deputy or teacher on duty) during school hours.",
+      "Questionnaires were programmed in KoBo Toolbox and deployed to devices via KoBo Collect, allowing offline entry with nightly uploads. Research assistants were trained through detailed questionnaire review and mock sessions, and the tools were pre-tested and revised before fieldwork. Field supervisors and the consultant oversaw data collection, with daily synchronisation, daily progress summaries against sample targets, and quality issues fed back before the next day's work."
+    ],
+    "outcome": [
+      "After cleaning for improbable, impossible and inconsistent responses, the data was analysed with descriptive statistics. Key findings were presented to the project team and their feedback incorporated into the final evaluation report."
+    ],
+    "methods": [
+      "School survey with head teacher interviews",
+      "Pupil anthropometric measurement",
+      "Pupil cognitive assessment",
+      "Farmer socio-economic survey",
+      "WASH in Schools assessment (UNICEF JMP)",
+      "KoBo Toolbox and KoBo Collect",
+      "Desk study and document review"
+    ],
+    "deliverables": [
+      "Survey tools and mobile forms",
+      "Daily field progress summaries",
+      "Final mid-term evaluation report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "55"
+      },
+      {
+        "label": "Counties covered",
+        "value": "3"
+      },
+      {
+        "label": "Comparison baseline",
+        "value": "2022"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 38,500"
+      }
+    ],
+    "images": [
+      {
+        "file": "2025_05_WhatsApp-Image-2025-06-05-at-21.45.24.jpeg",
+        "alt": "Cooks in white aprons serve a mixed bean and maize meal from buckets to pupils queuing at a primary school"
+      },
+      {
+        "file": "2025_09_LKM-MTE-56-scaled.jpeg",
+        "alt": "Research assistants in hi-vis vests stand with school staff on the steps of Nyansiongo D.E.B Primary and Junior School"
+      },
+      {
+        "file": "2025_09_LKM-MTE-61.jpeg",
+        "alt": "Three research assistants in vests marked Research Assistant walk through a maize field on a farm visit"
+      },
+      {
+        "file": "2025_09_LKM-MTE-51.jpeg",
+        "alt": "Research assistants gather under a tree in a maize field, one entering data on a mobile phone"
+      }
+    ],
+    "caseStudyStrength": "full",
+    "featuredCandidate": true,
+    "featured": true
+  },
+  {
+    "slug": "digital-competence-creative-industries-final-evaluation",
+    "legacySlug": "evaluation_creatives_industry_kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_creatives_industry_kenya/",
+    "title": "Final Evaluation of the Digital Competence and Creative Industries Project, Eastlands",
+    "summary": "End-term evaluation of a two-phase digital competency and creative industries training project for young people in the informal settlements of Eastlands, Nairobi.",
+    "client": null,
+    "funder": "Ministry of Foreign Affairs of Estonia",
+    "partners": [
+      "FCA (Finn Church Aid)",
+      "NGO Mondo"
+    ],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Eastlands, Nairobi"
+    ],
+    "year": "2023",
+    "duration": "30 days (March to April 2023)",
+    "type": "evaluation",
+    "sectors": [
+      "education-social-development",
+      "enterprise-private-sector"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "education",
+      "gender"
+    ],
+    "challenge": [
+      "Implemented by FCA in partnership with NGO Mondo from 1 September 2021 to 31 March 2023, the project aimed to strengthen Kenya's human capital in the creative industries and give targeted individuals a reliable, sustainable source of income. It did this through two-phase training: digital competency training by NGO Mondo, followed by creative industry training by FCA.",
+      "The evaluation assessed the project's performance against its objectives and the level of success in activities, outputs, outcomes and any impacts among both targeted and non-targeted participants."
+    ],
+    "approach": [
+      "GARTS designed the evaluation approach and methodology, including the survey and mobile survey tools, and led data collection, analysis and reporting. The mixed-methods design applied the OECD-DAC criteria (relevance, effectiveness, efficiency, impact, coherence and sustainability) and additionally assessed scalability for future programming.",
+      "A desk study and document review informed the tools, followed by semi-structured interviews, focus group discussions and key informant interviews. Enumerators were recruited from the Eastlands informal settlements, trained, and agreed translations jointly; role-play pre-testing refined the tools. Data collection took six days.",
+      "Data was cleaned for outliers and inconsistencies, analysed with descriptive statistics, and qualitative themes were coded to triangulate the quantitative results."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team and their comments incorporated into the final evaluation report, including an assessment of the project's potential to scale."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Mobile participant survey",
+      "Semi-structured interviews",
+      "Focus group discussions",
+      "Key informant interviews",
+      "OECD-DAC criteria plus scalability"
+    ],
+    "deliverables": [
+      "Evaluation design and methodology",
+      "Survey and mobile survey tools",
+      "Final evaluation report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "30"
+      },
+      {
+        "label": "Field data collection",
+        "value": "6 days"
+      },
+      {
+        "label": "Project period evaluated",
+        "value": "September 2021 to March 2023"
+      },
+      {
+        "label": "Contract value",
+        "value": "KES 2,400,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2023_04_dcp-jp.jpg",
+        "alt": "Future Working Skills project flyer with FCA, Estonia Development Cooperation and Mondo logos, advertising digital competences and creative industries training in Jericho, beside a photo of young trainees at laptops"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "dipak-final-evaluation-kerio-valley",
+    "legacySlug": "evaluation_dipak_kerio_valley",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_dipak_kerio_valley/",
+    "title": "Final Evaluation of the Development and Inclusive Peace for All in Kenya (DIPAK) Project",
+    "summary": "Final evaluation of FCA Kenya's DIPAK project, which integrated livelihood support into peacebuilding across Baringo, Elgeyo Marakwet and West Pokot counties in the Kerio Valley.",
+    "client": null,
+    "funder": "Ministry of Foreign Affairs of Finland",
+    "partners": [
+      "FCA Kenya"
+    ],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Kerio Valley",
+      "Pokot Central Sub-county, West Pokot County",
+      "Tiaty West Sub-county, Baringo County",
+      "Marakwet East Sub-county, Elgeyo Marakwet County"
+    ],
+    "year": "2024",
+    "duration": "45 days (January to March 2024)",
+    "type": "evaluation",
+    "sectors": [
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "gender",
+      "protection"
+    ],
+    "challenge": [
+      "The DIPAK project ran for two years (January 2022 to December 2023) in Pokot Central (West Pokot), Tiaty West (Baringo) and Marakwet East (Elgeyo Marakwet). It continued FCA's work in the Kerio Valley, promoting peace and security by integrating livelihood support into peacebuilding initiatives.",
+      "The evaluation needed to establish the project's relevance and progress towards its planned outcomes, measured against project indicators, and to examine implementation strategies, partnerships, monitoring, sustainability and scalability of results, including a SWOT analysis."
+    ],
+    "approach": [
+      "GARTS designed and executed the evaluation, covering data collection, analysis and reporting. Enumerators visited the locations where project groups and committees were based and administered individual surveys using KoBo Collect. The team also conducted focus group discussions and key informant interviews with stakeholders mapped during inception.",
+      "Descriptive statistics were generated for each question, and qualitative data was thematically coded against the research questions to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "The draft report was reviewed by project staff and refined into the final report. The findings support learning and programming, give stakeholders and the donor feedback on performance and impact, and inform decisions on adapting strategies and developing exit strategies for future interventions."
+    ],
+    "methods": [
+      "Individual survey of groups and committee members (KoBo Collect)",
+      "Focus group discussions",
+      "Key informant interviews",
+      "SWOT analysis",
+      "Descriptive statistics",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Draft evaluation report",
+      "Final evaluation report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Counties covered",
+        "value": "3"
+      },
+      {
+        "label": "Project period evaluated",
+        "value": "2022 to 2023"
+      },
+      {
+        "label": "Contract value",
+        "value": "KES 3,250,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2024_01_WhatsApp-Image-2023-12-29-at-9.05.35-AM-1.jpeg",
+        "alt": "A facilitator in a green shirt and hat leads an outdoor discussion with community members seated on plastic chairs, with a pickup truck and valley hills behind"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": false
+  },
+  {
+    "slug": "eie-kakuma-endline-evaluation",
+    "legacySlug": "evaluation_education_in_emergencies_kakuma",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_education_in_emergencies_kakuma/",
+    "title": "Education in Emergencies Endline Evaluation, Kalobeyei and Kakuma",
+    "summary": "Endline evaluation of a Finland-funded education in emergencies response for COVID-19-affected children in Kalobeyei Settlement and the surrounding host community in Kakuma, Kenya.",
+    "client": null,
+    "funder": "Ministry for Foreign Affairs of Finland",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Kalobeyei Settlement",
+      "Kakuma"
+    ],
+    "year": "2021",
+    "duration": "45 days (November to December 2021)",
+    "type": "evaluation",
+    "sectors": [
+      "education-social-development",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "The Ministry for Foreign Affairs of Finland funded an Integrated Education in Emergencies Response for COVID-19-affected children in Kalobeyei Settlement and the surrounding host community in Kakuma, Kenya. At the close of the project, an endline evaluation was needed to judge how well it had performed."
+    ],
+    "approach": [
+      "GARTS refined the survey tools, built the mobile survey tools, supported data collection, and led data analysis and report development.",
+      "The evaluation used a mixed-methods design combining quantitative and qualitative techniques, structured around the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability.",
+      "A desk study and document review came first and shaped the survey tools, keeping the evaluation questions aligned with the project's objectives, outputs, outcomes and earlier assessments. This was followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
+      "Local enumerators were recruited and trained, with translations agreed jointly so that questions were asked consistently. The team pre-tested the tools through role-play, refined them, and then collected data over 15 days.",
+      "Indicator summary statistics were disaggregated by strata and other demographic groups, statistical tests were applied to compare groups, and the quantitative results were triangulated with the qualitative and desk review findings."
+    ],
+    "outcome": [
+      "A draft report was prepared in the required format and key findings were presented to the Project Technical Working Group. Their comments were incorporated into the final evaluation report, with a stakeholder dissemination presentation also planned."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Disaggregated descriptive statistics and statistical tests"
+    ],
+    "deliverables": [
+      "Refined and mobile survey tools",
+      "Draft and final evaluation reports",
+      "Findings presentation to the Project TWG",
+      "Stakeholder dissemination presentation (planned)"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Data collection",
+        "value": "15 days"
+      },
+      {
+        "label": "Period",
+        "value": "Nov to Dec 2021"
+      },
+      {
+        "label": "Value",
+        "value": "USD 25,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2022_01_class2.jpg",
+        "alt": "School compound with turquoise-roofed classroom blocks on bare sandy ground, with a painted child-protection mural reading 'Children should not be in bar' on the nearest wall"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "som-resilience-mogadishu-final-evaluation",
+    "legacySlug": "evaluation_integrated_bmz_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_integrated_bmz_somalia/",
+    "title": "Final Evaluation of Integrated Income Generation, TVET, Social Protection and WASH Project, Mogadishu",
+    "summary": "Final evaluation of a BMZ-funded resilience project run by Save the Children in Deynile and Kahda districts of Mogadishu, prioritising IDP and returnee households.",
+    "client": null,
+    "funder": "BMZ (German Federal Ministry for Economic Cooperation and Development); USAID also listed as donor",
+    "partners": [
+      "Save the Children International (implementer)"
+    ],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Mogadishu",
+      "Deynile district",
+      "Kahda district"
+    ],
+    "year": "2022",
+    "duration": "30 days (August to October 2022)",
+    "type": "evaluation",
+    "sectors": [
+      "governance-humanitarian",
+      "health-nutrition",
+      "education-social-development"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "The SOM integrated income generation, TVET, social protection and WASH project, funded by BMZ and administered by Save the Children International, set out to build the resilience of the most vulnerable households in Deynile and Kahda districts of Mogadishu, prioritising internally displaced persons and returnee households.",
+      "Save the Children delivered the project with the two district communities, the private sector and government, including district commissioners, the Ministry of Labour and Social Affairs (MoLSA) and the Ministry of Energy and Water Resources (MoEWR). A final evaluation was required to assess its performance."
+    ],
+    "approach": [
+      "GARTS refined the survey tools, built the mobile survey tools, supported data collection, and led data analysis and report development.",
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability.",
+      "A desk study and document review shaped the survey tools and aligned the evaluation questions with the project's objectives, outputs and outcomes. Semi-structured interviews, focus group discussions and key informant interviews with key stakeholders followed.",
+      "Local enumerators were recruited and trained, translations were agreed jointly, and tools were pre-tested through role-play before 10 days of data collection.",
+      "Indicator statistics were disaggregated by strata (including food security and livelihoods, protection, risk management and natural resource management) and by demographic group, with statistical tests and triangulation against qualitative and desk review findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the Project Technical Working Group and their comments were incorporated into the final evaluation report. A stakeholder dissemination presentation was also planned."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Disaggregated descriptive statistics and statistical tests"
+    ],
+    "deliverables": [
+      "Refined and mobile survey tools",
+      "Draft and final evaluation reports",
+      "Findings presentation to the Project TWG",
+      "Stakeholder dissemination presentation (planned)"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "30"
+      },
+      {
+        "label": "Data collection",
+        "value": "10 days"
+      },
+      {
+        "label": "Period",
+        "value": "Aug to Oct 2022"
+      },
+      {
+        "label": "Value",
+        "value": "USD 38,500"
+      }
+    ],
+    "images": [
+      {
+        "file": "2022_10_IMG-20220930-WA0002.jpg",
+        "alt": "Shopkeeper at the counter of a small, well-stocked general shop with shelves of powdered milk tins, cooking oil and household goods, as a customer in a black abaya waits in front"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "jijue-health-leadership-impact-assessment",
+    "legacySlug": "evaluation_jijue_health_leadership_kakenya",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_jijue_health_leadership_kakenya/",
+    "title": "Jijue Health and Leadership Programme Impact Assessment",
+    "summary": "Impact assessment of Kakenya's Dream's Jijue Health and Leadership training, which has reached 24,000 adolescents in at least 80 schools to reduce FGM, early marriage, teenage pregnancy and GBV.",
+    "client": null,
+    "funder": "ERIKS, Wallace Global Fund and Dining for Women",
+    "partners": [
+      "Kakenya's Dream (implementer)"
+    ],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Narok County",
+      "Kisii County",
+      "Migori County"
+    ],
+    "year": "2023",
+    "duration": "40 days (October to December 2023)",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition",
+      "education-social-development",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "education",
+      "gender",
+      "health",
+      "protection"
+    ],
+    "challenge": [
+      "Kakenya's Dream's Health and Leadership Training Programme (Jijue) was designed to give adolescent girls and boys from marginalised communities critical health and safety information at a time when they are at risk of FGM and forced early marriage.",
+      "Since 2019 the programme has partnered with at least 80 local schools and reached 24,000 adolescents, aiming to reduce FGM, early marriage, teenage pregnancy and gender-based violence across Narok, Migori and Kisii counties. An assessment of the programme's performance and impact was needed."
+    ],
+    "approach": [
+      "GARTS designed and executed the assessment, covering data collection, analysis and report development.",
+      "The study measured performance against the programme's key performance indicators, and assessed the relevance and impact of the intervention on adolescent participation, project management and implementation, and the partnerships established. It applied the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, scalability, coherence and sustainability.",
+      "GARTS built data cleaning and coding frameworks, running cross-tabulations of related variables to check internal logic and correct errors before analysis.",
+      "Qualitative data from key informant interviews and focus group discussions was coded thematically in NVivo and aggregated into summary reports. Descriptive statistics were produced for each indicator, and results were compared across evaluation points in phases 2, 3 and 4 of the programme."
+    ],
+    "outcome": [
+      "The assessment set out best practices, lessons learnt and recommendations for Kakenya's Dream's future programming. A draft report was reviewed by the project team and refined into the final report."
+    ],
+    "methods": [
+      "Key informant interviews (KIIs)",
+      "Focus group discussions (FGDs)",
+      "Data cleaning and coding frameworks",
+      "Thematic coding in NVivo",
+      "Descriptive statistics",
+      "Comparability analysis across programme phases 2, 3 and 4",
+      "OECD-DAC evaluation criteria"
+    ],
+    "deliverables": [
+      "Data cleaning and coding frameworks",
+      "Draft and final impact assessment reports",
+      "Recommendations for future programming"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "40"
+      },
+      {
+        "label": "Partner schools",
+        "value": "80+"
+      },
+      {
+        "label": "Adolescents reached by programme",
+        "value": "24,000"
+      },
+      {
+        "label": "Period",
+        "value": "Oct to Dec 2023"
+      },
+      {
+        "label": "Value",
+        "value": "KES 2,500,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2023_11_KD.jpg",
+        "alt": "Brick school buildings arranged around a grassy courtyard on a hillside campus, with a water tank in the foreground and hills beyond"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": false
+  },
+  {
+    "slug": "one-health-kenya-ethiopia-midterm-evaluation",
+    "legacySlug": "evaluation_one_health_approach_kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_one_health_approach_kenya/",
+    "title": "Mid-term Evaluation of the One Health Project, Kenya-Ethiopia Border",
+    "summary": "Mid-term evaluation of a BMZ-funded One Health resilience project for Gabbra and Borana semi-nomadic communities in Marsabit County, Kenya, and Dire Woreda, Ethiopia.",
+    "client": null,
+    "funder": "BMZ (German Federal Ministry for Economic Cooperation and Development)",
+    "partners": [
+      "Malteser International (implementer)",
+      "PACIDA (local implementing agency)"
+    ],
+    "countries": [
+      "Kenya",
+      "Ethiopia"
+    ],
+    "locations": [
+      "Marsabit County",
+      "Maikona Ward",
+      "Dire Woreda",
+      "Borana Zone"
+    ],
+    "year": "2024",
+    "duration": "45 days (April to June 2024)",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition",
+      "climate-environment",
+      "agriculture-food-systems"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "gender",
+      "health",
+      "livestock",
+      "wash"
+    ],
+    "challenge": [
+      "Malteser International, working through local implementing agency PACIDA, was implementing a cross-border project that uses a One Health approach to strengthen the resilience of semi-nomadic Gabbra and Borana communities in northern Kenya and southern Ethiopia.",
+      "The project targets 61,000 people, 51% in Dire Woreda on the Ethiopian side and 49% in Maikona Ward on the Kenyan side. It aims to reduce the spread of zoonotic diseases in arid and semi-arid lands and so improve the resilience of pastoralists, who are suffering greatly from the effects of climate change. A mid-term evaluation was needed to take stock of progress."
+    ],
+    "approach": [
+      "GARTS designed the mid-term evaluation approach and methodology, including the survey and mobile survey tools, and carried out data collection, analysis and report development.",
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability, complemented by a risk analysis, a partner and stakeholder analysis and a SWOT analysis.",
+      "A desk study and document review shaped the tools, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
+      "Research assistants were recruited locally in Maikona Ward (Marsabit County) and Dire Woreda (Borana Zone), trained, and given jointly agreed translations. Tools were pre-tested and refined, and data was collected over 5 days on each side of the border.",
+      "Data was cleaned for outliers and inconsistencies, descriptive statistics were produced for each question, and qualitative data was thematically coded to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team and their comments were incorporated into the final mid-term evaluation report."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Risk analysis",
+      "Partner and stakeholder analysis",
+      "SWOT analysis",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Evaluation approach and methodology",
+      "Survey and mobile survey tools",
+      "Draft and final mid-term evaluation reports",
+      "Findings presentation to the project team"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Project target population",
+        "value": "61,000 people"
+      },
+      {
+        "label": "Data collection",
+        "value": "5 days in Kenya, 5 days in Ethiopia"
+      },
+      {
+        "label": "Period",
+        "value": "Apr to Jun 2024"
+      },
+      {
+        "label": "Value",
+        "value": "EUR 46,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2024_05_magado.jpg",
+        "alt": "Green crater lake ringed by steep, bush-covered slopes, with misty hills in the distance"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "rise-kakuma-final-evaluation",
+    "legacySlug": "evaluation_rise_project_kakuma",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_rise_project_kakuma/",
+    "title": "Final Evaluation of the Right to Inclusive and Safe Education (RISE) Project",
+    "summary": "End-term evaluation of a BPRM-funded project supporting the most vulnerable children in Kalobeyei Settlement and its host community through child protection, psychosocial support and inclusive education.",
+    "client": null,
+    "funder": "Bureau of Population, Refugees and Migration (BPRM), USA",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Kalobeyei Settlement",
+      "Kakuma"
+    ],
+    "year": "2022",
+    "duration": "30 days (August to September 2022)",
+    "type": "evaluation",
+    "sectors": [
+      "education-social-development",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "The Right to Inclusive and Safe Education (RISE) project ran in Kalobeyei Settlement and the surrounding host community from 1 August 2021 to 31 July 2022, funded by the US Bureau of Population, Refugees and Migration.",
+      "It addressed the needs of the most vulnerable children, including children with disabilities, out-of-school children and over-age learners, by strengthening child protection and referral systems, meeting the psychosocial needs of teachers and learners, and involving children in decisions about their own education and protection. An end-term evaluation was required."
+    ],
+    "approach": [
+      "GARTS refined the survey tools, built the mobile survey tools, supported data collection, and led data analysis and report development.",
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability.",
+      "A desk study and document review shaped the tools, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders. Local enumerators were trained, translations agreed jointly, tools pre-tested through role-play, and data collected over 15 days.",
+      "Before analysis, cases outside the inclusion criteria and improbable or inconsistent responses were removed, and cross-tabulations checked the internal logic between related variables. Descriptive statistics were produced for each indicator, and FGD and KII data was thematically coded to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Qualitative themes from the FGDs and KIIs were incorporated into the end-term evaluation report to triangulate the quantitative findings."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Data cleaning and cross-tabulation checks",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Refined and mobile survey tools",
+      "End-term evaluation report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "30"
+      },
+      {
+        "label": "Data collection",
+        "value": "15 days"
+      },
+      {
+        "label": "Project implementation",
+        "value": "Aug 2021 to Jul 2022 (12 months)"
+      },
+      {
+        "label": "Period",
+        "value": "Aug to Sep 2022"
+      },
+      {
+        "label": "Value",
+        "value": "KES 3,400,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2022_10_class.jpg",
+        "alt": "Classroom block with a turquoise roof and stone walls on a dry school compound, with learners on the veranda, young trees planted in front and a sign reading 'Classrooms funded by UNHCR/EAC, implemented by FCA, FY 2021'"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "score-isiolo-final-evaluation",
+    "legacySlug": "evaluation_score_project_isiolo_county",
+    "sourceUrl": "https://gartsafrica.com/projects/evaluation_score_project_isiolo_county/",
+    "title": "Final Evaluation of the SCORE Climate Resilience Project, Isiolo County",
+    "summary": "End-of-project evaluation of a BMZ-funded project that aimed to build climate resilience and adaptation capacity among 1,500 households, 45 community organisations and local institutions in Isiolo County.",
+    "client": null,
+    "funder": "BMZ (German Federal Ministry for Economic Cooperation and Development), through Hoffnungszeichen | Sign of Hope e.V.",
+    "partners": [
+      "Hoffnungszeichen | Sign of Hope e.V. (funding channel)",
+      "MID-P (implementer)"
+    ],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Isiolo County"
+    ],
+    "year": "2024",
+    "duration": "30 days (February to March 2024)",
+    "type": "evaluation",
+    "sectors": [
+      "climate-environment",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "gender",
+      "livestock"
+    ],
+    "challenge": [
+      "The SCORE project (Promotion of Climate-Resilient Communities and Capacity Building of Local Institutions and Community Organisations in Isiolo County) was funded by BMZ through Hoffnungszeichen | Sign of Hope e.V. and implemented by local organisation MID-P from 1 April 2021 to 31 March 2024.",
+      "It aimed to support sustainable livelihoods in Isiolo County by increasing resilience to climate change and building adaptation capacity at three levels: 1,500 households, 45 community organisations, and policy makers, government agencies and institutions. An end-of-project evaluation was needed as the project closed."
+    ],
+    "approach": [
+      "GARTS designed the evaluation approach and methodology, including the survey and mobile survey tools, and carried out data collection, analysis and report development.",
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability, complemented by risk, partner and stakeholder, SWOT, market and gender analyses.",
+      "A desk study and document review shaped the tools, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
+      "Enumerators were recruited from six wards across Isiolo County, trained, and given jointly agreed translations. Tools were pre-tested through role-play and refined before 10 days of data collection.",
+      "Data was cleaned for outliers and inconsistencies, descriptive statistics were produced for each question, and qualitative data was thematically coded to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team and their comments were incorporated into the final evaluation report."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Risk analysis",
+      "Partner and stakeholder analysis",
+      "SWOT analysis",
+      "Market analysis",
+      "Gender analysis",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Evaluation approach and methodology",
+      "Survey and mobile survey tools",
+      "Draft and final evaluation reports",
+      "Findings presentation to the project team"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "30"
+      },
+      {
+        "label": "Households targeted by project",
+        "value": "1,500"
+      },
+      {
+        "label": "Community organisations targeted",
+        "value": "45"
+      },
+      {
+        "label": "Wards enumerators recruited from",
+        "value": "6"
+      },
+      {
+        "label": "Data collection",
+        "value": "10 days"
+      },
+      {
+        "label": "Period",
+        "value": "Feb to Mar 2024"
+      },
+      {
+        "label": "Value",
+        "value": "EUR 45,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2024_04_WhatsApp-Image-2024-04-02-at-3.39.11-PM.jpeg",
+        "alt": "Herder walking a large flock of goats across dry, sparsely vegetated rangeland under a pale sky"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": false
+  },
+  {
+    "slug": "dipak-ii-final-evaluation",
+    "legacySlug": "final-evaluation-of-dipak-ii-project-in-kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/final-evaluation-of-dipak-ii-project-in-kenya/",
+    "title": "Final Evaluation of the DIPAK II Peace and Livelihoods Project, Kerio Valley",
+    "summary": "Evaluation of FCA's Development and Inclusive Peace for All in Kenya (DIPAK II) project, which integrates livelihood support into peacebuilding across Baringo, Elgeyo Marakwet and West Pokot counties.",
+    "client": null,
+    "funder": "Ministry for Foreign Affairs of Finland",
+    "partners": [
+      "FCA Kenya (implementer)"
+    ],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Kerio Valley",
+      "West Pokot County (Pokot Central)",
+      "Baringo County (Tiaty West)",
+      "Elgeyo Marakwet County (Marakwet East)"
+    ],
+    "year": "2026",
+    "duration": "45 days (August to September 2026)",
+    "type": "evaluation",
+    "sectors": [
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "gender",
+      "protection"
+    ],
+    "challenge": [
+      "The Development and Inclusive Peace for All in Kenya (DIPAK II) project covers Pokot Central sub-county in West Pokot, Tiaty West sub-county in Baringo and Marakwet East sub-county in Elgeyo Marakwet. It continues FCA's work in the Kerio Valley, promoting peace and security by integrating livelihood support into peacebuilding initiatives.",
+      "FCA needed to know whether the project remained relevant and how far it had progressed towards its planned outcomes."
+    ],
+    "approach": [
+      "The evaluation measured progress against the project indicators and covered implementation strategies, programme partnerships, monitoring, sustainability and scalability of results, together with a SWOT analysis of the project.",
+      "The team visited the locations where groups and committees were based and administered individual surveys using KoBo Collect. Focus group discussions and key informant interviews were held with key stakeholders mapped during the inception phase.",
+      "Descriptive statistics were produced for each question, and qualitative data was thematically coded to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "The findings support learning and programming, give stakeholders and the donor feedback on the project's performance and impact, and inform decisions on whether to adapt strategies and how to shape exit strategies for future interventions.",
+      "A draft report was reviewed by the project team and refined into the final report."
+    ],
+    "methods": [
+      "Individual surveys using KoBo Collect",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Stakeholder mapping at inception",
+      "SWOT analysis",
+      "Descriptive statistics",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Draft and final evaluation reports"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Counties",
+        "value": "3"
+      },
+      {
+        "label": "Period",
+        "value": "Aug to Sep 2026"
+      },
+      {
+        "label": "Value",
+        "value": "KES 2,450,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2024_01_WhatsApp-Image-2023-12-29-at-9.05.35-AM-1.jpeg",
+        "alt": "Group of people seated on plastic chairs at an outdoor meeting among green bushes, with a man in a green shirt standing to speak, and a pickup truck and distant hills behind"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": true
+  },
+  {
+    "slug": "one-health-kenya-ethiopia-final-evaluation",
+    "legacySlug": "final-evaluation-of-one-health-project-in-kenya-ethiopia-border",
+    "sourceUrl": "https://gartsafrica.com/projects/final-evaluation-of-one-health-project-in-kenya-ethiopia-border/",
+    "title": "Final Evaluation of the One Health Project, Kenya-Ethiopia Border",
+    "summary": "Final evaluation of a BMZ-funded cross-border One Health project reducing zoonotic disease and building pastoralist resilience in Marsabit County, Kenya, and Dire Woreda, Ethiopia.",
+    "client": null,
+    "funder": "BMZ (German Federal Ministry for Economic Cooperation and Development)",
+    "partners": [
+      "Malteser International (implementer)"
+    ],
+    "countries": [
+      "Kenya",
+      "Ethiopia"
+    ],
+    "locations": [
+      "Marsabit County",
+      "Maikona Ward",
+      "Dire Woreda",
+      "Borana Zone"
+    ],
+    "year": "2025",
+    "duration": "45 days (July to September 2025)",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition",
+      "climate-environment",
+      "agriculture-food-systems"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "gender",
+      "health",
+      "livestock",
+      "wash"
+    ],
+    "challenge": [
+      "Malteser International, through a local implementing agency, has been running a cross-border project that uses a One Health approach to strengthen the resilience of semi-nomadic Gabbra and Borana communities in northern Kenya and southern Ethiopia.",
+      "The project sought to reduce the spread of zoonotic diseases in arid and semi-arid lands and improve the resilience of pastoralists, who are suffering greatly from the effects of climate change. A final evaluation was required."
+    ],
+    "approach": [
+      "GARTS was contracted to undertake the evaluation, designing the approach and methodology, including the survey and mobile survey tools, and carrying out data collection, analysis and report development.",
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability, complemented by a risk analysis, a partner and stakeholder analysis and a SWOT analysis.",
+      "A desk study and document review shaped the tools, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
+      "Research assistants were recruited locally in Maikona Ward (Marsabit County) and Dire Woreda (Borana Zone), trained, and given jointly agreed translations. Tools were pre-tested and refined, and data was collected over 5 days on each side of the border.",
+      "Data was cleaned for outliers and inconsistencies, descriptive statistics were produced for each question, and qualitative data was thematically coded to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team and their comments were incorporated into the final evaluation report. This assignment followed GARTS's mid-term evaluation of the same project in 2024."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Risk analysis",
+      "Partner and stakeholder analysis",
+      "SWOT analysis",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Evaluation approach and methodology",
+      "Survey and mobile survey tools",
+      "Draft and final evaluation reports",
+      "Findings presentation to the project team"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Countries",
+        "value": "2"
+      },
+      {
+        "label": "Data collection",
+        "value": "5 days in Kenya, 5 days in Ethiopia"
+      },
+      {
+        "label": "Period",
+        "value": "Jul to Sep 2025"
+      },
+      {
+        "label": "Value",
+        "value": "EUR 35,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2025_12_OH.jpg",
+        "alt": "Person in a face mask and sun hat handling a young cow with two other people, beside a herd of cattle on dry ground with a mountain peak behind"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": true
+  },
+  {
+    "slug": "unhcr-gbv-cccm-tpm-puntland",
+    "legacySlug": "gbv_prevention_response_tpm_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/gbv_prevention_response_tpm_somalia/",
+    "title": "Third-Party Monitoring of GBV Prevention, Response and CCCM Coordination, Puntland",
+    "summary": "Third-party monitoring of a UNHCR project improving IDP protection and reducing gender-based violence in Bossaso, Qardho and Garowe districts of Puntland.",
+    "client": null,
+    "funder": "UNHCR",
+    "partners": [],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Bossaso District",
+      "Qardho District",
+      "Garowe District",
+      "Puntland"
+    ],
+    "year": "2020",
+    "duration": "20 days (October 2020)",
+    "type": "third-party-monitoring",
+    "sectors": [
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "The UNHCR-funded project set out to improve living conditions and protection for internally displaced people (IDPs), ensure equitable access to services and assistance for everyone in need, and reduce and mitigate all forms of gender-based violence (GBV) against women, men and children in target districts of Puntland through community empowerment and sensitisation. It also covered camp coordination and camp management (CCCM) mechanisms.",
+      "UNHCR required an independent third-party monitoring (TPM) report on the project's activities."
+    ],
+    "approach": [
+      "A GARTS consultant led data analysis and report development for the monitoring exercise.",
+      "The TPM used quantitative methods with primary and secondary data. Beneficiaries were interviewed remotely by phone using a structured questionnaire programmed in KoBo Collect, targeting household heads, their spouses or another adult household member able to answer questions on the cash-based intervention (CBI) and its processes. Respondents were drawn by systematic random sampling from the beneficiary master list so that the sample was statistically representative of programme participants in each location.",
+      "Enumerators were trained on the survey methodology, interview techniques and ethical considerations. Informed consent was obtained from every respondent, participation was voluntary, and no information was linked to any individual. Collecting data on Android phones removed manual data entry and the errors that come with it.",
+      "Analysis used frequencies, averages, percentages and proportions, with cross-tabulations to compare respondent groups. Findings were triangulated with CBI documents, cash distribution records and payment sheets, and the master beneficiary lists, and validated through feedback sessions with the assessment team."
+    ],
+    "outcome": [
+      "UNHCR received a TPM report presenting the results in tables and charts for ease of interpretation."
+    ],
+    "methods": [
+      "Remote phone survey with structured questionnaire (KoBo Collect)",
+      "Systematic random sampling from beneficiary master list",
+      "Document review (CBI documents)",
+      "Descriptive statistics and cross-tabulation",
+      "Triangulation with payment sheets and beneficiary lists"
+    ],
+    "deliverables": [
+      "Third-party monitoring report with tables and charts"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "20"
+      },
+      {
+        "label": "Districts covered",
+        "value": "3"
+      },
+      {
+        "label": "Period",
+        "value": "October 2020"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 25,000"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "thin",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "nrc-hlp-assessment-luuq-beletweyne",
+    "legacySlug": "hlp_assessment_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/hlp_assessment_somalia/",
+    "title": "Housing, Land and Property (HLP) Needs Assessment, Luuq and Beletweyne, Somalia",
+    "summary": "Needs assessment of housing, land and property rights, tenure security and eviction risk for IDPs, returnees and host communities in Luuq and Beletweyne districts.",
+    "client": null,
+    "funder": "Norwegian Refugee Council (NRC) Somalia",
+    "partners": [],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Luuq District, Gedo Region",
+      "Beletweyne District, Hiraan Region"
+    ],
+    "year": "2023",
+    "duration": "45 days (May to July 2023)",
+    "type": "assessment",
+    "sectors": [
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "gender",
+      "protection",
+      "shelter"
+    ],
+    "challenge": [
+      "Severe drought in Somalia has sharply increased the housing, land and property (HLP) challenges facing displaced communities in Luuq and Beletweyne. Many households newly displaced by drought and conflict are moving into existing IDP settlements where tenure arrangements are unclear, leaving them exposed to forced eviction.",
+      "Forced evictions violate HLP rights, weaken the wider protection environment, deepen the social marginalisation of newly displaced people and block their path to durable solutions. Inadequate housing in overcrowded settlements adds further risk, particularly of gender-based violence, including rape and physical assault, against women and children.",
+      "The assessment aimed to identify the HLP needs of IDPs, returnees and host communities in both districts to inform HLP interventions, and to examine tenure security and access to tenure rights, above all the right to a home free from the fear of forced eviction."
+    ],
+    "approach": [
+      "GARTS designed and executed the assessment, covering data collection, analysis and report development.",
+      "Qualitative data was gathered mainly through key informant interviews and focus group discussions. GARTS built data cleaning and coding frameworks; during cleaning, cross-tabulations of related variables were used to check consistency and internal logic and to correct errors before analysis began.",
+      "Qualitative data was thematically coded in NVivo: passages linked by a common theme were indexed into categories to build a framework of thematic ideas, and the key themes were aggregated into summary reports. Descriptive statistics (frequencies, proportions and averages) were generated for each indicator."
+    ],
+    "outcome": [
+      "Draft reports were shared with the project team for comment and additional information, then refined into the final assessment report to inform NRC's HLP interventions."
+    ],
+    "methods": [
+      "Key informant interviews (KIIs)",
+      "Focus group discussions (FGDs)",
+      "Data cleaning and coding frameworks",
+      "Thematic coding in NVivo",
+      "Descriptive statistics and cross-tabulation"
+    ],
+    "deliverables": [
+      "Data cleaning and coding frameworks",
+      "Thematic summary reports",
+      "Draft and final HLP assessment reports"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Districts covered",
+        "value": "2"
+      },
+      {
+        "label": "Period",
+        "value": "May to July 2023"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 38,500"
+      }
+    ],
+    "images": [
+      {
+        "file": "2023_09_hse.jpg",
+        "alt": "Rigid prefabricated shelters with blue roofs and a white tarpaulin dome hut standing on bare red earth in a dry, open settlement under a clear blue sky"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": true
+  },
+  {
+    "slug": "surp-ii-iycf-kap-evaluation-2026",
+    "legacySlug": "iycf-knowledge-attitude-and-practices-kap-evaluation",
+    "sourceUrl": "https://gartsafrica.com/projects/iycf-knowledge-attitude-and-practices-kap-evaluation/",
+    "title": "IYCF Knowledge, Attitudes and Practices Evaluation, Somalia Urban Resilience Project II",
+    "summary": "KAP evaluation of infant and young child feeding, health, nutrition and hygiene practices under the World Bank-funded SURP-II (AF2) in Mogadishu, Baidoa and Garowe.",
+    "client": null,
+    "funder": "World Bank, Federal Government of Somalia",
+    "partners": [
+      "BRCIS consortium",
+      "International Organization for Migration (IOM)"
+    ],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Mogadishu District",
+      "Baidoa District",
+      "Garowe District"
+    ],
+    "year": "2026",
+    "duration": "45 days (June to August 2026)",
+    "type": "evaluation",
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "gender",
+      "health",
+      "infant-and-young-child-feeding",
+      "nutrition",
+      "wash"
+    ],
+    "challenge": [
+      "Through the Somalia Urban Resilience Project Phase II (SURP-II), the World Bank supports the Federal Government of Somalia, the Federal Member States of Puntland and South West State, and the Banadir Regional Administration to strengthen local government service delivery and widen access to urban infrastructure and services. SURP-II includes a Contingent Emergency Response Component (CERC), with IOM leading implementation of CERC activities.",
+      "The AF2 project responds to urgent urban health needs in post-conflict settings, aiming to build resilience by promoting optimal health practices and a supportive environment. This evaluation assessed progress in knowledge, attitudes and practices on health, nutrition and hygiene among communities in Mogadishu, Baidoa and Garowe following implementation, to give a multi-sectoral picture that keeps interventions appropriate, effective and aligned with community needs."
+    ],
+    "approach": [
+      "The team visited the locations where IDPs and host community members live and administered individual surveys using KoBo Collect on mobile devices. Focus group discussions and key informant interviews were held with stakeholders mapped during the inception phase.",
+      "Descriptive statistics (frequencies, proportions and averages) were generated for each question. Qualitative data was thematically coded against the research questions and used to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "A draft report was shared with the project team for comment and additional information, then refined into the final evaluation report."
+    ],
+    "methods": [
+      "In-person individual surveys (KoBo Collect)",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Descriptive statistics",
+      "Thematic coding of qualitative data"
+    ],
+    "deliverables": [
+      "Draft and final evaluation reports"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Districts covered",
+        "value": "3"
+      },
+      {
+        "label": "Period",
+        "value": "June to August 2026"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 28,000"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": true
+  },
+  {
+    "slug": "surp-ii-iycf-kap-baseline",
+    "legacySlug": "iycf_kap_survey_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/iycf_kap_survey_somalia/",
+    "title": "IYCF Knowledge, Attitudes and Practices Baseline Survey, Somalia Urban Resilience Project II",
+    "summary": "Baseline KAP survey of infant and young child feeding, health, nutrition and hygiene practices for the World Bank-funded SURP-II (AF2) in Mogadishu, Baidoa and Garowe.",
+    "client": null,
+    "funder": "World Bank, Federal Government of Somalia",
+    "partners": [
+      "BRCIS consortium",
+      "International Organization for Migration (IOM)"
+    ],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Mogadishu District",
+      "Baidoa District",
+      "Garowe District"
+    ],
+    "year": "2023",
+    "duration": "45 days (September to December 2023)",
+    "type": "baseline",
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "gender",
+      "health",
+      "infant-and-young-child-feeding",
+      "nutrition",
+      "wash"
+    ],
+    "challenge": [
+      "Through the Somalia Urban Resilience Project Phase II (SURP-II), the World Bank supports the Federal Government of Somalia, the Federal Member States of Puntland and South West State, and the Banadir Regional Administration to strengthen local government service delivery and widen access to urban infrastructure and services. SURP-II includes a Contingent Emergency Response Component (CERC), with IOM leading implementation of CERC activities.",
+      "The AF2 project responds to urgent urban health needs in post-conflict settings, aiming to build resilience by promoting optimal health practices and a supportive environment. The baseline set out to establish the status of knowledge, attitudes and practices on health, nutrition and hygiene among communities in Mogadishu, Baidoa and Garowe, and to provide a multi-sectoral overview and recommendations to guide interventions in the area."
+    ],
+    "approach": [
+      "The team visited the locations where IDPs and host community members live and administered individual surveys using KoBo Collect on mobile devices. Focus group discussions and key informant interviews were held with stakeholders mapped during the inception phase.",
+      "Descriptive statistics (frequencies, proportions and averages) were generated for each question. Qualitative data was thematically coded against the research questions and used to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "A draft report was shared with the project team for comment and additional information, then refined into the final baseline report with recommendations to inform AF2 interventions."
+    ],
+    "methods": [
+      "In-person individual surveys (KoBo Collect)",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Descriptive statistics",
+      "Thematic coding of qualitative data"
+    ],
+    "deliverables": [
+      "Draft and final baseline reports with recommendations"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Districts covered",
+        "value": "3"
+      },
+      {
+        "label": "Period",
+        "value": "September to December 2023"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 42,000"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "score-isiolo-midterm-evaluation",
+    "legacySlug": "mid-term_evaluation_score_isiolo_county",
+    "sourceUrl": "https://gartsafrica.com/projects/mid-term_evaluation_score_isiolo_county/",
+    "title": "Mid-Term Evaluation of the SCORE Climate Resilience Project, Isiolo County",
+    "summary": "Mid-term evaluation of a BMZ-funded project building climate resilience and adaptation capacity among 1,500 households, 45 community organisations and local institutions in Isiolo County.",
+    "client": null,
+    "funder": "BMZ (German Federal Ministry for Economic Cooperation and Development), through Hoffnungszeichen | Sign of Hope e.V.",
+    "partners": [
+      "Hoffnungszeichen | Sign of Hope e.V. (funding channel)",
+      "MID-P (implementer)"
+    ],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Isiolo County"
+    ],
+    "year": "2022",
+    "duration": "30 days (October to December 2022)",
+    "type": "evaluation",
+    "sectors": [
+      "climate-environment",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "The SCORE project (Promotion of Climate-Resilient Communities and Capacity Building of Local Institutions and Community Organisations in Isiolo County) was funded by the German Federal Ministry for Economic Cooperation and Development (BMZ) through Hoffnungszeichen | Sign of Hope e.V. and implemented by the local organisation MID-P from 1 April 2021 to 31 March 2024.",
+      "It aimed to support sustainable livelihoods in Isiolo County by increasing resilience to climate change and raising adaptation capacity at three levels: micro (1,500 households), meso (45 community organisations) and macro (policy makers, government agencies and institutions). A mid-term evaluation was needed to assess progress."
+    ],
+    "approach": [
+      "GARTS designed the evaluation approach and methodology, including the survey and mobile survey tools, and led data collection, analysis and report development.",
+      "The evaluation used a mixed-methods design and the OECD-DAC criteria of relevance, effectiveness, efficiency, impact, coherence and sustainability. It also covered risk analysis, partner and stakeholder analysis, SWOT analysis, market analysis, and gender and equality.",
+      "A desk study and document review shaped the survey tools and aligned the evaluation questions with the project's objectives, outputs, outcomes and previous assessments. Semi-structured interviews, focus group discussions and key informant interviews with key stakeholders followed.",
+      "Enumerators were recruited from six wards across Isiolo County, trained, and agreed translations jointly to keep questioning consistent. Tools were pre-tested through role-play and revised before six days of data collection.",
+      "Data was cleaned to remove improbable, impossible and inconsistent responses. Descriptive statistics were generated for each question, and qualitative data was thematically coded against the research questions to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team, and their comments were incorporated into the final mid-term evaluation report."
+    ],
+    "methods": [
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Mobile survey tools",
+      "OECD-DAC evaluation criteria",
+      "Risk analysis",
+      "Partner and stakeholder analysis",
+      "SWOT analysis",
+      "Market analysis",
+      "Gender and equality analysis",
+      "Thematic coding"
+    ],
+    "deliverables": [
+      "Evaluation design, survey tools and mobile survey tools",
+      "Findings presentation to the project team",
+      "Draft and final mid-term evaluation reports"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "30"
+      },
+      {
+        "label": "Households targeted by project",
+        "value": "1,500"
+      },
+      {
+        "label": "Community organisations targeted",
+        "value": "45"
+      },
+      {
+        "label": "Wards covered by enumerators",
+        "value": "6"
+      },
+      {
+        "label": "Data collection",
+        "value": "6 days"
+      },
+      {
+        "label": "Period",
+        "value": "October to December 2022"
+      },
+      {
+        "label": "Contract value",
+        "value": "EUR 45,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2023_02_IMG_20221208_134114_835.jpg",
+        "alt": "A man in a red polo shirt and patterned sarong stands under a large tree beside about a dozen red mesh sacks of harvested onions laid out on the ground"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "nairobi-wash-in-schools-wise-baseline",
+    "legacySlug": "nairobi-citywide-wash-in-schools-wise-survey",
+    "sourceUrl": "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/",
+    "title": "Nairobi Citywide WASH in Schools (WISE) Baseline Survey",
+    "summary": "Citywide baseline of water, sanitation, hygiene and menstrual health conditions in Nairobi's public schools for Splash International, with an interactive ArcGIS map.",
+    "client": "Splash International",
+    "funder": null,
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Nairobi City"
+    ],
+    "year": "2024",
+    "duration": "60 days (November to December 2024)",
+    "type": "baseline",
+    "sectors": [
+      "health-nutrition",
+      "education-social-development"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence",
+      "gis-climate"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "education",
+      "gender",
+      "health",
+      "wash"
+    ],
+    "challenge": [
+      "Splash International commissioned a citywide survey of baseline WASH conditions in Nairobi's public schools to inform its WASH in Schools (WISE) programme.",
+      "The assessment needed to forecast school population and related trends over at least the next five years (such as school feeding, city expansion into nearby towns and the addition of new schools); document water sources and availability, electricity and sewer connections and their costs; gauge schools' operations and maintenance capacity; record existing WASH infrastructure, including water filters, drinking and handwashing stations and sanitation facilities; and test water quality (chemical, physical and bacteriological) in randomly selected schools.",
+      "Nine themes were covered: learner enrolment; water access and availability; water and electricity costs; school feeding, fencing and gardening; planned utility works for general and WASH facilities; operation and maintenance of WASH infrastructure; sanitation and sanitation servicing; hygiene promotion and health education; and menstrual hygiene management."
+    ],
+    "approach": [
+      "The survey took a quantitative approach referenced to the WHO and UNICEF Joint Monitoring Programme (JMP) guides and questionnaires for WASH in Schools. A desk study and document review shaped the tools and aligned the questions with the WISE thematic areas and previous assessments.",
+      "Data was collected from a sample of primary and secondary schools during school hours. In each school the team interviewed the principal or head teacher, or, if unavailable, the deputy head teacher or teacher on duty.",
+      "The questionnaire was programmed in KoBo Toolbox and deployed on mobile devices through KoBo Collect, letting research assistants work offline and upload data nightly. The team was trained in detail on the questionnaires, objectives and fieldwork procedures, including mock sessions to test flow and wording, and the tools were pre-tested and revised before fieldwork.",
+      "Research assistants were supervised by field supervisors and the consultant. Data was synchronised daily, with daily sample summaries and quality issues shared with the field team before the next day's work."
+    ],
+    "outcome": [
+      "After data cleaning and descriptive analysis, GARTS presented key findings to the project team and incorporated their feedback into the final report.",
+      "GARTS also built a dynamic map in ArcGIS, hosted online, so the programme team could review and visualise the results school by school."
+    ],
+    "methods": [
+      "Quantitative school survey (primary and secondary schools)",
+      "WHO/UNICEF JMP WASH in Schools guides and questionnaires",
+      "Desk study and document review",
+      "KoBo Toolbox and KoBo Collect mobile data collection",
+      "Water quality testing (chemical, physical and bacteriological) in randomly selected schools",
+      "Descriptive statistics",
+      "ArcGIS web mapping"
+    ],
+    "deliverables": [
+      "Programmed mobile survey tools",
+      "Draft and final baseline report",
+      "Findings presentation to the project team",
+      "Interactive ArcGIS web map of WASH conditions in Nairobi public schools"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "60"
+      },
+      {
+        "label": "Survey themes",
+        "value": "9"
+      },
+      {
+        "label": "Period",
+        "value": "November to December 2024"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 45,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2025_01_WISE-II-Nairobi-1.png",
+        "alt": "Dark-themed web map of Nairobi City with the county boundary shaded blue and green, amber and pink circles marking surveyed public schools across the city"
+      },
+      {
+        "file": "2024_12_hwash.png",
+        "alt": "Tiled outdoor handwashing station with a row of taps in a school compound, fed by a large black water tank, with single-storey classrooms behind"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": true
+  },
+  {
+    "slug": "nyahururu-wash-programme-baseline",
+    "legacySlug": "nyahururu-wash-program-area-wpa-baseline-survey",
+    "sourceUrl": "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/",
+    "title": "Nyahururu WASH Programme Area Baseline Survey, Laikipia West",
+    "summary": "Mixed-methods baseline of WASH knowledge, attitudes and practices across households, schools, churches and health facilities in Marmanet and Githiga wards, Laikipia West.",
+    "client": null,
+    "funder": "Cross Catholic Outreach, Catholic Diocese of Nyahururu and Living Water Service Center",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Laikipia West, Laikipia County",
+      "Marmanet Ward",
+      "Githiga Ward"
+    ],
+    "year": "2024",
+    "duration": "60 days (September to October 2024)",
+    "type": "baseline",
+    "sectors": [
+      "health-nutrition",
+      "climate-environment"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence",
+      "gis-climate"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "education",
+      "gender",
+      "health",
+      "wash"
+    ],
+    "challenge": [
+      "The Laikipia West WASH Programme Area covers Marmanet and Githiga wards. The programme takes a holistic, integrated approach to access to safe water, sanitation and hygiene, waste management, spiritual development, environmental stewardship and disaster preparedness.",
+      "The baseline was commissioned to establish knowledge, attitudes and practices among community members, schools, churches and health facilities across six themes: water access; sanitation and waste management; hygiene and menstrual health management; environmental stewardship; disaster preparedness; and church engagement in development and evangelisation."
+    ],
+    "approach": [
+      "The study used a mixed-methods design referenced to the WHO and UNICEF JMP guides and questionnaires for WASH in households, schools and health facilities. A desk study and document review shaped the tools and aligned the questions with the programme's six thematic areas and previous assessments, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
+      "Questionnaires were programmed in KoBo Toolbox and loaded onto mobile devices. After two days of training and a pre-test that identified and resolved problems in the questionnaires, research assistants entered data directly in KoBo Collect and submitted it to the main server at the end of each day.",
+      "Data was cleaned to remove improbable, impossible and inconsistent responses. Descriptive statistics were generated for each question, and qualitative data was thematically coded against the research questions to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team, and their comments were incorporated into the final baseline report.",
+      "A web map of the WASH Programme Area, showing community resources, schools, health facilities, churches and ward boundaries, was published alongside the survey."
+    ],
+    "methods": [
+      "Mixed-methods household and institutional survey",
+      "WHO/UNICEF JMP WASH guides and questionnaires",
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "KoBo Toolbox and KoBo Collect mobile data collection",
+      "Descriptive statistics and thematic coding"
+    ],
+    "deliverables": [
+      "Programmed mobile survey tools",
+      "Findings presentation to the project team",
+      "Draft and final baseline report",
+      "Web map of the Nyahururu WASH Programme Area"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "60"
+      },
+      {
+        "label": "Wards covered",
+        "value": "2"
+      },
+      {
+        "label": "Thematic areas",
+        "value": "6"
+      },
+      {
+        "label": "Enumerator training",
+        "value": "2 days"
+      },
+      {
+        "label": "Period",
+        "value": "September to October 2024"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 28,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2024_10_map1.jpg",
+        "alt": "Satellite web map with the WASH programme area shaded red and dotted with coloured markers for community resources, schools, health facilities and churches, with a layer legend in the top right corner"
+      },
+      {
+        "file": "2022_01_IMG_20211214_113538_390.jpg",
+        "alt": "Pupils in white shirts and green shorts and skirts crossing a dusty school compound between classroom blocks, with an elevated water tank and a black plastic water tank in the background"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": false
+  },
+  {
+    "slug": "nyakach-wash-programme-baseline",
+    "legacySlug": "nyakach_baseline_survey_wash_kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/nyakach_baseline_survey_wash_kenya/",
+    "title": "Nyakach WASH Programme Area Baseline Survey, Kisumu County",
+    "summary": "Mixed-methods KAP survey of water, sanitation, hygiene and church engagement for Living Water's WASH Programme Area in South and West Nyakach, Kisumu County.",
+    "client": "Living Water Service Center (LWSC)",
+    "funder": "Living Water International",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Nyakach, Kisumu County",
+      "South Nyakach",
+      "West Nyakach"
+    ],
+    "year": "2018",
+    "duration": "60 days (January to April 2018)",
+    "type": "baseline",
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "Living Water Service Center (LWSC) runs a WASH Programme Area in South and West Nyakach that aims to improve the physical, spiritual and social wellbeing of 83,896 people.",
+      "The programme has four expected outcomes: raising community access to sustainable safe water from 42% to 85%; raising adoption of proper sanitation and hygiene practices from 44% to 80%; raising the share of churches engaged in WASH development from 15% to 90%; and increasing community resilience, all by December 2026.",
+      "LWSC commissioned the study to assess knowledge, attitudes and practices on Christian witness, water, sanitation and hygiene in the community and to provide foundational information for the programme area, so that results could inform changes to programme design."
+    ],
+    "approach": [
+      "The study used a mixed-methods design. A desk study and document review shaped the survey tools and aligned the questions with the programme's objectives, outputs, outcomes and previous assessments, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
+      "Enumerators were recruited and trained, translations were agreed jointly for consistency, and the tools were pre-tested through role-play and revised before 20 days of data collection.",
+      "Data was cleaned to remove improbable, impossible and inconsistent responses. Descriptive statistics were generated for each question, and qualitative data was thematically coded against the research questions to triangulate the quantitative findings."
+    ],
+    "outcome": [
+      "Key findings were presented to the project team, and their comments were incorporated into the final report."
+    ],
+    "methods": [
+      "Mixed-methods KAP survey",
+      "Desk study and document review",
+      "Semi-structured interviews",
+      "Focus group discussions (FGDs)",
+      "Key informant interviews (KIIs)",
+      "Descriptive statistics and thematic coding"
+    ],
+    "deliverables": [
+      "Survey tools",
+      "Findings presentation to the project team",
+      "Draft and final report"
+    ],
+    "keyFacts": [
+      {
+        "label": "Programme reach",
+        "value": "83,896 people"
+      },
+      {
+        "label": "Project days",
+        "value": "60"
+      },
+      {
+        "label": "Data collection",
+        "value": "20 days"
+      },
+      {
+        "label": "Period",
+        "value": "January to April 2018"
+      },
+      {
+        "label": "Contract value",
+        "value": "KES 3,200,000"
+      }
+    ],
+    "images": [
+      {
+        "file": "2021_01_IMG-20201214-WA0038-2.jpg",
+        "alt": "A woman washes clothes under a piped outlet at a stone-walled protected spring while others wait on the steps with coloured basins and yellow jerrycans"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "unhcr-protection-livelihoods-tpm-mudug-galgadud",
+    "legacySlug": "protection_livelihood_tpm_somalia",
+    "sourceUrl": "https://gartsafrica.com/projects/protection_livelihood_tpm_somalia/",
+    "title": "Third-Party Monitoring of Community-Based Protection, Livelihoods and Capacity Development, Mudug and Galgadud",
+    "summary": "Third-party monitoring of a UNHCR project delivering protection and livelihoods support to about 20,500 IDPs and 4,000 host community members in six districts of Mudug and Galgadud.",
+    "client": null,
+    "funder": "UNHCR",
+    "partners": [],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Galkacyo District",
+      "Hobyo District",
+      "Dhusamareb District",
+      "Adaado District",
+      "Balanbale District",
+      "Abudwak District",
+      "Mudug Region",
+      "Galgadud Region"
+    ],
+    "year": "2020",
+    "duration": "10 days (October 2020)",
+    "type": "third-party-monitoring",
+    "sectors": [
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [],
+    "challenge": [
+      "IDP settlements in Mudug and Galgadud had grown because of evictions, drought and conflict, and violence against women and girls was part of that picture.",
+      "The UNHCR-funded project aimed to improve the livelihoods and protection of about 20,500 IDPs and 4,000 vulnerable host community members in Galkacyo, Hobyo, Dhusamareb, Adaado, Balanbale and Abudwak districts through community-centred protection and livelihoods services: support for survivors of sexual and gender-based violence (medical, material, legal and psychosocial), small business support and core relief items. UNHCR required an independent third-party monitoring (TPM) report on project activities."
+    ],
+    "approach": [
+      "A GARTS consultant led data analysis and report development for the monitoring exercise.",
+      "The exercise used quantitative methods with primary and secondary data. Beneficiaries were interviewed remotely by phone using a structured questionnaire in KoBo Collect, targeting household heads, their spouses or another knowledgeable adult household member. Respondents were drawn by systematic random sampling from the beneficiary master list to give a statistically representative sample, and CBI documents were reviewed.",
+      "Enumerators were trained on the survey methodology, interview techniques and ethical considerations. Informed consent was obtained from every respondent, participation was voluntary, and no information was linked to any individual.",
+      "Analysis used frequencies, averages, percentages and proportions, with cross-tabulations to compare respondent groups, triangulated against cash distribution records, payment sheets and master beneficiary lists and validated through feedback sessions with the assessment team."
+    ],
+    "outcome": [
+      "UNHCR received a TPM report presenting the results in tables and charts for ease of interpretation."
+    ],
+    "methods": [
+      "Remote phone survey with structured questionnaire (KoBo Collect)",
+      "Systematic random sampling from beneficiary master list",
+      "Document review (CBI documents)",
+      "Descriptive statistics and cross-tabulation",
+      "Triangulation with payment sheets and beneficiary lists"
+    ],
+    "deliverables": [
+      "Third-party monitoring report with tables and charts"
+    ],
+    "keyFacts": [
+      {
+        "label": "IDPs targeted by project",
+        "value": "About 20,500"
+      },
+      {
+        "label": "Host community members targeted",
+        "value": "4,000"
+      },
+      {
+        "label": "Districts covered",
+        "value": "6"
+      },
+      {
+        "label": "Project days",
+        "value": "10"
+      },
+      {
+        "label": "Period",
+        "value": "October 2020"
+      },
+      {
+        "label": "Contract value",
+        "value": "USD 15,000"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "thin",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "dimes-idms-multi-project-me-system",
+    "legacySlug": "development-of-data-and-information-me-system-dimes",
+    "sourceUrl": "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/",
+    "title": "DIMES IDMS: Multi-Project Management and M&E System",
+    "summary": "A web-based M&E platform built by GARTS for development organisations, bringing data collection, KPI tracking, budgets, reports and maps for many projects into one system.",
+    "client": null,
+    "funder": null,
+    "partners": [],
+    "countries": [],
+    "locations": [],
+    "year": null,
+    "duration": null,
+    "type": "digital-product",
+    "sectors": [
+      "agriculture-food-systems",
+      "climate-environment",
+      "education-social-development",
+      "enterprise-private-sector",
+      "health-nutrition",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "digital-systems",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "dimes-idms"
+    ],
+    "legacyClusters": [
+      "agriculture",
+      "climate-adaptation",
+      "climate-change",
+      "data-systems",
+      "education",
+      "enterprise",
+      "gender",
+      "health",
+      "livestock",
+      "nutrition",
+      "protection"
+    ],
+    "challenge": [
+      "Development organisations need to plan, implement, monitor and report on several projects at once while keeping every project aligned with organisational strategy. Data often sits across different collection tools and archives, and much of it relates to sensitive work with vulnerable people.",
+      "The requirement was a centralised, web-based system with automated data aggregation, API integration with existing data sources, real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy and results tracking."
+    ],
+    "approach": [
+      "GARTS EA designed and built DIMES IDMS as its own platform for real-time collection, aggregation, monitoring and analysis of programme and project goals, outcomes, outputs and activities. Core modules cover multi-project management, a KPI tracker, form management (including GPS coordinates, photos, Likert scales, numeric and open-ended questions) and a budget tracker that links inputs to results.",
+      "Integration features connect the system to platforms organisations already use, including KoboCollect, Google Docs, Ona.io, SurveyCTO and CommCare, through APIs. Further modules handle media uploads for success stories, report uploads with a tiered review and approval workflow, maps of activities and beneficiaries, and a feedback and complaints mechanism (FCRM) that accepts anonymous submissions.",
+      "Administrative and user interfaces were built with Java and a JavaScript progressive web app communicating with a PostgreSQL backend, using React-based libraries for the web interface and React Native for the mobile app. The architecture is organised in six layers: data collection (mobile and offline), secure central storage, processing (validation, quality control and a KPI analytics engine), presentation (real-time dashboards), security (access control, authentication, encryption and audit trails) and integration (third-party APIs, data import and export)."
+    ],
+    "outcome": [
+      "DIMES IDMS is a live multi-user platform at dimes-system.com that lets several users log in and work with the dashboard at the same time."
+    ],
+    "methods": [
+      "Java and JavaScript progressive web app",
+      "PostgreSQL",
+      "React-based web interface",
+      "React Native mobile app",
+      "API integration (KoboCollect, Google Docs, Ona.io, SurveyCTO, CommCare)",
+      "Role-based access control and audit trails"
+    ],
+    "deliverables": [
+      "Web-based multi-project M&E platform",
+      "Mobile data collection app with offline capability",
+      "KPI and budget trackers",
+      "Form builder",
+      "Report review and approval workflow",
+      "Maps module",
+      "Feedback and complaints (FCRM) module"
+    ],
+    "keyFacts": [
+      {
+        "label": "Platform",
+        "value": "Web and mobile"
+      },
+      {
+        "label": "Architecture layers",
+        "value": "6"
+      },
+      {
+        "label": "Live product",
+        "value": "https://www.dimes-system.com/"
+      }
+    ],
+    "images": [
+      {
+        "file": "2025_10_Cloud-system-3.png",
+        "alt": "DIMES Cloud System homepage with the headline 'Your Data Infrastructure, Simplified' beside a screenshot of the Form Management screen for a project called SCORE"
+      },
+      {
+        "file": "2025_12_Screenshot_20251230-084226.png",
+        "alt": "DIMES Collect mobile app home screen with a Collect New Form button and menu items for drafts, ready to send, sent, download form and delete form"
+      },
+      {
+        "file": "2026_07_IDMS-system-1.jpg",
+        "alt": "DIMES IDMS logo on a black background with the strapline Multi-Project Management, M&E System"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": false
+  },
+  {
+    "slug": "chmp-departmental-data-management-system",
+    "legacySlug": "development-of-departmental-data-management-information-system-mis",
+    "sourceUrl": "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/",
+    "title": "Departmental Data Management Information System for CHMP International",
+    "summary": "A departmental MIS for CHMP International in Kenya, built over 45 days in 2022 to collect, store, analyse and visualise data for policy, coordination and operational managers.",
+    "client": "CHMP International, Kenya",
+    "funder": null,
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [],
+    "year": "2022",
+    "duration": "45 days (August to October 2022)",
+    "type": "system-development",
+    "sectors": [],
+    "capabilities": [
+      "digital-systems",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "dimes-idms"
+    ],
+    "legacyClusters": [
+      "data-systems"
+    ],
+    "challenge": [
+      "CHMP International needed a departmental digital system for data collection, aggregation, storage, analysis and visualisation, with KPIs that reflect the results being targeted, the activities that lead to them, their timing and the causal links between them.",
+      "Different people needed different information. Strategic managers (policy level) decide overall budgets and need data for long-term planning; middle managers (coordination level) supervise implementation and need data for short-term plans; operational managers (implementation level) need day-to-day data for immediate decisions."
+    ],
+    "approach": [
+      "KPI development was structured around three questions: what results are targeted and through which activities, who needs to know at each management level, and what they need to know, including the areas to be monitored and how they will be reported.",
+      "The system combined custom-programmed components with open-source tools. Interfaces were built with Java and a JavaScript progressive web app over a PostgreSQL backend, using React-based libraries, with a React Native mobile app. The architecture comprised a desktop-based offline data entry layer, a secure central database, a processing layer for validation, quality control and KPI calculation, real-time dashboards, and a security layer with access control, authentication, encryption and audit trails.",
+      "Work ran in six phases: needs assessment and stakeholder engagement; system design and development; data integration, validation and management; development of a visualisation dashboard; deployment, testing and support; and training and capacity building."
+    ],
+    "outcome": [
+      "The system was handed over with a completion report that included a user manual, a note on compliance with data protection regulations, access and authentication guidelines, and six months of technical and user support."
+    ],
+    "methods": [
+      "Needs assessment and stakeholder engagement",
+      "Java and JavaScript progressive web app",
+      "PostgreSQL",
+      "React-based interface and React Native mobile app",
+      "Desktop-based offline data entry",
+      "Training and capacity building"
+    ],
+    "deliverables": [
+      "Departmental data management information system",
+      "Visualisation dashboard",
+      "Completion report with user manual",
+      "Access and authentication guidelines",
+      "Six months of technical and user support"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Budget",
+        "value": "USD 32,500"
+      },
+      {
+        "label": "Period",
+        "value": "August to October 2022"
+      },
+      {
+        "label": "Management levels served",
+        "value": "3"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "ics-sp-integrated-data-management-system",
+    "legacySlug": "development-of-meal-data-management-system-2",
+    "sourceUrl": "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/",
+    "legacyAliases": [
+      "https://gartsafrica.com/development-of-an-integrated-data-management-system-idms/"
+    ],
+    "title": "Integrated Data Management System (IDMS) for ICS SP",
+    "summary": "A centralised IDMS for Investing in Children and their Societies (ICS SP), covering its programmes in Kenya, Tanzania and Côte d'Ivoire, built in 2025 with results tracking linked to financial data.",
+    "client": "Investing in Children and their Societies (ICS SP)",
+    "funder": null,
+    "partners": [],
+    "countries": [
+      "Kenya",
+      "Tanzania",
+      "Côte d'Ivoire"
+    ],
+    "locations": [],
+    "year": "2025",
+    "duration": "45 days (May to June 2025)",
+    "type": "system-development",
+    "sectors": [
+      "education-social-development",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "digital-systems",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "dimes-idms"
+    ],
+    "legacyClusters": [
+      "data-systems",
+      "enterprise",
+      "gender",
+      "protection"
+    ],
+    "challenge": [
+      "ICS SP runs programmes in Kenya, Tanzania and Côte d'Ivoire that empower community leaders and groups to lead change, create safe schools through a Whole School Approach that engages parents, promote positive caregiving to prevent violence against children and women, and generate evidence to influence laws and policies with local leaders, government and the private sector.",
+      "The organisation needed a centralised, web-based system offering automated data aggregation, API integration with existing data sources, real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy and results tracking linked to financial data. Because ICS SP works with vulnerable children and communities, data security and sensitivity were central requirements."
+    ],
+    "approach": [
+      "GARTS designed the architecture around ICS SP's operational footprint across Africa, with room to expand to other regions. Data collection was supported by installing Kobo on the organisation's own server.",
+      "The solution combined custom-programmed components with open-source tools: Java and a JavaScript progressive web app over a PostgreSQL backend, React-based web interfaces and a React Native mobile app. Six architecture layers covered mobile and offline data collection, a secure central database, processing (validation, quality control and a KPI analytics engine), real-time dashboards, security (access control, authentication, encryption and audit trails) and integration (third-party APIs, data import and export).",
+      "Delivery followed six phases: needs assessment and stakeholder engagement; system design and development; data integration, validation and management; development of a visualisation dashboard; deployment, testing and support; and training and capacity building."
+    ],
+    "outcome": [
+      "ICS SP received a multi-user IDMS together with a completion report containing a user manual, a note on compliance with data protection regulations, access and authentication guidelines, and six months of technical and user support."
+    ],
+    "methods": [
+      "Needs assessment and stakeholder engagement",
+      "Kobo installed on the organisation's server",
+      "Java and JavaScript progressive web app",
+      "PostgreSQL",
+      "React-based interface and React Native mobile app",
+      "API integration with existing data sources",
+      "Training and capacity building"
+    ],
+    "deliverables": [
+      "Integrated Data Management System (web and mobile)",
+      "Visualisation dashboard",
+      "Completion report with user manual",
+      "Access and authentication guidelines",
+      "Six months of technical and user support"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "45"
+      },
+      {
+        "label": "Budget",
+        "value": "USD 35,500"
+      },
+      {
+        "label": "Period",
+        "value": "May to June 2025"
+      },
+      {
+        "label": "Countries covered",
+        "value": "3"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": true
+  },
+  {
+    "slug": "gect-meal-system-leonard-cheshire",
+    "legacySlug": "development-of-meal-data-management-system",
+    "sourceUrl": "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
+    "title": "MEAL Data Management System for the Girls Education Challenge Transition Project",
+    "summary": "A monitoring, evaluation and learning system built for Leonard Cheshire Disability's UK Aid-funded GECT project, supporting girls with disabilities in the Lakes region of Kenya.",
+    "client": "Leonard Cheshire Disability, UK",
+    "funder": "UK Aid",
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [
+      "Mbita",
+      "Migori",
+      "Kisumu East",
+      "Kuria East",
+      "Siaya"
+    ],
+    "year": "2024",
+    "duration": "55 days (January to March 2024)",
+    "type": "system-development",
+    "sectors": [
+      "education-social-development"
+    ],
+    "capabilities": [
+      "digital-systems",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "dimes-idms"
+    ],
+    "legacyClusters": [
+      "data-systems",
+      "education",
+      "gender"
+    ],
+    "challenge": [
+      "Leonard Cheshire Disability was implementing the five-year, UK Aid-funded Girls Education Challenge Transition (GECT) project in Kenya, building on the Girls Education Challenge project that ended in March 2017. GECT aimed to deepen educational and vocational opportunities for girls with disabilities in five sub-districts of the Lakes region: Mbita, Migori, Kisumu East, Kuria East and Siaya.",
+      "The project had a comprehensive monitoring and evaluation framework and needed systems to capture data and evidence on relevance, effectiveness, efficiency, sustainability and impact, and to learn from that evidence and improve practice."
+    ],
+    "approach": [
+      "GARTS designed and developed a MEAL system for real-time collection, aggregation, analysis and visualisation of GECT project data.",
+      "The solution combined custom-programmed components with open-source tools: Java and a JavaScript progressive web app over a PostgreSQL backend, React-based web interfaces and a React Native mobile app. Six architecture layers covered mobile and offline data collection, a secure central database, processing (validation, quality control and a KPI analytics engine), real-time dashboards, security (access control, authentication, encryption and audit trails) and integration (third-party APIs, data import and export).",
+      "Delivery followed six phases: needs assessment and stakeholder engagement; system design and development; data integration, validation and management; development of a visualisation dashboard; deployment, testing and support; and training and capacity building."
+    ],
+    "outcome": [
+      "The system was handed over with a completion report containing a user manual, a note on compliance with data protection regulations, access and authentication guidelines, and six months of technical and user support."
+    ],
+    "methods": [
+      "Needs assessment and stakeholder engagement",
+      "Java and JavaScript progressive web app",
+      "PostgreSQL",
+      "React-based interface and React Native mobile app",
+      "Mobile and offline data collection",
+      "Training and capacity building"
+    ],
+    "deliverables": [
+      "MEAL data management system (web and mobile)",
+      "Visualisation dashboard",
+      "Completion report with user manual",
+      "Access and authentication guidelines",
+      "Six months of technical and user support"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "55"
+      },
+      {
+        "label": "Budget",
+        "value": "USD 42,500"
+      },
+      {
+        "label": "Period",
+        "value": "January to March 2024"
+      },
+      {
+        "label": "Sub-districts covered by GECT",
+        "value": "5"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": true,
+    "featured": false
+  },
+  {
+    "slug": "dimes-bi-analytics-dashboard",
+    "legacySlug": "dimes-bi-intelligence-and-analytics-dashboard",
+    "sourceUrl": "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/",
+    "title": "DIMES BI: Cloud Intelligence and Analytics Dashboard",
+    "summary": "A cloud KPI and GIS dashboard builder from GARTS that aggregates programme data from existing collection tools into real-time indicator, budget and map views.",
+    "client": null,
+    "funder": null,
+    "partners": [],
+    "countries": [],
+    "locations": [],
+    "year": null,
+    "duration": null,
+    "type": "digital-product",
+    "sectors": [
+      "education-social-development",
+      "enterprise-private-sector"
+    ],
+    "capabilities": [
+      "data-intelligence",
+      "digital-systems"
+    ],
+    "solutions": [
+      "dimes-bi"
+    ],
+    "legacyClusters": [
+      "data-systems",
+      "education",
+      "enterprise"
+    ],
+    "challenge": [
+      "Organisations in the development space need to see whether programmes and projects are meeting their goals without wading through every data point, and their data is often spread across collection platforms and archives.",
+      "The requirement was a centralised, web-based dashboard with automated aggregation, API integration with existing sources, real-time monitoring and visualisation, secure role-based access, a multi-level data hierarchy and results tracking, built with care for the sensitive nature of each organisation's work."
+    ],
+    "approach": [
+      "GARTS EA built DIMES BI as an analytics dashboard for programme and project KPIs across outcomes, outputs and activities. It includes project monitoring and reporting that can be updated during implementation, a KPI tracker focused on the indicators that reflect success and impact, and a budget tracker linking financial inputs to results.",
+      "The dashboard integrates through APIs with platforms organisations already use, including KoboCollect, Google Docs, Ona.io, SurveyCTO and CommCare, and maps results geographically to show where activities happen, where beneficiaries are and how results vary by location.",
+      "Its architecture comprises a secure central database, a processing layer for validation, quality control and KPI calculation, real-time dashboards, a security layer with access control, authentication, encryption and audit trails, and an integration layer for third-party APIs and data import and export."
+    ],
+    "outcome": [
+      "DIMES BI is live at bi.dimes-system.com as a multi-user dashboard that several users can log in to and work with at the same time."
+    ],
+    "methods": [
+      "API integration (KoboCollect, Google Docs, Ona.io, SurveyCTO, CommCare)",
+      "KPI analytics engine",
+      "GIS mapping",
+      "Role-based access control and audit trails"
+    ],
+    "deliverables": [
+      "Cloud KPI dashboard builder",
+      "KPI tracker",
+      "Budget tracker",
+      "Maps module"
+    ],
+    "keyFacts": [
+      {
+        "label": "Live product",
+        "value": "https://bi.dimes-system.com/"
+      }
+    ],
+    "images": [
+      {
+        "file": "2026_04_BI-4.png",
+        "alt": "DIMES BI Outputs and Indicators screen showing a radar chart of achievement by indicator and grouped bar charts comparing baseline, current and target values for coverage and timeliness"
+      },
+      {
+        "file": "2026_04_BI-3.png",
+        "alt": "DIMES BI logo with the strapline Cloud Intelligence and Analytics on a dark background"
+      }
+    ],
+    "caseStudyStrength": "thin",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "jirani-msme-digital-marketplace",
+    "legacySlug": "jirani-a-digital-marketplace-for-msmes-in-africa",
+    "sourceUrl": "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/",
+    "title": "Jirani: Digital Marketplace for MSMEs in Africa",
+    "summary": "Jirani is GARTS's white-label, mobile-first marketplace for African MSMEs, with mobile money payments, seller tools, bookkeeping and full WhatsApp commerce in English and Swahili.",
+    "client": null,
+    "funder": null,
+    "partners": [],
+    "countries": [],
+    "locations": [],
+    "year": null,
+    "duration": "85 days",
+    "type": "digital-product",
+    "sectors": [
+      "enterprise-private-sector",
+      "agriculture-food-systems"
+    ],
+    "capabilities": [
+      "digital-systems"
+    ],
+    "solutions": [
+      "jirani"
+    ],
+    "legacyClusters": [
+      "agriculture",
+      "data-systems",
+      "enterprise"
+    ],
+    "challenge": [
+      "African micro, small and medium enterprises sell in markets shaped by low bandwidth, mobile-first usage and a wide mix of payment methods, which the platform was designed to address."
+    ],
+    "approach": [
+      "GARTS developed Jirani as a proprietary marketplace refined from real-world deployment experience. Core features include multi-category product catalogues, end-to-end order management, multi-channel payments (mobile money, cards and bank) with escrow, a seller dashboard for inventory, sales analytics and customers, and verified reviews and seller ratings.",
+      "Business support features add AI-powered market linkage between suppliers and buyers, bookkeeping with invoicing, expense tracking and OCR receipts, virtual and physical events with matchmaking, multi-carrier logistics integration and SEO-optimised digital microsites with custom domains.",
+      "A WhatsApp channel lets buyers discover products, manage a cart, check out, track orders, reach a 24/7 chatbot with escalation to a human agent and manage their accounts, in English and Swahili, with messages queued offline and synced when connected.",
+      "Jirani is built as a customisable, scalable white-label platform that donors, financial institutions and MSMEs can adopt, with a centralised web architecture and API integration with existing data sources. Development ran in six phases, from needs assessment through core and advanced feature build, data integration, analytics dashboards, deployment and testing, to training and capacity building."
+    ],
+    "outcome": [
+      "Jirani is available as a live demo store, and the platform is offered to donors, financial institutions and MSME programmes as a white-label marketplace."
+    ],
+    "methods": [
+      "Mobile-first web platform",
+      "Mobile money, card and bank payments with escrow",
+      "WhatsApp commerce with chatbot",
+      "AI-powered business matching",
+      "OCR receipt capture"
+    ],
+    "deliverables": [
+      "White-label digital marketplace",
+      "Seller dashboard",
+      "WhatsApp commerce channel",
+      "Bookkeeping module",
+      "Digital microsites",
+      "Analytics and visualisation dashboards"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "85"
+      },
+      {
+        "label": "Languages",
+        "value": "English, Swahili"
+      },
+      {
+        "label": "Live demo",
+        "value": "https://jirani-mu.vercel.app/"
+      }
+    ],
+    "images": [
+      {
+        "file": "2025_10_Jirani1.png",
+        "alt": "Jirani homepage hero reading 'Run Your Business Online, Anywhere - FAST!' with links to features, benefits and a free trial"
+      },
+      {
+        "file": "2025_10_Jirani4.png",
+        "alt": "Orange Jirani call-to-action section headed 'Ready to Transform Your Business?' highlighting a free trial, five-minute setup and mobile-first payments"
+      }
+    ],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "ofsp-hub-marketplace-kenya",
+    "legacySlug": "ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya",
+    "sourceUrl": "https://gartsafrica.com/projects/ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya/",
+    "title": "OFSP Hub: Digital Marketplace for Orange-Fleshed Sweet Potato Value Chain Actors in Kenya",
+    "summary": "A mobile-first digital marketplace linking OFSP farmers, buyers, traders, extension advisers and service providers in Kenya, with payments, stock management and WhatsApp ordering.",
+    "client": null,
+    "funder": null,
+    "partners": [],
+    "countries": [
+      "Kenya"
+    ],
+    "locations": [],
+    "year": null,
+    "duration": null,
+    "type": "digital-product",
+    "sectors": [
+      "agriculture-food-systems",
+      "enterprise-private-sector"
+    ],
+    "capabilities": [
+      "digital-systems"
+    ],
+    "solutions": [
+      "ofsp-connect"
+    ],
+    "legacyClusters": [
+      "agriculture",
+      "data-systems",
+      "enterprise",
+      "gender"
+    ],
+    "challenge": [
+      "Actors in Kenya's orange-fleshed sweet potato (OFSP) value chain, from farmers and producers to buyers, traders, extension and advisory services, and logistics, training and technology providers, operate in markets shaped by low bandwidth, mobile-first usage and diverse payment methods."
+    ],
+    "approach": [
+      "GARTS designed and developed a digital marketplace for OFSP value chain actors, refined from real-world deployment experience. It provides product catalogues, order management, multi-channel payments (mobile money, cards and bank) with escrow, a seller dashboard, verified reviews and ratings, AI-powered buyer and supplier matching, bookkeeping, events, logistics integration and digital microsites.",
+      "A WhatsApp channel supports product discovery, cart and checkout, order tracking, a 24/7 chatbot with human escalation and account management in English and Swahili, with offline message queuing.",
+      "The marketplace is a scalable white-label platform with a centralised web architecture and API integration with existing data sources. Development followed six phases, from needs assessment and stakeholder engagement through feature build, data integration, analytics dashboards, deployment and testing, to training and capacity building."
+    ],
+    "outcome": [
+      "The OFSP marketplace is live online. Screenshots on the project page show an aggregation centre dashboard for stock in and out, ward receipts, order processing, buyer matching, inventory, reports and farmer records."
+    ],
+    "methods": [
+      "Mobile-first web platform",
+      "Mobile money, card and bank payments with escrow",
+      "WhatsApp commerce with chatbot",
+      "AI-powered buyer and supplier matching"
+    ],
+    "deliverables": [
+      "OFSP digital marketplace",
+      "Aggregation centre stock management dashboard",
+      "WhatsApp commerce channel",
+      "Analytics and visualisation dashboards"
+    ],
+    "keyFacts": [
+      {
+        "label": "Value chain actor groups",
+        "value": "Farmers and producers; buyers and traders; extension and advisory services; service providers"
+      },
+      {
+        "label": "Live platform",
+        "value": "https://ofsp-value-chain.aura.build/"
+      }
+    ],
+    "images": [
+      {
+        "file": "2026_02_OFSP-1-1.png",
+        "alt": "OFSP marketplace centre dashboard with menu items for stock in, receive from ward, stock out, order processing, buyer matching, inventory, reports and farmers, plus current stock and capacity gauge panels"
+      },
+      {
+        "file": "2026_10_ofsp.png",
+        "alt": "OFSP Connect web page section 'Why OFSP Connect?' with cards for improved market linkages, better coordination, transparency and traceability, and inclusive digital access via web, SMS and USSD"
+      },
+      {
+        "file": "2026_02_OFSP-2.jpg",
+        "alt": "Whole and sliced orange-fleshed sweet potatoes with the overlaid title OFSP Hub Marketplace"
+      }
+    ],
+    "caseStudyStrength": "thin",
+    "featuredCandidate": false,
+    "featured": false
+  },
+  {
+    "slug": "unhcr-somalia-cbi-post-distribution-monitoring",
+    "legacySlug": "unhcr_somalia_pdm",
+    "sourceUrl": "https://gartsafrica.com/projects/unhcr_somalia_pdm/",
+    "title": "Post-Distribution Monitoring of UNHCR Cash-Based Interventions in Somalia",
+    "summary": "Data cleaning, qualitative coding, analysis and reporting by a GARTS consultant for the PDM of UNHCR's multi-purpose and NFI cash assistance to displaced people in six Somali districts, 2023.",
+    "client": null,
+    "funder": "UNHCR",
+    "partners": [
+      "HIJRA"
+    ],
+    "countries": [
+      "Somalia"
+    ],
+    "locations": [
+      "Dollow District",
+      "Baidoa District",
+      "Dhobley District",
+      "Beledweyne District",
+      "Bosaso District",
+      "Kismayu District"
+    ],
+    "year": "2023",
+    "duration": "60 days (February to June 2023)",
+    "type": "post-distribution-monitoring",
+    "sectors": [
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence"
+    ],
+    "solutions": [],
+    "legacyClusters": [
+      "climate-adaptation",
+      "climate-change",
+      "enterprise",
+      "protection",
+      "wash"
+    ],
+    "challenge": [
+      "As part of its drought response, UNHCR provided multi-purpose and non-food item (NFI) cash-based interventions (CBI) to displaced households, refugees and asylum seekers in Somalia. Households in the camps faced inadequate food, poor WASH facilities and a lack of basic items, and many experienced depression and stress. The CBI aimed to improve their psychosocial well-being by helping them meet needs such as food, shelter and accommodation.",
+      "The post-distribution monitoring assessed how the cash was delivered, how recipients experienced the programme, how far the assistance met their most pressing needs, what needs remained unmet and which coping strategies they used, and how the transfers contributed to outcomes: meeting immediate consumption needs, access to secure shelter, improved well-being and psychosocial well-being, and reduced reliance on harmful coping strategies."
+    ],
+    "approach": [
+      "A GARTS consultant led data analysis and report development. The consultant built data cleaning and coding frameworks and ran cross-tabulations of related variables to check consistency and internal logic, correcting errors before analysis began.",
+      "Qualitative data, collected mainly through key informant interviews and focus group discussions, was analysed through thematic coding in NVivo: passages linked by common themes were indexed into categories and aggregated into summary reports. Quantitative analysis produced descriptive statistics (frequencies, proportions and averages) for each indicator."
+    ],
+    "outcome": [
+      "Draft reports were reviewed by the project team and refined into the final report. After submission, the consultant also reviewed and updated the existing M&E plan with figures, targets and data sources."
+    ],
+    "methods": [
+      "Key informant interviews (KIIs)",
+      "Focus group discussions (FGDs)",
+      "Data cleaning with cross-tabulation consistency checks",
+      "Thematic coding in NVivo",
+      "Descriptive statistics"
+    ],
+    "deliverables": [
+      "Data cleaning and coding frameworks",
+      "Draft and final PDM reports",
+      "Updated M&E plan with figures and targets"
+    ],
+    "keyFacts": [
+      {
+        "label": "Project days",
+        "value": "60"
+      },
+      {
+        "label": "Budget",
+        "value": "USD 95,000"
+      },
+      {
+        "label": "Period",
+        "value": "February to June 2023"
+      },
+      {
+        "label": "Districts covered",
+        "value": "6"
+      }
+    ],
+    "images": [],
+    "caseStudyStrength": "partial",
+    "featuredCandidate": false,
+    "featured": false
+  }
+]

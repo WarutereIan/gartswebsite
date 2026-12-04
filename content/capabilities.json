@@ -1,0 +1,580 @@
+[
+  {
+    "slug": "research-advisory",
+    "title": "Research & Advisory",
+    "shortTitle": "Research & Advisory",
+    "summary": "Baselines, evaluations, impact assessments and third-party monitoring that give programmes credible, field-tested evidence for decisions.",
+    "intro": [
+      "Our core expertise is monitoring and evaluation, research and capacity development. We respond to the fast-growing need for impact assessment, evaluation and data analytics capacity, and we promote innovative solutions that create lasting impact at community, national and global levels.",
+      "We support governmental and non-governmental organisations and communities working on food security, climate change, peaceful co-existence, inclusive governance and sustainable socio-economic development. We believe that collecting, reporting and sharing quality information openly and transparently strengthens technical and financial operations and helps programmes reach their development goals.",
+      "Our approach is participatory, context-driven and results-oriented, so that everyone from communities to policymakers gets value from the evidence. We have conducted monitoring, evaluations and surveys across Kenya, Uganda, Ethiopia, Tanzania and Somalia."
+    ],
+    "problems": [
+      "Project designs that are not grounded in a clear baseline or in community priorities",
+      "No credible, independent measure of whether an intervention achieved its intended results",
+      "Limited access to project sites in remote or post-conflict settings, making independent verification difficult",
+      "Survey data of uncertain quality, collected without adequate enumerator training or supervision",
+      "Donor and accountability requirements for third-party monitoring of humanitarian assistance",
+      "Weak in-house analytics and M&E capacity within implementing teams"
+    ],
+    "services": [
+      {
+        "title": "Programme design and baseline studies",
+        "body": "Rigorous baseline surveys, Knowledge, Attitudes and Practices (KAP) surveys and needs assessments that inform project design and align interventions with community priorities."
+      },
+      {
+        "title": "Evaluation and impact assessment",
+        "body": "Mid-term and end-line evaluations and impact assessments using both quantitative and qualitative methods, covering resilience and adaptive programmes, livelihoods and food security, social protection and safety nets, cash transfers, health, climate change and construction."
+      },
+      {
+        "title": "Third-party monitoring",
+        "body": "Independent monitoring of humanitarian and development interventions, including project and activity monitoring and post-distribution monitoring of cash-based assistance."
+      },
+      {
+        "title": "Nutrition coverage and specialised surveys",
+        "body": "SLEAC and SQUEAC coverage surveys and infant and young child feeding (IYCF) surveys."
+      },
+      {
+        "title": "Vulnerability, risk and inequality assessment",
+        "body": "Assessment of socio-economic shocks, vulnerability (food security and livelihoods), risk management mechanisms and coping strategies, and social inequality."
+      },
+      {
+        "title": "Monitoring systems and capacity development",
+        "body": "M&E frameworks, results chains and digital data systems that track progress in real time, alongside research, training and technical support to build institutional and socio-economic capacity."
+      }
+    ],
+    "deliverables": [
+      "Baseline, KAP and needs assessment reports",
+      "Mid-term and final evaluation reports",
+      "Impact assessment reports",
+      "Third-party monitoring reports",
+      "Post-distribution monitoring reports",
+      "Survey tools and programmed mobile questionnaires",
+      "Draft reports for client review and presentations of key findings",
+      "Coverage and programme area maps"
+    ],
+    "methods": [
+      "Mixed methods (quantitative and qualitative)",
+      "Household and school surveys",
+      "Key informant interviews (KIIs)",
+      "Focus group discussions (FGDs)",
+      "KAP surveys",
+      "SLEAC and SQUEAC coverage surveys",
+      "Systematic random sampling from beneficiary lists",
+      "Mobile data collection with KoboToolbox and Kobo Collect",
+      "Thematic coding and analysis of qualitative data",
+      "Data cleaning and descriptive statistics",
+      "Anthropometric measurement",
+      "Enumerator training on survey methodology and questionnaires",
+      "Supervisor review of completed questionnaires, interview duration and 'don't know' and refusal rates",
+      "Field team debriefs every 2 to 3 days",
+      "Pre-fieldwork risk analysis with local administrative authorities",
+      "Informed consent and assent in local languages",
+      "Do No Harm"
+    ],
+    "qualityAssurance": [
+      {
+        "title": "Fieldwork quality control",
+        "body": "Enumerators are trained on the survey methodology, data collection techniques and a detailed review of every question and instruction before fieldwork begins. Lead supervisors read through completed questionnaires on the smartphones to check that all questions are recorded correctly, and verify interviews per enumerator per day, start and end times, interview length and the rate of 'don't know' and 'refused' answers. Debriefing sessions are held with enumerators after two to three days of fieldwork to resolve any problems."
+      },
+      {
+        "title": "Operational risk management",
+        "body": "We work in post-conflict environments while protecting the integrity of clients, stakeholders and our own team. We assess accessibility in enumeration areas so we can reach as many remote locations as possible without endangering staff or compromising data quality, and we engage local administrative authorities before fieldwork to analyse risks to health and security at project sites."
+      },
+      {
+        "title": "Ethical assurance",
+        "body": "Informed consent is obtained from every respondent in their local language, explaining the purpose of the survey, its risks and benefits and how confidentiality is protected. Adults sign or thumbprint a consent form; for minors under 18, a parent or legal guardian gives consent and the minor signs an assent form. We follow the Do No Harm policy and respect local operational policies and religious practices throughout."
+      }
+    ],
+    "countries": [
+      "Kenya",
+      "Uganda",
+      "Ethiopia",
+      "Tanzania",
+      "Somalia"
+    ],
+    "relatedSolutions": [
+      "dimes-collect",
+      "dimes-idms"
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/final-evaluation-of-dipak-ii-project-in-kenya/",
+      "https://gartsafrica.com/projects/evaluation_dipak_kerio_valley/",
+      "https://gartsafrica.com/projects/iycf-knowledge-attitude-and-practices-kap-evaluation/",
+      "https://gartsafrica.com/projects/af-2-iycf-kap-final-evaluation/",
+      "https://gartsafrica.com/projects/iycf_kap_survey_somalia/",
+      "https://gartsafrica.com/projects/final-evaluation-of-one-health-project-in-kenya-ethiopia-border/",
+      "https://gartsafrica.com/projects/evaluation_one_health_approach_kenya/",
+      "https://gartsafrica.com/projects/evaluation-of-school-feeding-program-in-kenya/",
+      "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/",
+      "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/",
+      "https://gartsafrica.com/projects/nyakach_baseline_survey_wash_kenya/",
+      "https://gartsafrica.com/projects/butere_evaluation_wash_kenya/",
+      "https://gartsafrica.com/projects/evaluation_score_project_isiolo_county/",
+      "https://gartsafrica.com/projects/mid-term_evaluation_score_isiolo_county/",
+      "https://gartsafrica.com/projects/evaluation_jijue_health_leadership_kakenya/",
+      "https://gartsafrica.com/projects/hlp_assessment_somalia/",
+      "https://gartsafrica.com/projects/baseline_survey_dmdp_programme/",
+      "https://gartsafrica.com/projects/evaluation_creatives_industry_kenya/",
+      "https://gartsafrica.com/projects/evaluation_education_in_emergencies_kakuma/",
+      "https://gartsafrica.com/projects/evaluation_rise_project_kakuma/",
+      "https://gartsafrica.com/projects/evaluation_integrated_bmz_somalia/",
+      "https://gartsafrica.com/projects/education_refugees_tpm_somalia/",
+      "https://gartsafrica.com/projects/education_shelter_tpm_somalia/",
+      "https://gartsafrica.com/projects/gbv_prevention_response_tpm_somalia/",
+      "https://gartsafrica.com/projects/protection_livelihood_tpm_somalia/",
+      "https://gartsafrica.com/projects/unhcr_somalia_pdm/"
+    ],
+    "relatedInsightUrls": [
+      "https://gartsafrica.com/sleac-survey-otp-coverage-2023-somalia/",
+      "https://gartsafrica.com/sleac-survey-sfp-coverage-2023-somalia/"
+    ],
+    "images": [
+      {
+        "file": "2025_09_LKM-MTE-51.jpeg",
+        "alt": "Research assistants in high-visibility vests gathered under a tree in a maize field, one recording data on a phone"
+      },
+      {
+        "file": "2025_09_IMG-20250923-WA0014.jpg",
+        "alt": "Community members seated in groups under trees beside a school while research assistants in hi-vis vests facilitate discussions"
+      },
+      {
+        "file": "2025_09_Training-session-Enumerators.jpg",
+        "alt": "Enumerators seated around a U-shaped table during a pre-fieldwork training session"
+      },
+      {
+        "file": "2025_09_Group-photo-for-training-participants.jpg",
+        "alt": "Group photo of training participants holding certificates and documents outside a training venue"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/service/research-development-and-analysis/",
+      "https://gartsafrica.com/service/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/"
+    ],
+    "legacyTitle": "Research, Innovation, Monitoring and Evaluation"
+  },
+  {
+    "slug": "data-intelligence",
+    "title": "Data & Information Systems",
+    "shortTitle": "Data & Intelligence",
+    "summary": "Online systems that help organisations collect, store, analyse and visualise programme data, and capture the knowledge that improves future programming.",
+    "intro": [
+      "Data management systems sit at the centre of research and development operations. They let organisations properly collect, store, analyse and visualise programme data and turn it into meaningful insight, avoiding loss of data quality and tracking project progress more efficiently through early detection of issues and robust storage of evidence.",
+      "Knowledge management systems help organisations create, capture, code, store, share and use practical and organisational knowledge, improving programme quality and future responses by documenting case studies, most significant change stories and community and global impact.",
+      "We design and develop online data management and analysis systems and information and knowledge management systems, combining technologies to deliver timely, accurate, reliable and cost-effective data collection and management in settings from urban to rural."
+    ],
+    "problems": [
+      "Programme data scattered across teams, partners and formats, slowing consolidation and reporting",
+      "Loss of data quality between field collection and reporting",
+      "Problems detected too late to correct course because progress is not tracked in real time",
+      "Multi-project or multi-country portfolios with no single view of indicators and results",
+      "Lessons, case studies and change stories that are not captured or reused",
+      "Indicators that are not SMART or not linked to a results framework"
+    ],
+    "services": [
+      {
+        "title": "M&E and MEAL data management systems",
+        "body": "Design and development of online systems for planning, tracking and monitoring, learning and reporting, including results frameworks, KPI tracking, report review and approval workflows, and feedback and complaints response mechanisms (FCRM)."
+      },
+      {
+        "title": "Digital and real-time monitoring",
+        "body": "Designing SMART indicators and setting up mobile data collection platforms, dashboards and digital reporting systems for timely decision-making."
+      },
+      {
+        "title": "Dashboards and analytics",
+        "body": "Interactive dashboards, KPI analytics, automated reporting and maps that show where activities happen, where beneficiaries are and how results vary by location."
+      },
+      {
+        "title": "Data quality assurance (DQA)",
+        "body": "Processes that ensure accuracy, reliability and consistency in data collection and reporting, including validation and quality control in the processing layer."
+      },
+      {
+        "title": "Knowledge management",
+        "body": "Systems to capture, store and share organisational knowledge, documenting case studies, most significant change stories and community and global impact."
+      },
+      {
+        "title": "Integration and sustainability",
+        "body": "Embedding monitoring systems in organisational processes for long-term use and cost-effectiveness, with APIs linking existing data collection platforms, training and post-deployment support."
+      }
+    ],
+    "deliverables": [
+      "Web-based M&E and MEAL data management systems",
+      "Mobile and offline data collection apps",
+      "Real-time dashboards and KPI analytics",
+      "Design and completion reports",
+      "User manuals and access and authentication guidelines",
+      "Data protection compliance documentation",
+      "Staff training and capacity building",
+      "Six months of technical and user support after deployment"
+    ],
+    "methods": [
+      "Needs assessment and stakeholder engagement",
+      "SMART indicator design",
+      "M&E frameworks and results chains",
+      "Data quality assurance (DQA)",
+      "KPI analytics",
+      "Feedback and complaints response mechanism (FCRM)",
+      "Most significant change stories",
+      "Power BI",
+      "R Shiny",
+      "Salesforce",
+      "PostgreSQL",
+      "React and React Native",
+      "Progressive Web App (PWA)",
+      "API integration with existing data collection platforms",
+      "Access control, data encryption and audit trails"
+    ],
+    "relatedSolutions": [
+      "dimes-idms",
+      "dimes-collect",
+      "dimes-bi"
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/",
+      "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/",
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/",
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
+      "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
+    ],
+    "images": [
+      {
+        "file": "2025_12_New-dimes.png",
+        "alt": "DIMES dashboard screenshot showing organisation strategic goals with KPI cards and a SCORE project goal on climate resilience in Isiolo County"
+      },
+      {
+        "file": "2026_01_web-dimes.png",
+        "alt": "DIMES Cloud System web page with a preview of the form management screen for a SCORE baseline assessment"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/service/data-information-and-knowledge-management/",
+      "https://gartsafrica.com/service/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/"
+    ],
+    "legacyTitle": "Data, Information and Knowledge Management Systems"
+  },
+  {
+    "slug": "gis-climate",
+    "title": "GIS & Climate Intelligence",
+    "shortTitle": "GIS & Climate",
+    "summary": "Maps, spatial analysis and satellite imagery that help clients target interventions, manage agricultural risk and plan for climate change.",
+    "intro": [
+      "We use data and GIS to bring programme information to life through maps, spatial analysis and location-based insight, so organisations can see where change is happening, target interventions more effectively and tell their impact story clearly.",
+      "For sustainable agriculture, we map the variables that affect crop yields, erosion and drought risk, and support crop scouting by identifying problem areas in fields through near-infrared (NIR) satellite imagery analysis and NDVI field health reports. GIS also supports precision farming and land management, from yield and production forecasting to crop health, soil conditions and weather patterns.",
+      "For climate action, we use spatial data to quantify climate-related risks to infrastructure, water resources and natural ecosystems, helping governments and communities anticipate and reduce the impacts of rapid climate change, including modelling changes in species distribution, biodiversity and ecosystem services."
+    ],
+    "problems": [
+      "Problem areas in agricultural fields that are hard to detect before yields suffer",
+      "Uncertainty about crop yields, crop health, soil conditions and weather patterns",
+      "Climate risks to infrastructure, water resources and ecosystems that are not quantified",
+      "Programme data that cannot show where activities, beneficiaries and results are located",
+      "Location decisions for facilities, routes or investments made without spatial evidence",
+      "Messy or incompatible data that is slow to convert into usable databases"
+    ],
+    "services": [
+      {
+        "title": "Crop and field health monitoring",
+        "body": "NIR satellite imagery analysis and NDVI field health reports to identify problem areas, plus crop modelling for yield and production forecasts, crop health and disease detection during the growing cycle, and soil condition monitoring."
+      },
+      {
+        "title": "Climate risk and adaptation analysis",
+        "body": "Quantifying climate-related risks to infrastructure, water resources and natural ecosystems, analysing temperature and precipitation patterns, and modelling changes in species distribution, biodiversity and ecosystem services to inform adaptation strategies."
+      },
+      {
+        "title": "Mapping and data visualisation",
+        "body": "Interactive maps and dashboards that make complex data easy to understand and reveal geographic patterns that tables and charts cannot."
+      },
+      {
+        "title": "Spatial data collection and management",
+        "body": "Gathering, cleaning and managing high-quality location data with GPS and mobile tools."
+      },
+      {
+        "title": "Geoanalytical site selection",
+        "body": "Combining land use, distance to population, demographics, proximity to public transport and main roads, environmentally sensitive areas and client data into a single map layer that pinpoints the best locations for a facility, route or franchise."
+      },
+      {
+        "title": "Spatial modelling and predictive analytics",
+        "body": "Advanced GIS techniques to identify hotspots, assess resource allocation and forecast trends, using demographic, infrastructure and environmental data to guide where to invest and which ventures carry risk."
+      },
+      {
+        "title": "ETL (extract, transform, load)",
+        "body": "Design and implementation of ETL processes to manipulate and convert data for internal databases efficiently."
+      },
+      {
+        "title": "Integration with M&E systems",
+        "body": "Linking GIS with monitoring and evaluation frameworks for real-time, evidence-driven decision-making."
+      }
+    ],
+    "deliverables": [
+      "NDVI field health reports",
+      "Interactive and dynamic online maps",
+      "Programme area and infrastructure maps",
+      "Catchment area analyses",
+      "Site selection map layers",
+      "GIS dashboards",
+      "Geodatabases"
+    ],
+    "methods": [
+      "NIR (near-infrared) satellite imagery analysis",
+      "Normalized Difference Vegetation Index (NDVI)",
+      "Crop modelling for yield and production forecasts",
+      "Temperature and precipitation analysis",
+      "Species distribution and biodiversity modelling",
+      "Catchment area (buffer) analysis",
+      "Hotspot analysis",
+      "Multi-criteria site selection",
+      "Geospatial predictive analytics",
+      "ETL (extract, transform, load)",
+      "GPS and mobile spatial data collection",
+      "ArcGIS",
+      "ArcMap",
+      "QGIS",
+      "Digital elevation models (DEM)",
+      "Geodatabases",
+      "Cartography"
+    ],
+    "relatedSolutions": [
+      "geoportal",
+      "dimes-bi"
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/",
+      "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/",
+      "https://gartsafrica.com/projects/butere_evaluation_wash_kenya/",
+      "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/"
+    ],
+    "relatedInsightUrls": [
+      "https://gartsafrica.com/public-schools-nairobi/",
+      "https://gartsafrica.com/wash-in-public-schools/",
+      "https://gartsafrica.com/nyahururu-wash-program-area-map-2024/",
+      "https://gartsafrica.com/wash-in-laikipia-west/",
+      "https://gartsafrica.com/butere-wpa-evaluation-map/",
+      "https://gartsafrica.com/mapping-of-public-health-centre-in-uganda/",
+      "https://gartsafrica.com/healthcare-for-women-of-reproductive-age-2025/",
+      "https://gartsafrica.com/location-based-salary-in-nairobi/",
+      "https://gartsafrica.com/sleac-survey-otp-coverage-2023-somalia/",
+      "https://gartsafrica.com/sleac-survey-sfp-coverage-2023-somalia/"
+    ],
+    "images": [
+      {
+        "file": "2025_01_WISE-II-Nairobi-1.png",
+        "alt": "Dark-themed map of Nairobi City County with coloured circles marking surveyed public schools"
+      },
+      {
+        "file": "2021_08_LWSC-Butere-Map.png",
+        "alt": "Satellite basemap of the Butere programme area outlined in red, with markers for water points, health facilities and schools"
+      },
+      {
+        "file": "2025_03_Public-Health-Centres-Maping-in-Uganda.png",
+        "alt": "Three web map panels of Emurkea Health Centre on satellite imagery, one showing a 15,000 m catchment buffer with household points"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/service/gis-mapping-and-spatial-analysis/",
+      "https://gartsafrica.com/service/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/"
+    ],
+    "legacyTitle": "GIS for Sustainable Agriculture and Climate Action"
+  },
+  {
+    "slug": "digital-systems",
+    "title": "Digital Systems & Technology",
+    "shortTitle": "Digital Systems",
+    "summary": "Custom software, web and mobile applications, integrations and design that help organisations operate efficiently and reach their audiences.",
+    "intro": [
+      "We provide software solutions and professional IT services, including graphic design and custom web applications, sites and portals for organisations and individual internet-focused projects.",
+      "Our engineering covers desktop and web development, native and cross-platform mobile apps, database and server management, USSD, SMS and payment gateway integrations, and cloud services on AWS, Google Cloud Platform and Microsoft Azure.",
+      "We combine design with functionality, because strong visibility helps organisations reach their target audience, generate leads and build brand awareness. The same capability underpins our own products, from M&E platforms to digital marketplaces."
+    ],
+    "problems": [
+      "Manual or paper-based processes that need a purpose-built digital system",
+      "Users who are mobile-first, on low bandwidth or need USSD and SMS rather than smartphone apps",
+      "Payments that must work across diverse local payment methods",
+      "Weak online presence that limits reach, lead generation and brand awareness",
+      "Systems that need to run securely and reliably in the cloud",
+      "Survey programmes that need professionally programmed data collection tools"
+    ],
+    "services": [
+      {
+        "title": "Custom web applications and portals",
+        "body": "Web design and development of applications, sites and portals using HTML, PHP (Laravel, Lumen) and JavaScript (Node, Angular, Vue)."
+      },
+      {
+        "title": "Mobile application development",
+        "body": "Mobile apps for iOS (Swift and Objective-C), Android and Windows, including offline-capable data collection apps."
+      },
+      {
+        "title": "Desktop and enterprise software",
+        "body": "Software development in Visual Studio with C#.NET, C++, Java, Visual Basic and ASP."
+      },
+      {
+        "title": "USSD, SMS and payment integrations",
+        "body": "USSD, SMS, PRSP and payment gateway integrations that reach users beyond smartphones and support diverse payment methods."
+      },
+      {
+        "title": "Database, server and cloud services",
+        "body": "Database and server management, with SaaS and PaaS expertise on AWS, Google Cloud Platform and Microsoft Azure."
+      },
+      {
+        "title": "Survey programming and data collection tools",
+        "body": "Programming of CATI and online surveys and mobile data collection tools on ODK, Kobo Collect, CSPro and CSWeb."
+      },
+      {
+        "title": "Graphic design and brand presence",
+        "body": "Graphic design and websites that merge design with functionality to raise visibility and turn visitors into loyal customers."
+      }
+    ],
+    "deliverables": [
+      "Custom web applications, sites and portals",
+      "iOS, Android and Windows mobile apps",
+      "USSD and SMS services",
+      "Payment gateway integrations",
+      "Cloud-hosted SaaS platforms",
+      "Programmed survey and data collection tools",
+      "Graphic design assets"
+    ],
+    "methods": [
+      "C#.NET",
+      "C++",
+      "Java",
+      "Visual Basic",
+      "ASP",
+      "Swift",
+      "Objective-C",
+      "Android",
+      "HTML",
+      "PHP (Laravel, Lumen)",
+      "JavaScript (Node, Angular, Vue)",
+      "React and React Native",
+      "Progressive Web App (PWA)",
+      "PostgreSQL",
+      "USSD",
+      "SMS",
+      "PRSP",
+      "Payment gateway integration",
+      "AWS",
+      "Google Cloud Platform (GCP)",
+      "Microsoft Azure",
+      "SaaS and PaaS",
+      "CATI",
+      "ODK",
+      "Kobo Collect",
+      "CSPro and CSWeb",
+      "Salesforce"
+    ],
+    "relatedSolutions": [
+      "dimes-idms",
+      "dimes-collect",
+      "jirani",
+      "ofsp-connect",
+      "msafiri",
+      "elms"
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/",
+      "https://gartsafrica.com/projects/ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya/",
+      "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/",
+      "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/",
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/",
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
+      "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
+    ],
+    "images": [
+      {
+        "file": "2026_10_msafiri-2-1.png",
+        "alt": "Msafiri Freight operations dashboard with shipment, on-time delivery and fleet metrics above a live route map"
+      },
+      {
+        "file": "2025_10_Jirani4.png",
+        "alt": "Jirani marketplace web page with a free trial call to action and mobile-first, instant payments and support highlights"
+      },
+      {
+        "file": "2026_01_web-dimes.png",
+        "alt": "DIMES Cloud System landing page with a preview of the form management screen"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/service/creative-art-design-technology/",
+      "https://gartsafrica.com/service/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/"
+    ],
+    "legacyTitle": "Systems Design and Technology Solutions"
+  },
+  {
+    "slug": "energy-solutions",
+    "title": "Renewable Energy",
+    "shortTitle": "Energy Solutions",
+    "summary": "Standalone and hybrid solar PV systems, with pay-as-you-go financing, that bring reliable power to homes, schools and rural enterprises.",
+    "intro": [
+      "We design and install standalone (off-grid) and hybrid solar PV systems that provide reliable, independent power for homes, schools and rural enterprises.",
+      "Our off-grid systems serve areas without access to the national grid. With pay-as-you-go, customers make small payments to unlock the system for a day or a week at a time until the full price is paid and the system is permanently unlocked, so they do not have to meet the upfront cost of panels, battery storage, lighting and optional appliances.",
+      "Our hybrid systems combine solar power with grid electricity or backup generators for an uninterrupted supply. Customers prioritise clean energy from their panels, store surplus power for night-time or emergencies, and draw automatically from the public grid when batteries run low, for example during prolonged rainy spells or demand spikes."
+    ],
+    "problems": [
+      "Homes, schools and enterprises in areas with no access to the national grid",
+      "Unreliable grid supply that interrupts essential services",
+      "High upfront cost of solar panels, batteries and appliances",
+      "Health facilities in off-grid areas that need consistent, affordable electricity",
+      "Uncertainty about whether to extend the grid or build a mini-grid to reach a facility"
+    ],
+    "services": [
+      {
+        "title": "Off-grid solar PV systems",
+        "body": "Design and installation of standalone solar systems, including panels, battery storage, lighting and optional appliances, for areas without access to the national grid."
+      },
+      {
+        "title": "Hybrid solar PV systems",
+        "body": "Systems that combine solar with grid electricity or backup generators, prioritising clean energy, storing excess power and switching automatically to the grid when batteries are depleted or demand spikes."
+      },
+      {
+        "title": "Pay-as-you-go financing",
+        "body": "Small payments unlock the system for a day or a week of use at a time until the full price is paid and the system is permanently unlocked, making modern electricity more affordable."
+      },
+      {
+        "title": "GIS planning for mini-grids and grid extension",
+        "body": "Using GIS tools to plan solar mini-grid systems and grid extension for healthcare facilities in off-grid areas, including measuring each facility's distance to the existing grid."
+      }
+    ],
+    "deliverables": [
+      "Installed standalone solar PV systems",
+      "Installed hybrid solar PV systems",
+      "Pay-as-you-go payment plans",
+      "Mini-grid and grid extension planning maps"
+    ],
+    "methods": [
+      "Standalone (off-grid) solar PV",
+      "Hybrid solar PV with grid or generator backup",
+      "Battery storage",
+      "Pay-as-you-go solar",
+      "GIS-based mini-grid and grid extension analysis"
+    ],
+    "relatedSolutions": [],
+    "relatedProjectUrls": [],
+    "relatedInsightUrls": [
+      "https://gartsafrica.com/development-of-solar-mini-grid-system-2025/",
+      "https://gartsafrica.com/grid-extension-for-phcs-2025/"
+    ],
+    "images": [
+      {
+        "file": "2025_03_solar-mini-grid-systems.png",
+        "alt": "Satellite web map showing building points coloured by electrification option and a magenta network of proposed lines around health centres, with an inset of Kenya"
+      },
+      {
+        "file": "2025_03_Renewable-Energy-Mini-Grid-Extension.png",
+        "alt": "Web map of a mini-grid site with a 15 km buffer, primary health centres, existing grid lines and buildings classed for grid extension, mini-grid or solar home systems"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/service/solar-pv-systems-solutions/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/development-of-solar-mini-grid-system-2025/",
+      "https://gartsafrica.com/grid-extension-for-phcs-2025/"
+    ],
+    "legacyTitle": "Solar PV Systems and Solutions"
+  }
+]

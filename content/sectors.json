@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "agriculture-food-systems",
+    "title": "Agriculture & Food Systems",
+    "summary": "Evidence, spatial intelligence and market platforms for farmers, value chains and food security programmes.",
+    "intro": [
+      "Agricultural programmes succeed or fail on things that are hard to see from an office: crop health across thousands of plots, how produce actually reaches a market, whether a value-chain intervention changed incomes.",
+      "We combine field research with GIS and digital platforms, so the same team that measures a programme can map it and, where it helps, connect its farmers and traders to markets."
+    ],
+    "challenges": [
+      "Establishing credible baselines and measuring change in value-chain programmes",
+      "Seeing crop health, drought and erosion risk across large areas",
+      "Weak market linkages between smallholder farmers, traders and service providers",
+      "Programme data scattered across partners and spreadsheets"
+    ],
+    "capabilities": ["research-advisory", "gis-climate", "digital-systems", "data-intelligence"],
+    "solutions": ["ofsp-connect", "jirani", "geoportal", "dimes-idms"],
+    "legacyClusters": ["agriculture", "livestock"],
+    "image": null
+  },
+  {
+    "slug": "climate-environment",
+    "title": "Climate & Environment",
+    "summary": "Spatial analysis of climate risk, adaptation programme evaluation, and clean energy for places beyond the grid.",
+    "intro": [
+      "Climate adaptation is a spatial problem: risk is uneven across a county, a watershed or a rangeland, and so is the impact of the programmes meant to reduce it.",
+      "We use spatial data to quantify climate-related risk, evaluate resilience and adaptation programmes, and design solar systems for homes, schools, health facilities and enterprises without reliable power."
+    ],
+    "challenges": [
+      "Quantifying climate risk to infrastructure, water resources and ecosystems",
+      "Evaluating resilience and adaptation programmes in drylands and border areas",
+      "Monitoring land, vegetation and natural resources over time",
+      "Reliable, affordable energy where the national grid does not reach"
+    ],
+    "capabilities": ["gis-climate", "research-advisory", "energy-solutions", "data-intelligence"],
+    "solutions": ["geoportal", "dimes-bi"],
+    "legacyClusters": ["climate-adaptation", "climate-change"],
+    "image": null
+  },
+  {
+    "slug": "health-nutrition",
+    "title": "Health, Nutrition & WASH",
+    "summary": "Surveys, evaluations and mapping for health, infant and young child feeding, nutrition, and water, sanitation and hygiene.",
+    "intro": [
+      "Health, nutrition and WASH programmes need evidence that holds up: representative surveys, coverage assessments, knowledge, attitude and practice studies, and evaluations that explain why results did or did not move.",
+      "We design and run that fieldwork, map facilities and service gaps, and build the data systems programmes use to track results between evaluations."
+    ],
+    "challenges": [
+      "Measuring knowledge, attitudes and practices in infant and young child feeding",
+      "Baselines and endlines for water, sanitation and hygiene programmes, including in schools",
+      "Mapping health facilities and service coverage",
+      "Evaluating One Health and integrated health programmes across borders"
+    ],
+    "capabilities": ["research-advisory", "gis-climate", "data-intelligence"],
+    "solutions": ["dimes-idms", "dimes-collect", "dimes-bi"],
+    "legacyClusters": ["health", "nutrition", "infant-and-young-child-feeding", "wash"],
+    "image": null
+  },
+  {
+    "slug": "governance-humanitarian",
+    "title": "Governance & Humanitarian Response",
+    "summary": "Independent monitoring, assessments and evaluations for protection, shelter, livelihoods, peacebuilding and refugee programmes.",
+    "intro": [
+      "Humanitarian and governance programmes often operate where access is hard and accountability matters most. Donors and implementers need independent eyes on delivery and honest evidence on results.",
+      "We provide third-party monitoring, post-distribution monitoring, housing, land and property assessments, and evaluations of peace, protection and livelihoods programmes."
+    ],
+    "challenges": [
+      "Verifying delivery in hard-to-reach and insecure areas",
+      "Assessing protection, gender-based violence prevention and response services",
+      "Understanding housing, land and property issues for displaced communities",
+      "Evaluating peacebuilding, governance and livelihood programmes"
+    ],
+    "capabilities": ["research-advisory", "data-intelligence", "gis-climate"],
+    "solutions": ["dimes-idms", "dimes-collect"],
+    "legacyClusters": ["protection", "shelter", "gender"],
+    "image": null
+  },
+  {
+    "slug": "education-social-development",
+    "title": "Education & Social Development",
+    "summary": "Evaluations of education, school feeding and skills programmes, and MEAL systems for social development organisations.",
+    "intro": [
+      "Education and social development programmes need evidence that reaches beyond enrolment numbers: learning, inclusion, leadership and the lasting effect of school feeding and skills training.",
+      "We evaluate these programmes, including in refugee settings, and build the monitoring, evaluation, accountability and learning systems that let organisations follow results as they happen."
+    ],
+    "challenges": [
+      "Evaluating education in emergencies and refugee settings",
+      "Measuring the effect of school feeding, skills and leadership programmes",
+      "Inclusive programming for people with disabilities",
+      "Bringing multi-country programme data into one place"
+    ],
+    "capabilities": ["research-advisory", "data-intelligence", "digital-systems"],
+    "solutions": ["dimes-idms", "elms", "dimes-bi"],
+    "legacyClusters": ["education"],
+    "image": null
+  },
+  {
+    "slug": "enterprise-private-sector",
+    "title": "Enterprise & Private Sector",
+    "summary": "Business intelligence, digital commerce, logistics and custom software for businesses and the organisations that support them.",
+    "intro": [
+      "Businesses across the region are moving from reactive reporting to decisions made on live data, and from offline trade to mobile-first commerce built for low bandwidth and diverse payment methods.",
+      "We build and run that technology: analytics and dashboards, marketplaces for MSMEs, fleet and order tracking, learning platforms and custom systems."
+    ],
+    "challenges": [
+      "Turning operational data into timely management decisions",
+      "Reaching customers in low-bandwidth, mobile-first markets",
+      "Tracking fleets, orders and delivery performance",
+      "Training staff and partners at scale"
+    ],
+    "capabilities": ["digital-systems", "data-intelligence", "energy-solutions"],
+    "solutions": ["dimes-bi", "jirani", "msafiri", "elms"],
+    "legacyClusters": ["enterprise", "data-systems"],
+    "image": null
+  }
+]

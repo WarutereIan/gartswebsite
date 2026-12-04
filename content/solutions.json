@@ -1,0 +1,884 @@
+[
+  {
+    "slug": "dimes-idms",
+    "name": "DIMES IDMS",
+    "productLine": "DIMES suite",
+    "tagline": "Multi-project management and M&E in one centralised platform",
+    "positioning": "A web-based monitoring and evaluation system that lets organisations plan, track, and report on many projects across regions and countries from a single source of data.",
+    "category": "M&E platform",
+    "capability": "digital-systems",
+    "sectors": [
+      "governance-humanitarian",
+      "education-social-development"
+    ],
+    "problem": "Organisations running several projects in parallel, often across regions and countries, need to track key performance indicators, outcomes and spending against activities, and to report to donors and stakeholders with confidence. When data is scattered across different collection platforms and archives, oversight is slow and reports are hard to trust.",
+    "description": [
+      "DIMES (Data and Information Monitoring and Evaluation System) is the GARTS platform for multi-project and multi-country management. It brings real-time data collection, planning, tracking and monitoring, learning and reporting into one centralised, web-based system, with integrated KPI analytics, spatial analysis and a feedback and complaints (FCRM) framework.",
+      "The architecture supports automated data aggregation, API integration with existing data sources, real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy and results tracking. It is organised into layers for data collection (mobile and offline), secure central storage, processing (validation, quality control and a KPI analytics engine), presentation (real-time dashboards), security (access control, encryption and audit trails) and integration (third-party APIs and data import and export).",
+      "Administrative and user interfaces were built with Java and a JavaScript Progressive Web App communicating with a PostgreSQL backend, using React-based libraries, with a companion mobile app (DIMES Collect) built in React Native. Multiple users can log in and work in the system at the same time.",
+      "DIMES is available in two models: a self-service software-as-a-service plan, where an organisation can sign up, set up its projects and start tracking results within a single day, or a custom-built system designed around an organisation's own goals and workflow."
+    ],
+    "features": [
+      {
+        "title": "Multi-project management",
+        "body": "Create, plan, implement, monitor and report on multiple projects in parallel, aligned with organisational strategy. Outputs and activities can be updated during implementation."
+      },
+      {
+        "title": "KPI tracker",
+        "body": "Monitor each project's key performance indicators, the numbers that show whether the organisation is meeting its goals and achieving impact."
+      },
+      {
+        "title": "Form management",
+        "body": "Create, digitise and manage forms, questionnaires, checklists and surveys, with data types including GPS coordinates, photos, Likert scales, numbers and open-ended questions."
+      },
+      {
+        "title": "Budget tracker",
+        "body": "Monitor how financial resources are allocated and spent against activities, outputs and outcomes, linking inputs to results for efficient and transparent use of funds."
+      },
+      {
+        "title": "Data integration",
+        "body": "Connect to existing data collection platforms through APIs, including KoboToolbox, Google Docs, Ona, SurveyCTO and CommCare, so structured and unstructured archive data can be digitised and stored for retrieval."
+      },
+      {
+        "title": "Media",
+        "body": "Upload success stories in audio, video or image formats."
+      },
+      {
+        "title": "Reports with approval workflow",
+        "body": "Upload reports through a custom review and approval framework that moves from junior to mid-level to senior roles before publishing."
+      },
+      {
+        "title": "Maps",
+        "body": "Visualise data geographically to show where activities happen, where beneficiaries are located and how results vary by location."
+      },
+      {
+        "title": "Feedback and complaints (FCRM)",
+        "body": "Bring input from all stakeholders into decisions that affect the safety, lives and livelihoods of project participants, including anonymous feedback and complaints."
+      }
+    ],
+    "audiences": [
+      "Development and humanitarian organisations",
+      "Organisations managing multi-project, multi-country programmes",
+      "Programmes reporting to donors and stakeholders"
+    ],
+    "useCases": [
+      "Managing community development projects",
+      "Tracking policy implementation",
+      "Evaluating programme effectiveness",
+      "Meeting donor and stakeholder compliance and reporting requirements",
+      "Monitoring progress across regions and countries in real time"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "externalUrl": "https://www.dimes-system.com/",
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Request a demo",
+      "kind": "demo"
+    },
+    "relatedProjects": [
+      "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/",
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/",
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
+      "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
+    ],
+    "images": [
+      {
+        "file": "2025_12_New-dimes.png",
+        "alt": "DIMES dashboard showing organisation strategic goals with counts of goals, sub-goals, contributing projects and activities, and a sidebar for goals, strategic plan, feedback and projects",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2025_12_New-dimes-2.png",
+        "alt": "DIMES KPI analytics screen for a project, listing peace-building indicators with targets and progress bars, beside a menu with ToC tracker, KPI tracker, forms, budget tracker, media, reports and maps",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_01_web-dimes.png",
+        "alt": "DIMES Cloud System website hero with a preview of the Form Management screen listing a baseline assessment form and its responses",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_01_Cloud-system-3.png",
+        "alt": "DIMES Cloud System landing page headed 'Your Data Infrastructure, Simplified' with a Form Management screen preview",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_01_Cloud-system-2.png",
+        "alt": "DIMES Cloud System website call-to-action band and footer linking to features, mobile app, pricing, API and documentation",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_07_IDMS-system-1.jpg",
+        "alt": "DIMES IDMS logo with the line 'Multi-Project Management, M&E System' on a black background",
+        "kind": "marketing"
+      },
+      {
+        "file": "2026_03_Cloud-system-1.png",
+        "alt": "DIMES M&E System logo: a green cloud with bar chart and circuit lines",
+        "kind": "marketing"
+      },
+      {
+        "file": "2025_12_dimes-1.png",
+        "alt": "Promotional graphic of analytics dashboards and charts with the DIMES Data and Information Monitoring and Evaluation System logo",
+        "kind": "marketing"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/dimes/",
+      "https://gartsafrica.com/solutions/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
+    ]
+  },
+  {
+    "slug": "dimes-collect",
+    "name": "DIMES Collect",
+    "productLine": "DIMES suite",
+    "tagline": "Offline-ready mobile data collection that syncs to DIMES IDMS",
+    "positioning": "A mobile data collection app built for low- and no-connectivity settings, with secure synchronisation to the DIMES IDMS M&E system.",
+    "category": "Mobile data collection",
+    "capability": "digital-systems",
+    "sectors": [
+      "governance-humanitarian",
+      "education-social-development"
+    ],
+    "problem": "Projects in rural settings depend on field data that is timely, accurate and reliable, yet field teams often work where connectivity is poor or absent.",
+    "description": [
+      "DIMES Collect is the mobile companion to DIMES IDMS. It is designed for use in low- and no-connectivity environments and synchronises securely with the DIMES IDMS M&E system, so field-level data collection stays timely, accurate and reliable for projects in rural settings.",
+      "The app forms the data collection layer of the DIMES architecture, providing mobile and offline data collection. It was developed in React Native and is distributed as an Android app."
+    ],
+    "features": [
+      {
+        "title": "Offline data collection",
+        "body": "Collect data in low- and no-connectivity environments."
+      },
+      {
+        "title": "Secure synchronisation",
+        "body": "Submissions sync securely to DIMES IDMS for analysis and reporting."
+      },
+      {
+        "title": "Form downloads",
+        "body": "Download forms from the server and remove downloaded forms that are no longer needed."
+      },
+      {
+        "title": "Submission workflow",
+        "body": "Keep incomplete forms as drafts, queue completed forms as ready to send, and review forms already sent."
+      }
+    ],
+    "audiences": [
+      "Field data collection teams",
+      "Projects operating in rural, low-connectivity settings",
+      "Organisations using DIMES IDMS"
+    ],
+    "useCases": [
+      "Field-level data collection for projects in rural settings",
+      "Collecting survey and monitoring data offline for later synchronisation"
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "externalUrl": null,
+    "downloadUrl": "https://gartsafrica.com/wp-content/uploads/2026/08/DIMES-Collect.apk",
+    "primaryCta": {
+      "label": "Download app",
+      "kind": "download"
+    },
+    "relatedProjects": [
+      "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
+    ],
+    "images": [
+      {
+        "file": "2025_12_Screenshot_20251230-084450.png",
+        "alt": "DIMES Collect home screen on an Android phone with a Collect New Form button and options for drafts, ready to send, sent, download form and delete form",
+        "kind": "mobile"
+      },
+      {
+        "file": "2025_12_Screenshot_20251230-084226.png",
+        "alt": "DIMES Collect home screen in dark mode showing the Collect New Form button and form management options",
+        "kind": "mobile"
+      },
+      {
+        "file": "2026_08_DIMES-Collect-mobile-App.png",
+        "alt": "DIMES Collect logo: a phone icon with a bar chart and circuit lines beside the product name, on a dark background",
+        "kind": "marketing"
+      },
+      {
+        "file": "2025_12_DIMES-Collect-1.png",
+        "alt": "DIMES Collect app icon and wordmark in green and orange",
+        "kind": "marketing"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/dimes/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
+    ]
+  },
+  {
+    "slug": "dimes-bi",
+    "name": "DIMES BI",
+    "productLine": "DIMES suite",
+    "tagline": "Cloud KPI dashboard builder and GIS mapping for real-time decisions",
+    "positioning": "A cloud intelligence and analytics dashboard that aggregates data from existing collection systems into real-time KPI, budget and map views.",
+    "category": "BI & analytics",
+    "capability": "data-intelligence",
+    "sectors": [
+      "enterprise-private-sector",
+      "governance-humanitarian"
+    ],
+    "problem": "Organisations often rely on spreadsheets and disconnected systems, which leads to duplicated data, manual reporting and decisions made after the fact rather than ahead of time.",
+    "description": [
+      "DIMES BI is an analytics solution that changes how organisations plan, monitor performance and make strategic decisions. Through interactive dashboards, automated reporting and predictive analytics, teams move from reactive reporting to proactive decision-making.",
+      "For organisations in the development space, DIMES BI enables real-time aggregation, monitoring, analysis and visualisation of programme and project KPIs, including outcomes, outputs and activities. It is designed as a centralised, web-based dashboard with automated aggregation, API integration with existing data sources, secure role-based access, a multi-level data hierarchy and results tracking, with particular attention to the sensitive nature of each organisation's work.",
+      "For private companies, it integrates with existing data collection systems to provide a centralised, reliable source of truth. Its architecture includes a secure central database, a processing layer for validation, quality control and KPI calculation, real-time dashboards, a security layer with access control, encryption and audit trails, and an integration layer for third-party APIs and data import and export. Multiple users can work in the dashboard at the same time.",
+      "DIMES BI is offered as a self-service software-as-a-service product, where a company can set up its account and departments within a single day, or as a custom-built system designed around a company's working environment."
+    ],
+    "features": [
+      {
+        "title": "Project management",
+        "body": "Monitor and report on projects from one platform, updating outputs and activities during implementation."
+      },
+      {
+        "title": "KPI tracker",
+        "body": "Focus on the key performance indicators that show whether goals are being met."
+      },
+      {
+        "title": "Budget tracker",
+        "body": "Link financial resources to activities, outputs and outcomes to see how funds are used."
+      },
+      {
+        "title": "Data integration",
+        "body": "Pull data through APIs from platforms such as KoboToolbox, Google Docs, Ona, SurveyCTO and CommCare, as well as finance, sales, operations, HR, supply chain and external systems."
+      },
+      {
+        "title": "Maps",
+        "body": "Show where activities happen, where beneficiaries are located and how results vary by location."
+      },
+      {
+        "title": "Real-time dashboards and reporting",
+        "body": "Interactive dashboards and automated reports give visibility of KPIs, trends and performance."
+      },
+      {
+        "title": "Data quality and governance",
+        "body": "Built-in validation, audit trails and governance frameworks support accurate, consistent and accountable data."
+      },
+      {
+        "title": "Security and compliance",
+        "body": "Role-based access control, data encryption and compliance with applicable data protection and regulatory requirements."
+      },
+      {
+        "title": "Scalable deployment",
+        "body": "Supports on-premise, cloud or hybrid deployment and grows with the organisation."
+      },
+      {
+        "title": "User-centred design",
+        "body": "Interfaces tailored to executives, managers and operational teams for easy adoption."
+      }
+    ],
+    "audiences": [
+      "Organisations in the development space",
+      "SMEs",
+      "Large enterprises",
+      "Growing startups"
+    ],
+    "useCases": [
+      "Real-time monitoring of programme outcomes, outputs and activities",
+      "Building KPI dashboards from existing data collection tools",
+      "Manufacturing and industrial services",
+      "Financial services and fintech",
+      "Agribusiness and value chains",
+      "ICT and digital platforms",
+      "Professional and consulting services",
+      "Logistics, trade and retail"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "externalUrl": "https://bi.dimes-system.com/",
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Visit platform",
+      "kind": "visit"
+    },
+    "relatedProjects": [
+      "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/"
+    ],
+    "images": [
+      {
+        "file": "2026_04_BI-4.png",
+        "alt": "DIMES BI outputs and indicators screen with a radar chart of achievement per indicator and grouped bars comparing baseline, current and target values",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_10_BI-Analytics-2.png",
+        "alt": "DIMES BI indicator cards showing baseline, current and target values, percentage progress rings and linked outputs for an education project",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_10_BI-analytics-ad-1.png",
+        "alt": "DIMES BI dashboard with bar, gauge and pie charts of school and farmer data, beside a menu for projects, indicator catalogue, query builder, data import and audit log",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_04_BI-3.png",
+        "alt": "DIMES BI logo with the line 'Cloud Intelligence & Analytics' on a dark background",
+        "kind": "marketing"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/idmis/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/"
+    ]
+  },
+  {
+    "slug": "jirani",
+    "name": "Jirani",
+    "productLine": "Digital marketplaces",
+    "tagline": "A mobile-first digital marketplace for African MSMEs",
+    "positioning": "A proprietary, white-label digital marketplace for African MSMEs, with a strong focus on women- and youth-led businesses and full access through WhatsApp.",
+    "category": "Marketplace",
+    "capability": "digital-systems",
+    "sectors": [
+      "enterprise-private-sector"
+    ],
+    "problem": "African MSMEs, many of them women- and youth-led, sell in markets shaped by low bandwidth, mobile-first usage and a wide mix of payment methods, which generic e-commerce tools rarely handle well.",
+    "description": [
+      "Jirani is the GARTS proprietary digital marketplace platform for African micro, small and medium enterprises, with a strong focus on women-led and youth-led businesses. It was developed and refined from real-world deployment experience to address the realities of African markets, including low bandwidth, mobile-first usage and diverse payment methods.",
+      "Beyond selling, Jirani offers business support: AI-powered market linkage, access to financial services, bookkeeping, events, logistics integration and professional digital microsites. Its WhatsApp integration gives full platform access through the most popular communication channel in Africa, from browsing and ordering to payment and tracking.",
+      "Jirani is a robust, customisable and scalable white-label platform that can be adopted by donors, financial institutions and MSMEs. Its centralised, web-based architecture supports automated information aggregation and API integration with existing data sources.",
+      "Delivery followed six phases: needs assessment and stakeholder engagement; core and advanced feature development; data integration, validation and management; analytics and visualisation dashboards; deployment, testing and support; and training and capacity building."
+    ],
+    "features": [
+      {
+        "title": "Product listing",
+        "body": "Multi-category product listings with rich media, search and filters."
+      },
+      {
+        "title": "Live order tracking",
+        "body": "Real-time status updates from pending and accepted to in transit, delivered and completed."
+      },
+      {
+        "title": "Payment processing",
+        "body": "Multi-channel payments by mobile money, card and bank, with escrow."
+      },
+      {
+        "title": "Seller dashboard",
+        "body": "Inventory management, sales analytics and customer management."
+      },
+      {
+        "title": "Smart matching and negotiation",
+        "body": "Algorithmic seller suggestions based on location, capacity and rating, plus built-in messaging for price negotiation."
+      },
+      {
+        "title": "Reviews and ratings",
+        "body": "Verified purchase reviews, seller ratings and moderation."
+      },
+      {
+        "title": "WhatsApp commerce",
+        "body": "Browse, order, pay and track through WhatsApp, with chatbot support, notifications and offline message queuing that syncs when connected."
+      },
+      {
+        "title": "Market linkage",
+        "body": "AI-powered business matching and supplier and buyer networks."
+      },
+      {
+        "title": "Financial services",
+        "body": "Credit scoring, loan applications and partner financial institution integration."
+      },
+      {
+        "title": "Bookkeeping",
+        "body": "Invoicing, expense tracking, financial reports and OCR receipt capture."
+      },
+      {
+        "title": "Events management",
+        "body": "Virtual and physical events, networking and matchmaking."
+      },
+      {
+        "title": "Logistics integration",
+        "body": "Multi-carrier shipping, tracking and inventory management."
+      },
+      {
+        "title": "Digital microsites",
+        "body": "Professional, search-optimised storefronts with custom domains."
+      },
+      {
+        "title": "Language support",
+        "body": "English and Swahili, expandable to local languages."
+      }
+    ],
+    "audiences": [
+      "African MSMEs",
+      "Women-led businesses",
+      "Youth-led businesses",
+      "Donors",
+      "Financial institutions"
+    ],
+    "useCases": [
+      "Selling online from a mobile phone",
+      "Running a branded white-label marketplace for an MSME programme",
+      "Linking MSMEs to buyers, suppliers and finance",
+      "Ordering and payment through WhatsApp"
+    ],
+    "platforms": [
+      "Web",
+      "WhatsApp"
+    ],
+    "externalUrl": "https://jirani.shop/",
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Visit platform",
+      "kind": "visit"
+    },
+    "relatedProjects": [
+      "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/"
+    ],
+    "images": [
+      {
+        "file": "2025_10_Jirani1.png",
+        "alt": "Jirani website hero headed 'Run Your Business Online, Anywhere - FAST!' with Login and Start Free Trial buttons",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2025_10_Jirani4.png",
+        "alt": "Jirani website call-to-action section in orange inviting businesses to start a free trial, with mobile-first, instant payments and support highlights",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2025_10_Jirani2.png",
+        "alt": "Jirani website section titled 'Success Metrics That Matter' with six metric cards",
+        "kind": "screenshot"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/jirani/",
+      "https://gartsafrica.com/solutions/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/"
+    ]
+  },
+  {
+    "slug": "ofsp-connect",
+    "name": "OFSP Connect",
+    "productLine": "Digital marketplaces",
+    "tagline": "A digital marketplace for the orange-fleshed sweet potato value chain",
+    "positioning": "A digital marketplace that links farmers, traders, buyers, extension and input providers and transporters across the OFSP value chain in Kenya.",
+    "category": "Marketplace",
+    "capability": "digital-systems",
+    "sectors": [
+      "agriculture-food-systems"
+    ],
+    "problem": "Farmers in rural and peri-urban areas face limited markets and poor market linkage, compounded by low bandwidth, mobile-first usage and a wide mix of payment methods.",
+    "description": [
+      "OFSP Connect is a digital marketplace built for actors in the orange-fleshed sweet potato (OFSP) value chain: farmers and producers, buyers and traders, extension and advisory services, input providers, and service providers in logistics, training and technology. It was developed from real-world deployment experience to address the challenges farmers face in rural and peri-urban settings.",
+      "The platform combines a marketplace with business support, including market linkage, financial services, bookkeeping and logistics integration, and offers full access through WhatsApp. Buyers can aggregate orders from multiple farmers and search by location, quantity, quality grade, price range and variety.",
+      "Built on the same scalable, white-label architecture as Jirani, it can be adopted by donors, financial institutions and MSMEs, and provides a centralised, web-based system with automated information aggregation and API integration with existing data sources.",
+      "Delivery followed six phases: needs assessment and stakeholder engagement; core and advanced feature development; data integration, validation and management; analytics and visualisation dashboards; deployment, testing and support; and training and capacity building."
+    ],
+    "features": [
+      {
+        "title": "Bulk orders",
+        "body": "Buyers can aggregate orders from multiple farmers."
+      },
+      {
+        "title": "Search and filter",
+        "body": "Search by location, quantity, quality grade, price range and variety."
+      },
+      {
+        "title": "Smart matching",
+        "body": "An algorithm suggests sellers to buyers based on location, capacity and rating."
+      },
+      {
+        "title": "Negotiation",
+        "body": "Built-in messaging for price negotiation between sellers and buyers."
+      },
+      {
+        "title": "Payment processing",
+        "body": "Multi-channel payments by mobile money, card and bank, with escrow."
+      },
+      {
+        "title": "Live order tracking",
+        "body": "Real-time status updates from pending to completed."
+      },
+      {
+        "title": "Seller dashboard",
+        "body": "Inventory management, sales analytics and customer management."
+      },
+      {
+        "title": "Reviews and ratings",
+        "body": "Verified purchase reviews, seller ratings and moderation."
+      },
+      {
+        "title": "WhatsApp commerce",
+        "body": "Browse, order, pay and track through WhatsApp, with offline message queuing that syncs when connected."
+      },
+      {
+        "title": "Business support",
+        "body": "Market linkage, credit scoring and loan applications, bookkeeping, events and logistics integration."
+      },
+      {
+        "title": "Language support",
+        "body": "English and Swahili, expandable to local languages."
+      }
+    ],
+    "audiences": [
+      "Farmers and producers",
+      "Buyers and traders",
+      "Extension and advisory service providers",
+      "Input providers",
+      "Transporters and logistics providers"
+    ],
+    "useCases": [
+      "Linking OFSP farmers to buyers and traders",
+      "Aggregating produce from many farmers into bulk orders",
+      "Coordinating transport, extension and input services along the value chain"
+    ],
+    "platforms": [
+      "Web",
+      "WhatsApp"
+    ],
+    "externalUrl": "https://ofspmarketplace.com/",
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Visit platform",
+      "kind": "visit"
+    },
+    "relatedProjects": [
+      "https://gartsafrica.com/projects/ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya/"
+    ],
+    "images": [
+      {
+        "file": "2026_10_ofsp.png",
+        "alt": "OFSP Connect website section 'Why OFSP Connect?' describing support for farmers in Machakos County, with cards for market linkages, coordination, traceability and digital access",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_02_OFSP-1-1.png",
+        "alt": "OFSP Connect aggregation centre dashboard with stock in and stock out, current stock, capacity gauge and stock by variety, and menu items for buyer matching, inventory and farmers",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2026_02_OFSP-4-1.png",
+        "alt": "Whole and sliced orange-fleshed sweet potatoes",
+        "kind": "marketing"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/ofsp-connect/",
+      "https://gartsafrica.com/",
+      "https://gartsafrica.com/projects/ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya/"
+    ]
+  },
+  {
+    "slug": "msafiri",
+    "name": "Msafiri",
+    "productLine": "Logistics",
+    "tagline": "Fleet and order tracking for courier and delivery operations",
+    "positioning": "A courier solution that tracks vehicles and orders from dispatch to delivery and reports the analytics that matter to delivery operators.",
+    "category": "Fleet & logistics",
+    "capability": "digital-systems",
+    "sectors": [
+      "enterprise-private-sector"
+    ],
+    "problem": "Courier and delivery operators need to know where their vehicles and orders are, whether deliveries arrive on time, and which routes and delays are costing them money.",
+    "description": [
+      "Msafiri is a courier and delivery operations solution for managing a fleet of vehicles and the orders it carries. Orders are tracked from dispatch to delivery, and analytics are reported on on-time delivery, revenue per kilometre, fleet utilisation, causes of delay and the busiest lanes.",
+      "Msafiri is available as a self-service software-as-a-service product, where an operator can sign up, set up an account and continue normal operations within a single day, or as a custom-built solution designed around a specific fleet and order management operation."
+    ],
+    "features": [
+      {
+        "title": "Order tracking",
+        "body": "Follow every order from dispatch to delivery."
+      },
+      {
+        "title": "Fleet tracking",
+        "body": "Track the vehicles in the fleet and their use."
+      },
+      {
+        "title": "Delivery analytics",
+        "body": "Report on on-time delivery, revenue per kilometre, fleet utilisation, delay causes and the busiest lanes."
+      }
+    ],
+    "audiences": [
+      "Courier companies",
+      "Delivery and freight operators"
+    ],
+    "useCases": [
+      "Fleet management",
+      "Order tracking from dispatch to delivery",
+      "Analysing delivery performance and delays"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "externalUrl": "https://msafiri-freight.vercel.app/",
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Request a demo",
+      "kind": "demo"
+    },
+    "relatedProjects": [],
+    "images": [
+      {
+        "file": "2026_10_msafiri-2-1.png",
+        "alt": "Msafiri Freight operations dashboard showing active shipments, on-time delivery, fleet in use and revenue booked, a live route map and a list of delayed shipments needing attention",
+        "kind": "screenshot"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/elms/",
+      "https://gartsafrica.com/"
+    ]
+  },
+  {
+    "slug": "idmis",
+    "name": "IDMIS",
+    "productLine": "DIMES suite",
+    "tagline": "Integrated data management for private companies",
+    "positioning": "An end-to-end Integrated Data Management Information System that connects a company's ERP, CRM, finance, HR and operations data into one reliable source of truth.",
+    "category": "Data management platform",
+    "capability": "data-intelligence",
+    "sectors": [
+      "enterprise-private-sector"
+    ],
+    "problem": "Many businesses still run on spreadsheets and disconnected systems, which duplicates data, forces manual reporting and makes it hard to see performance clearly.",
+    "description": [
+      "The Integrated Data Management Information System (IDMIS) helps private companies collect, manage, analyse and use data effectively. GARTS delivers it end to end, integrating with existing business systems such as ERP, CRM, finance, HR and operations platforms, so that the business can move beyond spreadsheets to a centralised, reliable source of truth.",
+      "IDMIS is offered as a self-service software-as-a-service product, where a company can sign up, set up its account and departments and continue normal operations within a single day, or as a custom-built system designed around the company's working environment and needs."
+    ],
+    "features": [
+      {
+        "title": "Business system integration",
+        "body": "Integrates with existing ERP, CRM, finance, HR and operations platforms."
+      },
+      {
+        "title": "Centralised source of truth",
+        "body": "Replaces spreadsheets and disconnected systems with one reliable data store."
+      },
+      {
+        "title": "Faster, evidence-based decisions",
+        "body": "Supports operational efficiency, cost control and deeper customer and market insight."
+      },
+      {
+        "title": "Compliance and accountability",
+        "body": "Helps strengthen financial and regulatory compliance, accountability and performance management."
+      },
+      {
+        "title": "Less manual reporting",
+        "body": "Reduces data duplication and manual reporting."
+      }
+    ],
+    "audiences": [
+      "Private sector companies",
+      "SMEs",
+      "Large enterprises",
+      "Growing startups"
+    ],
+    "useCases": [
+      "Consolidating ERP, CRM, finance, HR and operations data",
+      "Improving operational efficiency and cost control",
+      "Financial and regulatory compliance",
+      "Customer and market insight"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "externalUrl": null,
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Request a demo",
+      "kind": "demo"
+    },
+    "relatedProjects": [],
+    "images": [
+      {
+        "file": "2026_02_IDMIS.jpg",
+        "alt": "Illustrative image of three monitors displaying analytics dashboards with charts and maps",
+        "kind": "marketing"
+      },
+      {
+        "file": "2025_12_IDMIS-2.jpg",
+        "alt": "Illustrative image of a large analytics dashboard screen in a bright open-plan office",
+        "kind": "marketing"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/",
+      "https://gartsafrica.com/solutions/idmis/"
+    ]
+  },
+  {
+    "slug": "geoportal",
+    "name": "GeoPortal",
+    "productLine": "GIS mapping",
+    "tagline": "A web GIS portal to integrate, analyse and map spatial data",
+    "positioning": "A web-based GIS mapping portal that brings new and existing spatial data on agriculture, natural resources and infrastructure together for aggregation, visualisation and analysis.",
+    "category": "GIS portal",
+    "capability": "gis-climate",
+    "sectors": [
+      "climate-environment",
+      "agriculture-food-systems",
+      "health-nutrition"
+    ],
+    "problem": "Spatial data on agriculture, natural resources and infrastructure is often held in separate systems and formats, which makes it hard to see where project activities happen and how conditions vary across places.",
+    "description": [
+      "GeoPortal is a web-based dashboard that integrates new and existing GIS data on agriculture, natural resources and infrastructure. It supports cross-platform data integration, aggregation, visualisation and analysis of spatial data, so that project activities can be mapped spatially.",
+      "The portal links field data collection directly to GIS analytics, validates data with AI-powered anomaly detection and human review, rolls results up automatically from sub-catchment to basin and national levels, and raises automated alerts when monitored parameters exceed thresholds. A Progressive Web App interface keeps it usable offline and on low-bandwidth connections.",
+      "It is built on an open-source stack: a geospatial database with robust spatial indexing, a web framework with native GIS support, high-performance vector mapping with a component-based interface, open-source tools for offline field data collection, established libraries for anomaly detection and predictive modelling, asynchronous processing for webhooks and heavy calculations, and portable, reproducible deployment on the client's infrastructure."
+    ],
+    "features": [
+      {
+        "title": "Hybrid data integration",
+        "body": "Seamless connection between field data collection and GIS analytics."
+      },
+      {
+        "title": "Multi-tier validation",
+        "body": "AI-powered anomaly detection with human-in-the-loop verification."
+      },
+      {
+        "title": "Hierarchical spatial aggregation",
+        "body": "Automatic roll-up from sub-catchment to basin to national level."
+      },
+      {
+        "title": "Real-time compliance monitoring",
+        "body": "Automated alerts when parameters exceed relevant thresholds."
+      },
+      {
+        "title": "Adaptive mobile interface",
+        "body": "A Progressive Web App that works offline and on low-bandwidth connections."
+      },
+      {
+        "title": "Open-source geospatial stack",
+        "body": "Spatially indexed geospatial database, GIS-native framework, vector mapping, offline field collection tools and portable, reproducible deployment."
+      }
+    ],
+    "audiences": [
+      "Programmes that need to map activities and beneficiaries spatially",
+      "Natural resource and infrastructure managers",
+      "Agriculture programmes"
+    ],
+    "useCases": [
+      "Mapping WASH facilities in public schools",
+      "Mapping public health centres",
+      "Planning grid extension and solar mini-grids for health centres",
+      "Mapping service delivery points against population data for women of reproductive age",
+      "Programme area mapping"
+    ],
+    "platforms": [
+      "Web",
+      "PWA"
+    ],
+    "externalUrl": null,
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Request a demo",
+      "kind": "demo"
+    },
+    "relatedProjects": [
+      "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/",
+      "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
+    ],
+    "images": [
+      {
+        "file": "2025_01_WISE-II-Nairobi-1.png",
+        "alt": "Dark web map of Nairobi with the city boundary shaded and school locations plotted as green, amber and pink circles",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2025_03_Renewable-Energy-Mini-Grid-Extension.png",
+        "alt": "Interactive map of a mini-grid planning area showing the existing grid, primary health centres, proposed transformers and buildings classed by grid extension, mini-grid or solar home system",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2025_03_Public-Health-Centres-Maping-in-Uganda.png",
+        "alt": "Web map views of a health centre on satellite imagery, with surrounding households and a 15 km service radius",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2025_03_WISH2ACTION.png",
+        "alt": "Map of Uganda showing service delivery points over a heat map of women aged 15 to 49 at 100 m grid resolution",
+        "kind": "screenshot"
+      },
+      {
+        "file": "2021_08_LWSC-Butere-Map.png",
+        "alt": "Satellite map of Butere area with ward boundaries and mapped water points, health facilities and schools",
+        "kind": "screenshot"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/geoportal/",
+      "https://gartsafrica.com/solutions/",
+      "https://gartsafrica.com/"
+    ]
+  },
+  {
+    "slug": "elms",
+    "name": "ELMS",
+    "productLine": "Learning",
+    "tagline": "E-learning and learning management for schools and organisations",
+    "positioning": "An E-Learning Management Solution that lets schools, institutions and organisations deliver, manage and track training and courses anytime, anywhere.",
+    "category": "Learning management",
+    "capability": "digital-systems",
+    "sectors": [
+      "education-social-development"
+    ],
+    "problem": "In a fast-changing world, teams need continuous learning to build capability and stay competitive, but delivering, managing and tracking training across people and places is hard to do efficiently.",
+    "description": [
+      "The E-Learning Management Solution (ELMS) enables schools, institutions and organisations to deliver, manage and track training and courses efficiently, anytime and anywhere. GARTS designs and implements flexible, secure and user-friendly learning platforms that support capacity development, compliance training, onboarding and professional growth.",
+      "ELMS is an end-to-end solution for creating, delivering and managing digital learning content through a centralised learning management system. It supports blended learning that combines online courses, virtual classrooms and self-paced training.",
+      "ELMS is available as a self-service software-as-a-service product, where an organisation can sign up and set up its account and learning materials within a single day, or as a custom-built platform designed around its learning environment and needs."
+    ],
+    "features": [
+      {
+        "title": "Centralised learning management",
+        "body": "Create, deliver and manage digital learning content from one system."
+      },
+      {
+        "title": "Blended learning",
+        "body": "Combine online courses, virtual classrooms and self-paced training."
+      },
+      {
+        "title": "Tracking",
+        "body": "Track training and course delivery across learners."
+      },
+      {
+        "title": "Flexible and secure",
+        "body": "User-friendly platforms designed and implemented for each learning environment."
+      }
+    ],
+    "audiences": [
+      "Schools",
+      "Institutions",
+      "Organisations"
+    ],
+    "useCases": [
+      "Capacity development",
+      "Compliance training",
+      "Onboarding",
+      "Professional growth"
+    ],
+    "platforms": [
+      "Web"
+    ],
+    "externalUrl": null,
+    "downloadUrl": null,
+    "primaryCta": {
+      "label": "Request a demo",
+      "kind": "demo"
+    },
+    "relatedProjects": [],
+    "images": [
+      {
+        "file": "2025_12_ELMS-1.jpg",
+        "alt": "Laptop on a desk displaying an e-learning sign-up screen, next to coffee cups and a plant",
+        "kind": "marketing"
+      }
+    ],
+    "sourceUrls": [
+      "https://gartsafrica.com/solutions/",
+      "https://gartsafrica.com/"
+    ]
+  }
+]

@@ -1,0 +1,385 @@
+[
+  {
+    "slug": "grid-extension-public-health-centres-2025",
+    "legacyUrl": "https://gartsafrica.com/grid-extension-for-phcs-2025/",
+    "title": "Grid Extension for Public Health Centres",
+    "kind": "map",
+    "date": "2025-03-16",
+    "summary": "A spatial screen of primary health facilities by measured distance, combined with a viability map of grid extension, mini-grid and solar home system options.",
+    "body": [
+      "The analysis lists five primary health facilities with their measured distances. Mbiama Health Center (1.38 km) and Lengro Medical Center and Maternity (1.89 km) are marked with a tick; Oshie Primary Health Center (5.74 km), Ogbeide Primary Health Care (6.15 km) and Okogbe Primary Health Center (9.29 km) are marked with a cross.",
+      "The accompanying map layers the existing grid, candidate mini-grid sites with a 15 km buffer, target and existing primary health centres, and transformers and buildings classified by supply option (grid extension, MV microgrid, LV minigrid or solar home system). Medium- and low-voltage lines are themed by viability as retained, unviable or stranded."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "energy-solutions"
+    ],
+    "images": [
+      {
+        "file": "2025_03_Renewable-Energy-Mini-Grid-Extension.png",
+        "alt": "Web map of a 15 km mini-grid buffer showing the existing grid in yellow, primary health centres as purple and red triangles, and buildings colour-coded for grid extension, MV microgrid, LV minigrid or solar home systems"
+      }
+    ],
+    "embedUrl": null
+  },
+  {
+    "slug": "public-health-centre-catchment-mapping-2025",
+    "legacyUrl": "https://gartsafrica.com/mapping-of-public-health-centre-in-uganda/",
+    "title": "Mapping of Public Health Centres",
+    "kind": "map",
+    "date": "2025-03-16",
+    "summary": "Catchment area mapping for public health centres, using walking-distance radii to show which households each facility realistically serves.",
+    "body": [
+      "The catchment analysis for Enkoreiroi and Ilkilorit Health Centres used a 5 km radius. The two facilities are 10 km apart, so a 5 km catchment already marks the midway walking distance for clients travelling to either centre.",
+      "The published map views show household points around Emurkea Health Centre at several zoom levels, including a buffered catchment drawn over satellite imagery."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "gis-climate"
+    ],
+    "images": [
+      {
+        "file": "2025_03_Public-Health-Centres-Maping-in-Uganda.png",
+        "alt": "Three web map panels on satellite imagery showing yellow household points around Emurkea Health Centre, including a green circular buffer labelled 15,000 m"
+      }
+    ],
+    "embedUrl": null
+  },
+  {
+    "slug": "solar-mini-grid-health-facilities-2025",
+    "legacyUrl": "https://gartsafrica.com/development-of-solar-mini-grid-system-2025/",
+    "title": "Development of Solar Mini-Grid Systems",
+    "kind": "map",
+    "date": "2025-03-16",
+    "summary": "GIS analysis supporting solar mini-grids that bring reliable electricity to health facilities in off-grid areas with little or no access to the main power grid.",
+    "body": [
+      "GIS tools were used to plan solar mini-grid systems that provide reliable electricity to healthcare facilities in off-grid areas.",
+      "These solutions matter most where access to the main power grid is unreliable or absent. By offering a sustainable, cost-effective energy alternative, the systems reduced operational costs and kept electricity consistent for healthcare services."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "health-nutrition",
+      "climate-environment"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "energy-solutions"
+    ],
+    "images": [
+      {
+        "file": "2025_03_solar-mini-grid-systems.png",
+        "alt": "Web map with a national-scale inset, showing colour-coded settlement squares, a dense magenta network of lines and labelled health centres including Ilkilorit, Enkoreiroi, Tunoswi and Emurkea"
+      }
+    ],
+    "embedUrl": null
+  },
+  {
+    "slug": "wish2action-reproductive-health-access-2025",
+    "legacyUrl": "https://gartsafrica.com/healthcare-for-women-of-reproductive-age-2025/",
+    "title": "Healthcare for Women of Reproductive Age",
+    "kind": "map",
+    "date": "2025-03-16",
+    "summary": "GIS indicators for the WISH2ACTION programme in Uganda, mapping access to health service delivery points for women aged 15 to 49 living in poverty.",
+    "body": [
+      "For the WISH2ACTION programme, GIS tools were used to target women aged 15 to 49 living in poverty in relation to their health clinics (service delivery points, or SDPs) across different regions of Uganda.",
+      "Indicators and optimisation methods were calculated for women of reproductive age to support decision making. The indicators focus on accessibility to SDPs, poverty levels and the population density of the target population."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "data-intelligence"
+    ],
+    "images": [
+      {
+        "file": "2025_03_WISH2ACTION.png",
+        "alt": "Map of Uganda shaded from blue to red by the number of women aged 15 to 49 per 100 m grid cell, with IPPF Uganda service delivery points marked as red circles, concentrated in the east and around Lake Victoria"
+      }
+    ],
+    "embedUrl": null
+  },
+  {
+    "slug": "nairobi-geographic-salary-structure-2025",
+    "legacyUrl": "https://gartsafrica.com/location-based-salary-in-nairobi/",
+    "title": "Nairobi Geographic Salary Structure",
+    "kind": "dashboard",
+    "date": "2025-02-18",
+    "summary": "An interactive map of location-adjusted salaries across Nairobi's sub-counties, helping employers set pay from local economic data rather than guesswork.",
+    "body": [
+      "Smarter salary decisions: instead of guessing or relying on outdated salary surveys, businesses can set salaries from real, local economic data, attracting the right talent without overpaying or underpaying.",
+      "A competitive edge in hiring: companies in high-cost areas such as Westlands can justify higher salaries to attract top talent, while businesses in lower-cost areas can stay cost-efficient without losing staff to competitors.",
+      "Global and local advisory: HR teams advising multinational clients can tailor salary scales by region, making hiring fair, transparent and cost-effective.",
+      "Workforce planning and budgeting: finance and leadership teams can forecast labour costs more accurately, avoiding overblown salary budgets or underpaying key employees.",
+      "The interactive map lets users hover over each sub-county to see its adjusted salary, population density and cost of living index, with a sortable table covering 17 sub-counties."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "enterprise-private-sector"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "data-intelligence"
+    ],
+    "images": [
+      {
+        "file": "2025_02_salary.jpg",
+        "alt": "Interactive Leaflet map of Nairobi sub-counties shaded by adjusted salary, with a Langata tooltip showing KES 74,000, above a table of salary, population density and cost of living index by sub-county"
+      }
+    ],
+    "embedUrl": "https://gartsafrica.com/salary_nairobi/"
+  },
+  {
+    "slug": "nairobi-wash-in-public-schools-map-2025",
+    "legacyUrl": "https://gartsafrica.com/public-schools-nairobi/",
+    "title": "Nairobi Citywide WASH in Public Schools Map",
+    "kind": "map",
+    "date": "2025-02-10",
+    "summary": "Interactive map of surveyed public schools across Nairobi, filterable by water source, storage type, water quality and 2024 enrolment.",
+    "body": [
+      "This interactive map accompanies the Nairobi Citywide WASH in Schools (WISE) survey. Surveyed schools are plotted across the city boundary and sized by 2024 enrolment, from under 1,000 to over 1,500 students.",
+      "Users can filter schools by survey status, primary water source, water storage type and water source quality, switch themes and map types, show hotspots, and toggle Nairobi and sub-county boundary layers."
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/"
+    ],
+    "sectors": [
+      "health-nutrition",
+      "education-social-development"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "data-intelligence"
+    ],
+    "images": [
+      {
+        "file": "2025_01_WISE-II-Nairobi.png",
+        "alt": "Dark-themed web map of Nairobi with surveyed schools as circles coloured and sized by 2024 enrolment, beside a filter panel for water source, storage type and water quality"
+      },
+      {
+        "file": "2025_01_WISE-II-Nairobi-1.png",
+        "alt": "Dark-themed map of the Nairobi city boundary with surveyed public schools shown as pink, amber and green circles by enrolment size"
+      }
+    ],
+    "embedUrl": "https://gartsafrica.com/public_schools_nairobi/"
+  },
+  {
+    "slug": "nairobi-schools-wash-mhm-dashboard",
+    "legacyUrl": "https://gartsafrica.com/wash-in-public-schools/",
+    "title": "Mapping of WASH and MHM Infrastructure in Public Schools, Nairobi City",
+    "kind": "dashboard",
+    "date": "2025-01-30",
+    "summary": "Dashboard view of water, sanitation, hygiene and menstrual health management infrastructure in Nairobi's public schools.",
+    "body": [
+      "An interactive dashboard mapping WASH and menstrual hygiene management (MHM) infrastructure in public schools across Nairobi City, built from the Nairobi Citywide WASH in Schools (WISE) survey. It opens the same interactive map as the Nairobi Citywide WASH in Public Schools Map."
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/"
+    ],
+    "sectors": [
+      "health-nutrition",
+      "education-social-development"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "data-intelligence"
+    ],
+    "images": [
+      {
+        "file": "2025_01_WISE-II-Nairobi.png",
+        "alt": "Dark-themed web map of Nairobi with surveyed schools as circles coloured and sized by 2024 enrolment, beside a filter panel for water source, storage type and water quality"
+      }
+    ],
+    "embedUrl": "https://gartsafrica.com/public_schools_nairobi/"
+  },
+  {
+    "slug": "laikipia-west-wash-infrastructure-dashboard",
+    "legacyUrl": "https://gartsafrica.com/wash-in-laikipia-west/",
+    "title": "Mapping of WASH Infrastructure in Laikipia County",
+    "kind": "dashboard",
+    "date": "2025-01-30",
+    "summary": "Dashboard view of schools, health facilities, churches and community resources in the Laikipia West WASH programme area.",
+    "body": [
+      "An interactive dashboard mapping WASH infrastructure in the Laikipia West programme area of Laikipia County, built from the Nyahururu WASH Program Area baseline survey. It opens the same interactive map as the Nyahururu WASH Program Area Map."
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
+    ],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "data-intelligence"
+    ],
+    "images": [
+      {
+        "file": "2024_10_map1.jpg",
+        "alt": "Satellite web map of the Nyahururu WASH programme area shaded red, with schools, health facilities, churches and community resources marked as coloured icons and a layer legend on the right"
+      }
+    ],
+    "embedUrl": "https://gartsafrica.com/nyahururu_WASH_program/"
+  },
+  {
+    "slug": "nyahururu-wash-programme-area-map-2024",
+    "legacyUrl": "https://gartsafrica.com/nyahururu-wash-program-area-map-2024/",
+    "title": "Nyahururu WASH Program Area Map",
+    "kind": "map",
+    "date": "2024-10-28",
+    "summary": "Interactive map of the Nyahururu WASH programme area in Laikipia West, plotting schools, health facilities, churches and community resources.",
+    "body": [
+      "This interactive map accompanies the Nyahururu WASH Program Area baseline survey in Laikipia West, which covers Marmanet and Githiga wards.",
+      "Layers can be toggled for community resources (filterable by resource type), schools, health facilities, churches, the WASH programme area and ward boundaries."
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
+    ],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "gis-climate"
+    ],
+    "images": [
+      {
+        "file": "2024_10_map1.jpg",
+        "alt": "Satellite web map of the Nyahururu WASH programme area shaded red, with schools, health facilities, churches and community resources marked as coloured icons and a layer legend on the right"
+      }
+    ],
+    "embedUrl": "https://gartsafrica.com/nyahururu_WASH_program/"
+  },
+  {
+    "slug": "somalia-sleac-otp-coverage-map-2023",
+    "legacyUrl": "https://gartsafrica.com/sleac-survey-otp-coverage-2023-somalia/",
+    "title": "SLEAC Survey Somalia: OTP Coverage Map",
+    "kind": "map",
+    "date": "2023-02-22",
+    "summary": "District map of OTP coverage classifications from a 2023 SLEAC survey in Somalia, rating each surveyed district as high, moderate or low coverage.",
+    "body": [
+      "This map presents OTP coverage results from a SLEAC survey in Somalia, classifying each surveyed district as high, moderate or low coverage.",
+      "Gaalkacayo, Baar-Dheere, Afgooye and Balcad are shown as high coverage; Daynile as moderate; and Ceel Barde (El Barde), Xudur and Kaxda (Kahda) as low."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "gis-climate"
+    ],
+    "images": [
+      {
+        "file": "2023_02_OTP.jpg",
+        "alt": "District map of Somalia classifying OTP coverage as high (green), moderate (yellow) or low (red), with an inset enlarging Daynile and Kaxda near Mogadishu"
+      }
+    ],
+    "embedUrl": null
+  },
+  {
+    "slug": "somalia-sleac-sfp-coverage-map-2023",
+    "legacyUrl": "https://gartsafrica.com/sleac-survey-sfp-coverage-2023-somalia/",
+    "title": "SLEAC Survey Somalia: SFP Coverage Map",
+    "kind": "map",
+    "date": "2023-02-22",
+    "summary": "District map of SFP coverage classifications from a 2023 SLEAC survey in Somalia, rating each surveyed district as high, moderate or low coverage.",
+    "body": [
+      "This map presents SFP coverage results from a SLEAC survey in Somalia, classifying each surveyed district as high, moderate or low coverage.",
+      "Ceel Barde (El Barde), Xudur, Baar-Dheere, Afgooye and Balcad are shown as moderate coverage, while Gaalkacayo, Daynile and Kaxda (Kahda) are shown as low. No surveyed district is classified as high."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "research-advisory",
+      "gis-climate"
+    ],
+    "images": [
+      {
+        "file": "2023_02_SFP.jpg",
+        "alt": "District map of Somalia classifying SFP coverage as moderate (yellow) or low (red), with an inset enlarging Daynile and Kaxda near Mogadishu"
+      }
+    ],
+    "embedUrl": null
+  },
+  {
+    "slug": "butere-wash-endline-evaluation-map-2021",
+    "legacyUrl": "https://gartsafrica.com/butere-wpa-evaluation-map/",
+    "title": "LWSC Butere WPA Endline Evaluation Map",
+    "kind": "map",
+    "date": "2021-08-26",
+    "summary": "Interactive map from the endline evaluation of the Butere WASH Program Area, plotting programme data across Butere Sub-County, Kakamega.",
+    "body": [
+      "This interactive map accompanies the endline evaluation of the LWSC Butere WASH Program Area (WPA) in Butere Sub-County, Kakamega County.",
+      "Data points are plotted inside the programme boundary on a satellite basemap, alongside health facilities, schools and other community infrastructure."
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/butere_evaluation_wash_kenya/"
+    ],
+    "sectors": [
+      "health-nutrition"
+    ],
+    "capabilities": [
+      "gis-climate",
+      "research-advisory"
+    ],
+    "images": [
+      {
+        "file": "2021_08_LWSC-Butere-Map.png",
+        "alt": "Satellite map of the Butere programme area outlined in red, densely marked with blue data points and icons for health facilities and schools, with Kakamega and Vihiga county labels"
+      }
+    ],
+    "embedUrl": "https://gartsafrica.com/lwsc_butere/#12/0.1976/34.5541"
+  },
+  {
+    "slug": "ics-sp-idms-dashboard",
+    "legacyUrl": "https://gartsafrica.com/development-of-an-integrated-data-management-system-idms/",
+    "title": "Development of an Integrated Data Management System (IDMS)",
+    "kind": "dashboard",
+    "date": "2025-07-17",
+    "summary": "A centralised, web-based data management system built for ICS SP, combining automated aggregation, KoBo data collection, real-time dashboards and finance-linked results tracking.",
+    "body": [
+      "The system was designed around ICS SP's requirements for a centralised, web-based platform. It provides automated data aggregation, API integration with existing data sources, data collection (with KoBo installed on the organisation's own server), real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy, and results tracking linked to financial data.",
+      "The solution follows established practice in data management, security, scalability and user experience, with particular care for the sensitive nature of ICS SP's work with vulnerable children and communities. Its architecture fits the organisation's operational footprint across Africa, with room to expand to other regions."
+    ],
+    "relatedProjectUrls": [
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/"
+    ],
+    "sectors": [
+      "education-social-development",
+      "governance-humanitarian"
+    ],
+    "capabilities": [
+      "digital-systems",
+      "data-intelligence"
+    ],
+    "images": [],
+    "embedUrl": null
+  },
+  {
+    "slug": "open-consulting-opportunities",
+    "legacyUrl": "https://gartsafrica.com/open-opportunities/",
+    "title": "Open Consulting Opportunities",
+    "kind": "opportunity",
+    "date": "2025-04-28",
+    "summary": "GARTS welcomes full-time consultants, associate consultants, data systems developers and research assistants based in Eastern Africa, engaged on a project basis.",
+    "body": [
+      "We are open to collaborating with experts across different areas of specialisation, including full-time consultants, associate or part-time consultants, data systems developers and research assistants.",
+      "The opportunity is open to applicants currently residing in Eastern Africa. Send your CV to solutions@gartsafrica.com with the role and sector in the subject line, for example \"Associate Consultant: Nutrition\" or \"Research Assistant: WASH\".",
+      "There is no fixed deadline: engagement is continuous and based on projects. We always reply to let you know whether your portfolio is a fit."
+    ],
+    "relatedProjectUrls": [],
+    "sectors": [],
+    "capabilities": [],
+    "images": [],
+    "embedUrl": null
+  }
+]

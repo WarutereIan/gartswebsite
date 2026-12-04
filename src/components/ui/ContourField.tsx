@@ -1,0 +1,95 @@
+import clsx from "clsx";
+
+/**
+ * Topographic contour lines: the recurring spatial identity of the site.
+ * Deterministic (seeded) so server and client render the same paths, and
+ * drawn in currentColor so any ground can tint them.
+ */
+
+function mulberry32(seed: number) {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function closedCurve(points: [number, number][]) {
+  // Catmull-Rom to cubic Bezier, closed.
+  const n = points.length;
+  const p = (i: number) => points[(i + n) % n];
+  let d = `M${points[0][0].toFixed(1)} ${points[0][1].toFixed(1)}`;
+  for (let i = 0; i < n; i++) {
+    const p0 = p(i - 1), p1 = p(i), p2 = p(i + 1), p3 = p(i + 2);
+    const c1x = p1[0] + (p2[0] - p0[0]) / 6;
+    const c1y = p1[1] + (p2[1] - p0[1]) / 6;
+    const c2x = p2[0] - (p3[0] - p1[0]) / 6;
+    const c2y = p2[1] - (p3[1] - p1[1]) / 6;
+    d += `C${c1x.toFixed(1)} ${c1y.toFixed(1)} ${c2x.toFixed(1)} ${c2y.toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+  }
+  return d + "Z";
+}
+
+export function contourPaths(seed = 1, { width = 1000, height = 640, peaks = 3, rings = 9 } = {}) {
+  const rand = mulberry32(seed);
+  const paths: { d: string; index: boolean }[] = [];
+  for (let k = 0; k < peaks; k++) {
+    const cx = width * (0.15 + rand() * 0.7);
+    const cy = height * (0.2 + rand() * 0.6);
+    const base = Math.min(width, height) * (0.05 + rand() * 0.05);
+    const step = Math.min(width, height) * (0.045 + rand() * 0.03);
+    const harmonics = Array.from({ length: 4 }, (_, h) => ({
+      amp: (0.06 + rand() * 0.14) / (h + 1),
+      freq: h + 2,
+      phase: rand() * Math.PI * 2,
+    }));
+    const stretch = 0.7 + rand() * 0.6;
+    for (let r = 0; r < rings; r++) {
+      const radius = base + step * r;
+      const pts: [number, number][] = [];
+      const segs = 48;
+      for (let s = 0; s < segs; s++) {
+        const t = (s / segs) * Math.PI * 2;
+        let m = 1;
+        for (const h of harmonics) m += h.amp * (1 + r * 0.08) * Math.sin(h.freq * t + h.phase + r * 0.12);
+        pts.push([cx + Math.cos(t) * radius * m * stretch, cy + Math.sin(t) * radius * m]);
+      }
+      paths.push({ d: closedCurve(pts), index: r % 4 === 3 });
+    }
+  }
+  return paths;
+}
+
+export function ContourField({
+  className,
+  seed = 1,
+  peaks = 3,
+  rings = 9,
+  strokeWidth = 1,
+  preserveAspectRatio = "xMidYMid slice",
+}: {
+  className?: string;
+  seed?: number;
+  peaks?: number;
+  rings?: number;
+  strokeWidth?: number;
+  preserveAspectRatio?: string;
+}) {
+  const paths = contourPaths(seed, { peaks, rings });
+  return (
+    <svg
+      className={clsx("contours", className)}
+      viewBox="0 0 1000 640"
+      preserveAspectRatio={preserveAspectRatio}
+      aria-hidden="true"
+      focusable="false"
+    >
+      {paths.map((p, i) => (
+        <path key={i} d={p.d} strokeWidth={p.index ? strokeWidth * 1.8 : strokeWidth} opacity={p.index ? 0.9 : 0.55} />
+      ))}
+    </svg>
+  );
+}

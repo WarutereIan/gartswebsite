@@ -1,0 +1,750 @@
+{
+  "name": "GARTS Africa",
+  "fullName": "GeoAnalytics Research & Technology Solutions",
+  "fullNameSource": "Wordmark tagline in the logo file 2019_09_logo-garts-1.png",
+  "tradingName": "GARTS Africa",
+  "tradingNameSource": "Office address on /service/ ('GARTS Africa, Nairobi, Kenya'); site title 'GARTS | AFRICA'",
+  "domain": "gartsafrica.com",
+  "tagline": "Data-driven insights and decisions",
+  "taglineAlternatives": [
+    "Quality solutions in Systems Design, Innovation, GIS spatial analysis, Research and Evaluation",
+    "Providing quality research, innovation and technology solutions you can trust",
+    "Revolution in Research, Innovation & Technology"
+  ],
+  "description": "GARTS is a Nairobi-based research, data and technology firm. It provides monitoring and evaluation, research, GIS and spatial analysis, data and knowledge management systems, custom software and solar PV solutions to governmental and non-governmental organisations and communities. Its goal is to help organisations meet the challenges of food security, climate change, peaceful co-existence, inclusive governance and sustainable socio-economic development through data-based solutions and decisions, with quality assurance built into every process.",
+  "descriptionParagraphs": [
+    "Our expertise is in monitoring and evaluation, research and capacity development, responding to the large and growing need for impact assessment, evaluations, data analytics capacity and innovative solutions that create lasting impact at community, national and global levels.",
+    "We support organisations working on food security, climate change, peaceful co-existence, inclusive governance and sustainable socio-economic development through data-based solutions and decisions.",
+    "We provide specialised research, training and technical support to governmental and non-governmental entities and communities in monitoring and evaluation, data analytics, innovation and technology, and institutional and socio-economic capacity development. We believe that collecting, reporting and sharing quality information openly and transparently strengthens technical and financial operations and helps programmes reach their goals. Quality assurance is an integral part of our processes."
+  ],
+  "region": "Eastern Africa",
+  "regionSource": "Careers post ('Opportunity open to applicants currently residing in Eastern Africa'); YouTube handle @GARTSEasternAfrica",
+  "contact": {
+    "email": "solutions@gartsafrica.com",
+    "phone": "+254 758 132 144",
+    "phoneE164": "+254758132144",
+    "whatsapp": "https://wa.me/254758132144",
+    "postal": "P.O. Box 15583, Nairobi, Kenya",
+    "office": "GARTS Africa, Nairobi, Kenya",
+    "openingHours": [
+      {
+        "days": "Monday to Friday",
+        "hours": "08:00 to 17:00"
+      },
+      {
+        "days": "Saturday",
+        "hours": "08:00 to 14:00"
+      },
+      {
+        "days": "Sunday",
+        "hours": "Closed"
+      }
+    ],
+    "sources": [
+      "Footer 'Contact Us' widget on home.html (postal, email, telephone, WhatsApp)",
+      "/service/ page (office address, opening hours)"
+    ]
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/company/gartsafrica/",
+    "x": "https://x.com/gartsafrica",
+    "youtube": "https://www.youtube.com/@GARTSEasternAfrica"
+  },
+  "companyProfilePdf": "https://gartsafrica.com/wp-content/uploads/2026/10/GARTS_Company_Profile.pdf",
+  "stats": [
+    {
+      "label": "Projects",
+      "value": "50+",
+      "source": "Homepage 'Our Portfolio' icon box ('50+ Projects')"
+    },
+    {
+      "label": "Clients",
+      "value": "50+",
+      "source": "Homepage 'Our Portfolio' icon box ('50+ Clients')"
+    }
+  ],
+  "statsNote": "Only '50+ Projects' and '50+ Clients' are claims the old site makes itself. The other figures are counts derived from the crawl and should be treated as internal reference, not marketing claims, unless GARTS confirms them.",
+  "valueProps": [
+    "Latest Technology",
+    "Global Experience",
+    "Efficient services",
+    "Available 24/7",
+    "Diverse Expertise",
+    "Value Addition",
+    "Client Satisfaction"
+  ],
+  "valuePropsSource": "Homepage 'Our Portfolio' icon boxes (headings only, no supporting copy on the old site)",
+  "countries": [
+    "Kenya",
+    "Somalia",
+    "Ethiopia",
+    "Tanzania",
+    "Côte d'Ivoire"
+  ],
+  "countryEvidence": [
+    {
+      "country": "Kenya",
+      "projectPages": 20,
+      "note": "Most projects, across many counties (e.g. Isiolo, Marsabit, Kakuma and Kalobeyei, Nairobi, Laikipia, Kakamega, Kisumu, Elgeyo Marakwet, West Pokot, Baringo, Narok, Taita Taveta, Migori)"
+    },
+    {
+      "country": "Somalia",
+      "projectPages": 13,
+      "note": "UNHCR TPM and PDM work, IYCF KAP surveys (World Bank SURP-II), NRC HLP assessment, BMZ integrated evaluation; includes Puntland locations such as Garowe. Count includes the CHMP and MEAL systems pages that mention Somalia"
+    },
+    {
+      "country": "Ethiopia",
+      "projectPages": 2,
+      "note": "One Health project, Dire Woreda, southern Ethiopia (Kenya-Ethiopia border, Malteser International / PACIDA)"
+    },
+    {
+      "country": "Tanzania",
+      "projectPages": 1,
+      "note": "ICS SP MEAL data management system covering Kenya, Tanzania and Côte d'Ivoire programmes"
+    },
+    {
+      "country": "Côte d'Ivoire",
+      "projectPages": 1,
+      "note": "ICS SP MEAL data management system covering Kenya, Tanzania and Côte d'Ivoire programmes"
+    }
+  ],
+  "countriesFromMapsOnly": [
+    {
+      "country": "Uganda",
+      "note": "Appears only in map/dashboard posts (Mapping of Public Health Centres, Uganda; Grid Extension for Public Health Centres, Uganda; Healthcare for Women of Reproductive Age, 2025 / WISH2ACTION). Not evidenced by any /projects/ page. See inconsistencies about the grid extension map."
+    }
+  ],
+  "clients": [
+    {
+      "name": "CARE",
+      "logo": "2023_09_care.jpg",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "Orange CARE wordmark with circle of hands. No project page names CARE."
+    },
+    {
+      "name": "Living Water International",
+      "logo": "2023_09_lw.png",
+      "confidence": "high",
+      "role": "funder",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/butere_evaluation_wash_kenya/",
+        "https://gartsafrica.com/projects/nyakach_baseline_survey_wash_kenya/",
+        "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
+      ],
+      "notes": "Hand-pump logo on yellow. Projects name Living Water International as donor and Living Water Service Center (LWSC) as client."
+    },
+    {
+      "name": "World Vision",
+      "logo": "2015_10_world-vision-01.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "No project page names World Vision."
+    },
+    {
+      "name": "Concern Worldwide",
+      "logo": "2019_01_concern-1-01.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "Green hand-lettered 'Concern worldwide'. No project page names Concern."
+    },
+    {
+      "name": "Save the Children",
+      "logo": "2021_01_download.jpg",
+      "confidence": "high",
+      "role": "implementing partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_integrated_bmz_somalia/"
+      ],
+      "notes": "File name is generic ('download.jpg'); logo clearly reads 'Save the Children'."
+    },
+    {
+      "name": "INTERSOS",
+      "logo": "2021_01_intersos.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "No project page names INTERSOS."
+    },
+    {
+      "name": "Norwegian Refugee Council (NRC)",
+      "logo": "2015_10_nrc-01.png",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/hlp_assessment_somalia/"
+      ],
+      "notes": "HLP assessment in Somalia."
+    },
+    {
+      "name": "Relief International",
+      "logo": "2021_06_RI.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "No project page names Relief International."
+    },
+    {
+      "name": "HIJRA",
+      "logo": "2021_06_hijra.png",
+      "confidence": "high",
+      "role": "partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/unhcr_somalia_pdm/"
+      ],
+      "notes": "Small blue 'HIJRA' wordmark with Africa outline."
+    },
+    {
+      "name": "Independent Office of Evaluation of IFAD (IOE)",
+      "logo": "2023_09_ioe.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "Logo reads 'IOE | IFAD, Investing in rural people, Independent Office of Evaluation'. No project page names IFAD or IOE."
+    },
+    {
+      "name": "Finn Church Aid (FCA)",
+      "logo": "2022_02_fca.png",
+      "confidence": "high",
+      "role": "implementing partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_creatives_industry_kenya/",
+        "https://gartsafrica.com/projects/evaluation_dipak_kerio_valley/",
+        "https://gartsafrica.com/projects/final-evaluation-of-dipak-ii-project-in-kenya/"
+      ],
+      "notes": "Lime-green 'FCA' brush mark with 'Finn Church Aid'. Duplicate of 2022_08_FCA1.jpg; use this one."
+    },
+    {
+      "name": "Micro Enterprises Support Programme Trust (MESPT)",
+      "logo": "2022_08_mespt.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "No project page names MESPT."
+    },
+    {
+      "name": "Hoffnungszeichen | Sign of Hope",
+      "logo": "2023_02_images-1.png",
+      "confidence": "high",
+      "role": "funder",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_score_project_isiolo_county/",
+        "https://gartsafrica.com/projects/mid-term_evaluation_score_isiolo_county/"
+      ],
+      "notes": "Generic file name; logo reads 'hoffnungszeichen sign of hope'. BMZ funding channel for SCORE."
+    },
+    {
+      "name": "Merti Integrated Development Programme (MID-P)",
+      "logo": "2023_02_images-47.jpeg",
+      "confidence": "high",
+      "role": "implementing partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_score_project_isiolo_county/",
+        "https://gartsafrica.com/projects/mid-term_evaluation_score_isiolo_county/"
+      ],
+      "notes": "Rainbow arch with zebu, 'Collective Action: Better Society'. Projects refer to it as MID-P."
+    },
+    {
+      "name": "Mondo",
+      "logo": "2023_04_mondo.png",
+      "confidence": "high",
+      "role": "partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_creatives_industry_kenya/"
+      ],
+      "notes": "Black globe 'MONDO' mark (NGO Mondo, Estonia)."
+    },
+    {
+      "name": "PACIDA (Pastoralist Community Initiative and Development Assistance)",
+      "logo": "2024_05_pacida.png",
+      "confidence": "high",
+      "role": "implementing partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_one_health_approach_kenya/"
+      ],
+      "notes": "Green patterned 'PACIDA' lettering."
+    },
+    {
+      "name": "Kakenya's Dream",
+      "logo": "2023_11_download.png",
+      "confidence": "high",
+      "role": "implementing partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_jijue_health_leadership_kakenya/"
+      ],
+      "notes": "Generic file name; maroon logo with open book and figure."
+    },
+    {
+      "name": "Malteser International",
+      "logo": "2024_05_download.png",
+      "confidence": "high",
+      "role": "implementing partner",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_one_health_approach_kenya/",
+        "https://gartsafrica.com/projects/final-evaluation-of-one-health-project-in-kenya-ethiopia-border/"
+      ],
+      "notes": "Generic file name; red shield with Maltese cross, 'Order of Malta Worldwide Relief'."
+    },
+    {
+      "name": "Cross Catholic Outreach",
+      "logo": "2024_11_CCO.png",
+      "confidence": "high",
+      "role": "funder",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
+      ],
+      "notes": "Maroon banner logo."
+    },
+    {
+      "name": "Splash",
+      "logo": "2024_12_logo.jpg",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/"
+      ],
+      "notes": "Generic file name; light-blue water drop with 'Splash'. Project names Splash International."
+    },
+    {
+      "name": "Rise Against Hunger",
+      "logo": "2025_05_rise.png",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation-of-school-feeding-program-in-kenya/"
+      ],
+      "notes": "Lisha Kwa Maarifa school feeding midterm evaluation."
+    },
+    {
+      "name": "Rural Family Hope",
+      "logo": "2025_05_RFH.jpg",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation-of-school-feeding-program-in-kenya/"
+      ],
+      "notes": "Project names Rural Family Hope Foundation, Kenya."
+    },
+    {
+      "name": "Investing in Children and their Societies (ICS SP)",
+      "logo": "2025_05_Logo.png",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/"
+      ],
+      "notes": "Generic file name; red and blue 'ICS SP, Strengthening families, Protecting children'."
+    },
+    {
+      "name": "Qesla Car Care",
+      "logo": "2026_01_logo-edit.png",
+      "confidence": "high",
+      "role": null,
+      "projectEvidence": [],
+      "notes": "Orange gear-and-wings logo, 'QESLA CAR CARE, Elegance in auto service'. Not a GARTS logo despite the file name. Not mentioned anywhere in the source text; a car-care business sits oddly among development partners. Confirm with GARTS before showing it."
+    },
+    {
+      "name": "CHMP Kenya",
+      "logo": "2026_01_1583141654185-1.jpg",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
+      ],
+      "notes": "Teal 'CHMP' with orange 'KENYA' and capsule mark. Project names 'CHMP International, Kenya'."
+    },
+    {
+      "name": "Leonard Cheshire",
+      "logo": "2026_01_LCD-1.jpg",
+      "confidence": "high",
+      "role": "client",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/development-of-meal-data-management-system/"
+      ],
+      "notes": "Purple 'Leonard Cheshire' with yellow/orange/red shapes. Project names 'Leonard Cheshire Disability, UK'."
+    },
+    {
+      "name": "Girls' Education Challenge (UK aid)",
+      "logo": "2026_01_logo-1.png",
+      "confidence": "high",
+      "role": "funder programme",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/development-of-meal-data-management-system/"
+      ],
+      "notes": "Not a GARTS logo despite the file name. Red and blue 'Girls' Education Challenge' with Union Jack 'UK aid, from the British people'. Leonard Cheshire's GEC Transition project in Kenya was UK Aid funded."
+    }
+  ],
+  "clientsSummary": {
+    "logosInCarousel": 28,
+    "uniqueOrganisations": 27,
+    "withProjectEvidence": 19,
+    "logoOnlyNoProjectEvidence": [
+      "CARE",
+      "World Vision",
+      "Concern Worldwide",
+      "INTERSOS",
+      "Relief International",
+      "IOE IFAD",
+      "MESPT",
+      "Qesla Car Care"
+    ]
+  },
+  "fundersWithoutLogos": [
+    {
+      "name": "UNHCR",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/education_refugees_tpm_somalia/",
+        "https://gartsafrica.com/projects/education_shelter_tpm_somalia/",
+        "https://gartsafrica.com/projects/gbv_prevention_response_tpm_somalia/",
+        "https://gartsafrica.com/projects/protection_livelihood_tpm_somalia/",
+        "https://gartsafrica.com/projects/unhcr_somalia_pdm/"
+      ]
+    },
+    {
+      "name": "World Bank / Federal Government of Somalia (SURP-II)",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/af-2-iycf-kap-final-evaluation/",
+        "https://gartsafrica.com/projects/iycf-knowledge-attitude-and-practices-kap-evaluation/",
+        "https://gartsafrica.com/projects/iycf_kap_survey_somalia/"
+      ]
+    },
+    {
+      "name": "BRCIS consortium",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/af-2-iycf-kap-final-evaluation/"
+      ]
+    },
+    {
+      "name": "International Organization for Migration (IOM)",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/af-2-iycf-kap-final-evaluation/"
+      ]
+    },
+    {
+      "name": "BMZ (German Federal Ministry for Economic Cooperation and Development)",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_integrated_bmz_somalia/",
+        "https://gartsafrica.com/projects/evaluation_one_health_approach_kenya/",
+        "https://gartsafrica.com/projects/evaluation_score_project_isiolo_county/"
+      ]
+    },
+    {
+      "name": "Ministry for Foreign Affairs of Finland",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_dipak_kerio_valley/",
+        "https://gartsafrica.com/projects/final-evaluation-of-dipak-ii-project-in-kenya/",
+        "https://gartsafrica.com/projects/evaluation_education_in_emergencies_kakuma/"
+      ]
+    },
+    {
+      "name": "Ministry of Foreign Affairs of Estonia",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_creatives_industry_kenya/"
+      ]
+    },
+    {
+      "name": "Danida (Ministry of Foreign Affairs of Denmark)",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/baseline_survey_dmdp_programme/"
+      ]
+    },
+    {
+      "name": "US Bureau of Population, Refugees and Migration (BPRM)",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_rise_project_kakuma/"
+      ]
+    },
+    {
+      "name": "ERIKS, Wallace Global Fund and Dining for Women",
+      "projectEvidence": [
+        "https://gartsafrica.com/projects/evaluation_jijue_health_leadership_kakenya/"
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "title": "Full-time Consultant",
+      "body": "We are always open to collaborating with skilled professionals. Work with a dynamic team to deliver impactful solutions and contribute to meaningful projects across diverse sectors.",
+      "cta": "Join us and turn ideas into results"
+    },
+    {
+      "title": "Associate Consultant",
+      "body": "Support project delivery, contribute to research and analysis, and gain hands-on experience working with senior experts on impactful assignments. Associate or part-time arrangements are possible.",
+      "cta": "Start your consulting career with us"
+    },
+    {
+      "title": "Research Assistant",
+      "body": "Support data collection, analysis and reporting while working closely with experienced professionals on impactful projects.",
+      "cta": "Build your research career with us"
+    },
+    {
+      "title": "Systems Developer",
+      "body": "We are always open to collaborating with skilled, innovative systems developers to design, build and maintain reliable digital solutions that support projects and operations.",
+      "cta": "Build smart systems with us"
+    }
+  ],
+  "careersHowToApply": {
+    "summary": "GARTS collaborates with experts across specialisations, including full-time consultants, associate or part-time consultants, data systems developers and research assistants.",
+    "eligibility": "Open to applicants currently residing in Eastern Africa.",
+    "instructions": "Email your CV to solutions@gartsafrica.com with the role and sector in the subject line, for example 'Associate Consultant: Nutrition' or 'Research Assistant: WASH'.",
+    "email": "solutions@gartsafrica.com",
+    "deadline": "Continuous, engagement based on projects",
+    "responsePromise": "We always reply to let you know whether your portfolio is a fit.",
+    "image": {
+      "file": "2025_04_opportunity.jpg",
+      "alt": "Finger pressing the word OPPORTUNITY on a blue digital screen over blurred city lights",
+      "stock": true,
+      "recommendation": "Generic stock image; do not reuse"
+    },
+    "sourceUrl": "https://gartsafrica.com/open-opportunities/",
+    "published": "2025-04-28",
+    "modified": "2026-10-26"
+  },
+  "team": [],
+  "teamNote": "No team member names, roles or bios exist anywhere in the source. The homepage slider has an 'Our Team' slide but no names.",
+  "legacyNav": {
+    "primary": [
+      {
+        "label": "Home",
+        "url": "https://gartsafrica.com/"
+      },
+      {
+        "label": "Projects",
+        "url": "https://gartsafrica.com/projects/"
+      },
+      {
+        "label": "Services",
+        "url": "https://gartsafrica.com/service/",
+        "children": [
+          {
+            "label": "GIS for Sustainable Climate Change Action & Adaptation",
+            "url": "https://gartsafrica.com/service/gis-mapping-and-spatial-analysis/"
+          },
+          {
+            "label": "Research, Innovation, Monitoring & Evaluation",
+            "url": "https://gartsafrica.com/service/research-development-and-analysis/"
+          },
+          {
+            "label": "Data, Information and Knowledge Management Systems",
+            "url": "https://gartsafrica.com/service/data-information-and-knowledge-management/"
+          },
+          {
+            "label": "Design and Technology Solutions",
+            "url": "https://gartsafrica.com/service/creative-art-design-technology/"
+          },
+          {
+            "label": "Solar PV Systems & Solutions",
+            "url": "https://gartsafrica.com/service/solar-pv-systems-solutions/"
+          }
+        ]
+      },
+      {
+        "label": "Solutions",
+        "url": "https://gartsafrica.com/solutions/",
+        "children": [
+          {
+            "label": "DIMES IDMS",
+            "url": "https://gartsafrica.com/solutions/dimes/"
+          },
+          {
+            "label": "Jirani",
+            "url": "https://gartsafrica.com/solutions/jirani/"
+          },
+          {
+            "label": "GeoPortal",
+            "url": "https://gartsafrica.com/solutions/geoportal/"
+          },
+          {
+            "label": "DIMES BI",
+            "url": "https://gartsafrica.com/solutions/idmis/"
+          },
+          {
+            "label": "Msafiri",
+            "url": "https://gartsafrica.com/solutions/elms/"
+          },
+          {
+            "label": "OFSP Connect",
+            "url": "https://gartsafrica.com/solutions/ofsp-connect/"
+          }
+        ]
+      },
+      {
+        "label": "Search",
+        "url": "?s="
+      }
+    ],
+    "footerServices": [
+      "Research, Innovation, Monitoring & Evaluation",
+      "GIS for Sustainable Agriculture and Climate Action",
+      "Data, Information & Knowledge Management",
+      "Systems Design and Technology Systems",
+      "Policy Research, Advisory & Advocacy"
+    ],
+    "footerSolutions": [
+      "DIMES IDMS: M&E solution for tracking multiple projects and KPIs",
+      "Jirani: digital marketplace platform for African MSMEs",
+      "DIMES BI: KPI dashboard builder and GIS mapping solution",
+      "Msafiri: courier solution for fleet management and order tracking",
+      "OFSP Connect: digital marketplace for the OFSP value chain"
+    ],
+    "otherPages": [
+      "https://gartsafrica.com/open-opportunities/ (Careers category)",
+      "https://gartsafrica.com/category/map/",
+      "https://gartsafrica.com/category/dashboard/",
+      "https://gartsafrica.com/category/news/",
+      "https://gartsafrica.com/clusters/<cluster>/ (14 portfolio cluster archives)"
+    ],
+    "homeCtas": [
+      {
+        "label": "Learn more",
+        "url": "https://gartsafrica.com/wp-content/uploads/2026/10/GARTS_Company_Profile.pdf"
+      },
+      {
+        "label": "Get a quote",
+        "url": "https://gartsafrica.com/projects/"
+      },
+      {
+        "label": "Call or WhatsApp Us",
+        "url": "https://wa.me/254758132144"
+      }
+    ]
+  },
+  "brand": {
+    "logoFiles": [
+      {
+        "file": "2019_09_logo-garts-1.png",
+        "size": "6238x1915",
+        "role": "Primary horizontal logo (header logo on the old site, alt 'GARTS')",
+        "description": "Blue globe on the left, centred on Africa and Europe, built from solid continents plus circuit-board traces, dots and arc segments, with a lighter radial highlight over central Africa. To the right, a wide geometric sans-serif 'GARTS' in mid-blue with generous letter-spacing and rounded terminals, and beneath it the tagline 'GeoAnalytics Research & Technology Solutions' in black, in a light humanist sans. Transparent background."
+      },
+      {
+        "file": "2019_09_logo-garts-2.png",
+        "size": "5038x5148",
+        "role": "Symbol only (globe mark); used as the site favicon",
+        "description": "The same circuit-board globe without the wordmark, transparent background. Very detailed: fine traces will break down below about 48px, so a simplified mark is needed for favicons and small sizes."
+      }
+    ],
+    "notGartsLogos": [
+      {
+        "file": "2026_01_logo-edit.png",
+        "actually": "Qesla Car Care logo (orange #FE6D1A gear-and-wings mark, 'Elegance in auto service'), part of the partner carousel"
+      },
+      {
+        "file": "2026_01_logo-1.png",
+        "actually": "Girls' Education Challenge and UK aid lock-up (red and navy, Union Jack), part of the partner carousel"
+      }
+    ],
+    "colours": [
+      {
+        "name": "GARTS Blue (primary)",
+        "hex": "#085196",
+        "where": "'GARTS' wordmark (sampled exactly from the logo); also used as full-width section background on the old homepage",
+        "confidence": "high"
+      },
+      {
+        "name": "Globe mid blue",
+        "hex": "#045294",
+        "where": "Dominant flat tone of the globe continents and traces",
+        "confidence": "high"
+      },
+      {
+        "name": "Globe highlight blue",
+        "hex": "#2382C4",
+        "where": "Radial highlight at the centre of Africa on the globe",
+        "confidence": "high"
+      },
+      {
+        "name": "Globe deep blue",
+        "hex": "#0451A7",
+        "where": "Southern Africa and lower globe, slightly more saturated than the wordmark",
+        "confidence": "medium"
+      },
+      {
+        "name": "Globe shadow navy",
+        "hex": "#001040",
+        "where": "Darkest shading inside traces and dots on the globe",
+        "confidence": "medium"
+      },
+      {
+        "name": "Circuit glow cyan",
+        "hex": "#04A3EA",
+        "where": "Small bright glints and glowing trace segments on the upper-left of the globe",
+        "confidence": "medium"
+      },
+      {
+        "name": "Tagline black",
+        "hex": "#000000",
+        "where": "'GeoAnalytics Research & Technology Solutions' line",
+        "confidence": "high"
+      },
+      {
+        "name": "Accent gold (site, not logo)",
+        "hex": "#EFBB20",
+        "where": "Short thick divider rules under section headings on the old homepage",
+        "confidence": "high"
+      }
+    ],
+    "legacyButtonColours": [
+      {
+        "hex": "#3A9148",
+        "use": "green buttons"
+      },
+      {
+        "hex": "#F76200",
+        "use": "orange button"
+      },
+      {
+        "hex": "#EA753A",
+        "use": "orange button"
+      },
+      {
+        "hex": "#0099D1",
+        "use": "cyan button"
+      },
+      {
+        "hex": "#0065A0",
+        "use": "blue button"
+      }
+    ],
+    "notes": [
+      "The brand is essentially monochrome blue plus black. The only established accent is the gold divider #EFBB20 from the old theme, which pairs well with #085196 and could carry forward as the single accent.",
+      "Old-site solution buttons used an inconsistent mix of green, orange, cyan and blue; these are not brand colours and should not be carried forward.",
+      "The globe centres on Africa, which supports the 'Africa-based, global reach' positioning.",
+      "The tagline in the logo expands the acronym: GeoAnalytics Research & Technology Solutions. The old site never spelled this out in text.",
+      "Logo files are very large transparent PNGs (1.2MB and 3.1MB). Export optimised SVG or WebP versions for the new site; an SVG redraw of the wordmark is recommended.",
+      "Both GARTS logo files are blue on transparent; a reversed (white) version is needed for dark backgrounds and does not exist in the source."
+    ]
+  },
+  "inconsistencies": [
+    "Project counts disagree: the homepage portfolio filter shows 'All 16' while the Projects page filter shows 'All 20', yet 33 project pages exist under /projects/ and the homepage claims '50+ Projects'.",
+    "Per-cluster counts differ between the homepage and the Projects page for every cluster (e.g. Agriculture 8 vs 9, Gender 12 vs 16, Health 7 vs 9, Protection 3 vs 6, Shelter 0 vs 1, WASH 7 vs 8).",
+    "'Gender' is tagged on 12 of 16 (home) and 16 of 20 (projects page) items, so the filter does not discriminate meaningfully.",
+    "The homepage shows a 'Shelter 0' filter, an empty category.",
+    "Services differ by location: the homepage shows six service blocks (Research/M&E, GIS, Data & Information Management, Systems Design, Off-Grid Solar PV, Hybrid Solar PV); the nav lists five (including Solar PV); the /service/ page lists four (no Solar PV); the footer lists five, adding 'Policy Research, Advisory & Advocacy' (which has no page) and omitting Solar PV.",
+    "Service names vary: the GIS service is 'GIS for Sustainable Climate Change Action & Adaptation' (nav, homepage, page title), 'GIS for Sustainable Agriculture and Climate Action' (footer, /service/ description) and has the URL slug gis-mapping-and-spatial-analysis. The design service is 'Design and Technology Solutions' (nav), 'Systems Design and Technology Solutions' (homepage), 'Systems Design and Technology Systems' (footer) and 'Creative Art, Design and Technology' (/service/ page and URL).",
+    "Solution URLs do not match their products: nav 'DIMES BI' links to /solutions/idmis/ and nav 'Msafiri' links to /solutions/elms/.",
+    "Solutions differ by location: the homepage shows nine tiles (DIMES IDMS, DIMES Collect, Jirani, Msafiri, OFSP Connect, Geo-Portal, DIMES BI, ELMS, and a second 'Portal'); the nav shows six (no ELMS, no DIMES Collect); the footer shows five (no GeoPortal, ELMS or DIMES Collect).",
+    "On the homepage, 'Geo-Portal' and 'Portal' tiles carry identical description text but link to two different map pages (/public_schools_nairobi/ and /nyahururu_WASH_program/). The ELMS tile has a 'Click to explore ELMS' label but no link.",
+    "The 'Get a quote' button links to the Projects page, not a contact form. The site has no contact page or form; contact relies on email, phone and WhatsApp links.",
+    "Copy-pasted meta descriptions: the Solar PV page description is about creative art, CATI, ODK and Kobo; the GeoPortal and OFSP Connect pages reuse 'Research, Innovation, Monitoring & Evaluation'. The DIMES page title repeats 'IDMS' ('DIMES IDMS IDMS.').",
+    "Project titles and subtitles conflict: the grid card 'Final Evaluation of WB-Funded SURP-II Project in Somalia' (slug af-2-iycf-kap-final-evaluation) has the subtitle 'IYCF KAP Survey' and a page heading of 'Infant and Young Child Feeding KAP Final Evaluation in Somalia'. Three closely related IYCF KAP pages exist (af-2, iycf-knowledge-attitude-and-practices-kap-evaluation, iycf_kap_survey_somalia).",
+    "Two near-duplicate project pages: development-of-meal-data-management-system and development-of-meal-data-management-system-2 share a title but describe different clients (Leonard Cheshire vs ICS SP).",
+    "Careers roles are named differently: homepage 'Systems Developer' vs Open Opportunities post 'Data Systems Developer'; homepage 'Associate Consultant' vs post 'Associate or part-time consultants'.",
+    "Partner carousel includes Qesla Car Care, a car-care business with no project or text evidence, and two logo files named 'logo-edit.png' and 'logo-1.png' that are partner logos rather than GARTS logos. Finn Church Aid appears twice (two different logos).",
+    "Eight carousel organisations (CARE, World Vision, Concern Worldwide, INTERSOS, Relief International, IOE IFAD, MESPT, Qesla Car Care) are not named on any project page; meanwhile major funders that are evidenced (UNHCR, World Bank, BMZ, Finland MFA, IOM, Danida, BPRM) have no logo.",
+    "The 'Grid Extension for Public Health Centres, Uganda' map lists health centres (Oshie, Ogbeide, Okogbe, Mbiama, Lengro) whose names do not obviously match Uganda. Verify the location before republishing.",
+    "Homepage icon boxes ('Latest Technology', 'Global Experience', 'Available 24/7', etc.) are headings with no supporting copy, and the 'Our Team' slide has no team content.",
+    "Footer 'Latest Projects' dates (e.g. September 28, 2026) are post modification dates, not project dates, so older projects appear new."
+  ],
+  "sourceUrls": [
+    "https://gartsafrica.com/",
+    "https://gartsafrica.com/projects/",
+    "https://gartsafrica.com/service/",
+    "https://gartsafrica.com/open-opportunities/",
+    "https://gartsafrica.com/category/careers/"
+  ],
+  "legalName": "GeoAnalytics Research & Technology Solutions"
+}

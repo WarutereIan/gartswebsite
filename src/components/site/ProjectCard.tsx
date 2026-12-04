@@ -1,0 +1,38 @@
+import Image from "next/image";
+import Link from "next/link";
+import clsx from "clsx";
+import { PROJECT_TYPE_LABEL, resolveImage, type Project } from "@/lib/content";
+
+/**
+ * A project as an atlas entry: same label schema for every project
+ * (type, place, year), then the title. No persuasion in the label.
+ */
+export function ProjectCard({ project, className, sizes = "(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw", headingLevel = "h3" }: { project: Project; className?: string; sizes?: string; headingLevel?: "h2" | "h3" }) {
+  const img = resolveImage(project.images[0]);
+  const H = headingLevel;
+  const place = project.countries.join(", ");
+  return (
+    <article className={clsx("group relative flex flex-col", className)}>
+      <div className="relative aspect-[4/3] overflow-hidden rounded-md bg-paper-2">
+        {img ? (
+          <Image src={img.src} alt={img.alt} fill sizes={sizes} className="object-cover transition-transform duration-500 ease-out-expo group-hover:scale-[1.03]" />
+        ) : (
+          <div className="absolute inset-0 grid place-items-center text-ink-soft">
+            <span className="sc-label">{PROJECT_TYPE_LABEL[project.type]}</span>
+          </div>
+        )}
+      </div>
+      <p className="sc-label mt-4 flex flex-wrap gap-x-3">
+        <span>{PROJECT_TYPE_LABEL[project.type]}</span>
+        {place ? <span>{place}</span> : null}
+        {project.year ? <span className="sc-nums">{project.year}</span> : null}
+      </p>
+      <H className="mt-2 text-t-lg font-semibold leading-snug text-balance">
+        <Link href={`/work/${project.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+          {project.title}
+        </Link>
+      </H>
+      <p className="mt-2 text-sm text-ink-soft">{project.summary}</p>
+    </article>
+  );
+}
