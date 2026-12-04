@@ -155,7 +155,7 @@ export function DimesFamily() {
         <FamilyHead
           id="dimes"
           title="The DIMES suite"
-          intro="Three products for monitoring, evaluation and analysis. DIMES Collect gathers data in the field and syncs to DIMES IDMS, where programmes are planned, tracked and reported. DIMES BI turns existing data into KPI, budget and map dashboards."
+          intro="Three connected products for monitoring, evaluation and analysis. DIMES Collect gathers data in the field and syncs to DIMES IDMS, where programmes are planned, tracked and reported. DIMES BI turns existing data into KPI, budget and map dashboards."
         />
 
         <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-10 lg:grid-cols-12 lg:items-end">

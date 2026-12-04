@@ -271,7 +271,7 @@ export function EnquiryForm({
         <legend className="p-0">
           <h2 className="sc-display text-t-2xl">Choose a route</h2>
         </legend>
-        <p className="mt-3 max-w-[54ch] text-ink-soft">The route you choose is sent with your message. If none fits, choose Something else.</p>
+        <p className="mt-3 max-w-[54ch] text-ink-soft">The route travels with your message, so the people who do that work read it first.</p>
         <div className="mt-8 grid border-t border-hairline md:grid-cols-2 md:gap-x-4">
           {ENQUIRY_INTENTS.map((r) => (
             <label

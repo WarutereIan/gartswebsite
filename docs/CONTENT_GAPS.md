@@ -74,3 +74,16 @@ Selected on caseStudyStrength, narrative length, images, a named client or imple
 | `dipak-final-evaluation-kerio-valley` vs `dipak-ii-final-evaluation` | Distinct | DIPAK (Jan to Mar 2024, KES 3.25m) vs DIPAK II (Aug to Sep 2026, KES 2.45m). |
 | `surp-ii-iycf-kap-baseline` / `surp-ii-iycf-kap-final-evaluation` / `surp-ii-iycf-kap-evaluation-2026` | Distinct, but confirm with client | Baseline Sep to Dec 2023 (USD 42,000), "final" Sep to Nov 2025 (USD 35,000), evaluation Jun to Aug 2026 (USD 28,000). A further evaluation after the "final" one is unusual. |
 
+
+
+## Copy kept ahead of the content (to be backed up by the content update)
+
+These lines are kept deliberately. The content files do not yet support them, so they should be confirmed (or the content extended) when the content is updated.
+
+| Where | Line | What the content needs |
+|---|---|---|
+| Homepage, Solutions plate (`src/components/home/SolutionsPlate.tsx`) | "GARTS runs its own platforms" | Confirmation that GARTS operates or hosts the platforms, not only builds them (e.g. a hosting or support field per solution). |
+| Solutions index, DIMES suite (`src/components/solutions/IndexSections.tsx`) | "Three connected products" | A statement that DIMES BI connects to DIMES IDMS (the content only says Collect syncs to IDMS). |
+| Contact hero (`src/app/contact/page.tsx`) | "your message reaches the people who do that work" | Routing of enquiries by route to the relevant team (today every enquiry goes to one inbox, set by `ENQUIRY_TO` or the webhook). |
+| Contact form intro (`src/components/contact/EnquiryForm.tsx`) | "so the people who do that work read it first" | As above. |
+| Contact meta description (`src/app/contact/page.tsx`) | "your enquiry reaches the right people in Nairobi" | As above. |

@@ -45,7 +45,7 @@ export function SolutionsPlate() {
                 Software we build, deploy and support
               </h2>
               <p className="mt-6 max-w-[34ch] text-ink-soft">
-                Alongside the consulting work, GARTS builds its own platforms, from monitoring and evaluation to marketplaces, logistics and maps.
+                Alongside the consulting work, GARTS runs its own platforms: from monitoring and evaluation to marketplaces, logistics and maps.
               </p>
               <Link href="/solutions" className="link-line mt-7 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
                 All solutions<span aria-hidden="true">&nbsp;&rarr;</span>

@@ -11,7 +11,7 @@ import { StatusNotice, parseStatus } from "@/components/contact/StatusNotice";
 type Search = Promise<Record<string, string | string[] | undefined>>;
 
 const description =
-  "Contact GARTS Africa about a project, a proposal, a platform demo, a partnership or a role. Choose a route, tell us what you need, or write or call our Nairobi office directly.";
+  "Contact GARTS Africa about a project, a proposal, a platform demo, a partnership or a role. Choose a route and your enquiry reaches the right people in Nairobi.";
 
 export async function generateMetadata({ searchParams }: { searchParams: Search }): Promise<Metadata> {
   const sp = await searchParams;
@@ -69,7 +69,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
     <>
       <PageHero
         title={CTA.conversation.label}
-        lede="Tell us what you are working on, whether it is a study, a system, a platform demo or a partnership, and we will take it from there."
+        lede="Choose a route, tell us what you are working on, and your message reaches the people who do that work."
         crumbs={[{ name: "Contact", path: "/contact" }]}
         seed={19}
       >
