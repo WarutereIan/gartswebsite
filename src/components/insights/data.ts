@@ -51,6 +51,16 @@ export function liveEmbedUrl(insight: Pick<Insight, "embedUrl">): string | null 
 }
 
 /** Sectors the published insights cover, with counts, most covered first. */
+/** The strands the Insights section exists to carry (strategy section 7). Purpose, not inventory. */
+export const INSIGHT_STRANDS = [
+  "Research publications",
+  "Evaluation summaries",
+  "Policy briefs",
+  "GIS and climate intelligence",
+  "Data and technology insights",
+  "Field stories",
+] as const;
+
 export function sectorCoverage(insights: Insight[]) {
   const counts = new Map<string, number>();
   for (const i of insights) for (const s of i.sectors ?? []) counts.set(s, (counts.get(s) ?? 0) + 1);

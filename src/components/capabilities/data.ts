@@ -109,7 +109,7 @@ const EXAMPLES: ExampleSpec[] = [
   {
     id: "multi-country-me",
     title: "Multi-country monitoring and evaluation",
-    body: "Organisations running several projects across regions and countries need to track indicators, outcomes and spending, while much of the data sits in different collection platforms and archives. We set the M&E framework and SMART indicators, then run the portfolio in DIMES IDMS so every country plans, tracks and reports from a single source of data.",
+    body: "When one programme runs in several countries, each team tends to collect and report in its own way. We set the M&E framework and SMART indicators, then run the programme in DIMES IDMS so every country plans, tracks and reports from a single source of data.",
     capabilities: ["research-advisory", "data-intelligence"],
     solution: "dimes-idms",
     project: "ics-sp-integrated-data-management-system",
@@ -125,7 +125,7 @@ const EXAMPLES: ExampleSpec[] = [
   {
     id: "climate-adaptation",
     title: "Spatial analysis for climate adaptation",
-    body: "Adaptation is planned place by place. We analyse temperature and precipitation patterns and quantify climate risk to infrastructure, water resources and ecosystems, then bring spatial data on agriculture, natural resources and infrastructure together in GeoPortal, so activities can be mapped against those conditions and interventions targeted where they are needed.",
+    body: "Adaptation is planned place by place. We analyse temperature and precipitation patterns and quantify climate risk to infrastructure, water resources and ecosystems, then bring those layers together with programme data in GeoPortal so interventions can be targeted where they matter.",
     capabilities: ["gis-climate", "research-advisory"],
     solution: "geoportal",
   },

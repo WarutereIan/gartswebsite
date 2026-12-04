@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Capability, Project, Sector, Solution } from "@/lib/content";
 import { FactList } from "@/components/ui/FactList";
-import { plural, sentence } from "@/components/about/data";
+import { num, plural, sentence } from "@/components/about/data";
 
 type Inline = { href: string; label: string };
 
@@ -151,7 +151,7 @@ export function ThreeThings({
         </>
       ),
       body: `${sentence(plural(projectTotal, "project"))} documented on this site${
-        caseStudies ? `, ${caseStudies} of them written up as featured case studies` : ""
+        caseStudies ? `, ${num(caseStudies)} of them written up as featured case studies` : ""
       }, from baselines and evaluations to data systems and digital marketplaces.`,
       evidenceLabel: "Featured work",
       links: featured.map((p) => ({ href: `/work/${p.slug}`, label: p.title })),

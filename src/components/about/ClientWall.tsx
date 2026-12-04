@@ -59,7 +59,7 @@ export function ClientWall({ logos }: { logos: ClientLogo[] }) {
             Clients and partners
           </h2>
           <p className="max-w-[56ch] text-ink-soft" data-sc-in>
-            The organisations in the GARTS client and partner record: clients, funders and implementing partners. Where a project on this site names one, its logo links to that project.
+            Organisations GARTS has worked for and alongside, as clients, funders and implementing partners. Where a project on this site names one, its logo links to that project.
           </p>
         </div>
         {onRecord.length ? (

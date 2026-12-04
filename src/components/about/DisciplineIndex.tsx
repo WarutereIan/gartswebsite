@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Discipline } from "@/components/about/data";
-import { plural } from "@/components/about/data";
+import { plural, sentence } from "@/components/about/data";
 
 /**
  * The expertise behind the work, drawn from the capability records: what each
@@ -66,7 +66,7 @@ export function DisciplineIndex({ disciplines }: { disciplines: Discipline[] }) 
                     href={`/work?${new URLSearchParams({ capability: d.slug })}`}
                     className="link-line mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text"
                   >
-                    {plural(d.projectCount, "project")} in the work index<span aria-hidden="true">&nbsp;&rarr;</span>
+                    {sentence(plural(d.projectCount, "project"))} in the work index<span aria-hidden="true">&nbsp;&rarr;</span>
                   </Link>
                 </div>
               ) : null}

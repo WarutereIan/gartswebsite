@@ -113,11 +113,14 @@
 /* Ground families. Restate `color` with the token (taste.md: inherited colour
    is computed on body, so redefining the token alone does not re-ink text). */
 .ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfaf6; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber-deep); --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #46524b; --accent-text: var(--g-amber-deep); --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #46524b; --accent-text: #915400; --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
 .ground-forest { --sc-canvas: var(--g-forest); --sc-surface: var(--g-forest-2); --sc-ink: #f1efe6; --sc-ink-soft: #b9c7bc; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --sc-shadow-color: 150 45% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
 .ground-midnight { --sc-canvas: var(--g-midnight); --sc-surface: var(--g-midnight-2); --sc-ink: #eef1f4; --sc-ink-soft: #a9b6c4; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-midnight); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --sc-shadow-color: 215 50% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
 
 :root { --accent-text: var(--g-amber-deep); --data: var(--g-blue); }
+  /* Hairlines are mixed from the ground's own ink, so restate them wherever a ground changes --sc-ink. */
+  :is(.ground-paper, .ground-sunken) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 12%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 22%, transparent); }
+  :is(.ground-forest, .ground-midnight) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 14%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 26%, transparent); }
 
 /* Base ----------------------------------------------------------------- */
 html { scroll-padding-top: calc(var(--header-h) + 1rem); }

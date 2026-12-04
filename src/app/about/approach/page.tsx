@@ -55,7 +55,7 @@ export default function ApproachPage() {
       {quality.length ? (
         <section className="ground-sunken" aria-labelledby="quality-title">
           <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-8 px-gutter py-section lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
-            <h2 id="quality-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl" data-sc-in>
+            <h2 id="quality-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl lg:sticky lg:top-[calc(var(--header-h)+2.5rem)] lg:self-start" data-sc-in>
               Running through every stage
             </h2>
             <div data-sc-in>

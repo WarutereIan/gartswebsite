@@ -101,11 +101,11 @@ export const STAGES: { title: string; body: string; strands: Record<Strand, stri
     body: "Start from the decision to be made, the people it affects and what is already known.",
     strands: {
       research:
-        "Frame the questions the study has to answer, using baseline, KAP or needs assessment work where a programme is new, and engage local administrative authorities on access and risk before fieldwork.",
-      data: "Map who collects what, who needs which indicator and how data moves today, through a needs assessment and engagement with the people involved.",
+        "Read the terms of reference, the results framework and earlier reports, then agree the evaluation questions with the client before choosing a method.",
+      data: "Map who collects what, who needs which indicator and how data moves today, through a needs assessment and conversations with the people involved.",
       gis: "Pin down the spatial question: which places, at what scale, and which decision the map or analysis has to inform.",
       digital:
-        "Establish who will use the product and how they will reach it, including people who work offline or without a smartphone.",
+        "Talk to the people who will use the product and note the limits they work within, from connectivity and devices to cost.",
     },
   },
   {
@@ -114,10 +114,10 @@ export const STAGES: { title: string; body: string; strands: Record<Strand, stri
     strands: {
       research:
         "Mixed methods: household and school surveys, key informant interviews and focus group discussions, collected on mobile tools such as KoboToolbox and reviewed by supervisors as questionnaires come in.",
-      data: "Review the data collection platforms already in use, check data quality, and define SMART indicators with the programme team.",
-      gis: "Gather satellite imagery and GPS and mobile field data, then clean and manage the location data so it is ready for analysis.",
+      data: "Review the tools, spreadsheets and collection platforms already in use, check data quality, and define SMART indicators with the programme team.",
+      gis: "Assemble satellite imagery, GPS field points and existing layers, and check what the data says against what is seen on the ground.",
       digital:
-        "Work out what the product has to do, the systems it must connect to and the channels people already use, from mobile apps to USSD and SMS.",
+        "Study the workflows the product has to carry, the systems it must connect to and the channels people already use, from mobile apps to USSD and SMS.",
     },
   },
   {
@@ -141,7 +141,7 @@ export const STAGES: { title: string; body: string; strands: Record<Strand, stri
       data: "Build and deploy the system, connect it to existing data collection platforms, and train staff with user manuals and technical support after launch.",
       gis: "Deliver maps, geodatabases and dashboards in the form people will use, from programme area maps to interactive online maps.",
       digital:
-        "Build the product with the integrations it needs, such as USSD, SMS or payment gateways, and host it on cloud platforms such as AWS, Google Cloud or Azure.",
+        "Release in stages, integrate payment gateways and other services where needed, and host on cloud platforms such as AWS, Google Cloud or Azure.",
     },
   },
   {
@@ -149,10 +149,10 @@ export const STAGES: { title: string; body: string; strands: Record<Strand, stri
     body: "Measure what changed and feed the lessons into the next decision.",
     strands: {
       research:
-        "Present key findings and recommendations to the client, so that later rounds (mid-term and final evaluations) can be read against the baseline.",
+        "Write recommendations that can be acted on, so that later rounds (mid-term, final, endline) can be read against the baseline.",
       data: "Keep dashboards and data quality checks running, and use feedback and complaints mechanisms to hear from the people a programme serves.",
       gis: "Use repeat imagery and updated layers to show change over time, so the next season or phase starts from current evidence.",
-      digital: "Train users and support them after launch, and feed what they report into the next version of the product.",
+      digital: "Let usage and feedback shape the next release, so the product keeps pace with the people who rely on it.",
     },
   },
 ];
@@ -201,7 +201,8 @@ export function getDisciplines(): Discipline[] {
 const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
 
 /** "five projects", "33 projects": numbers below ten spelled out, as in running text. */
-export const plural = (n: number, one: string, many = `${one}s`) => `${WORDS[n] ?? n} ${n === 1 ? one : many}`;
+export const num = (n: number) => WORDS[n] ?? String(n);
+export const plural = (n: number, one: string, many = `${one}s`) => `${num(n)} ${n === 1 ? one : many}`;
 
 /** Capitalise the first letter, for a counted phrase that opens a sentence. */
 export const sentence = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

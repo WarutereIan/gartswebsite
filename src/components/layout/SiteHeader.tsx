@@ -92,7 +92,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex h-header max-w-site items-center gap-6 px-gutter">
+      <div className="mx-auto flex h-header max-w-site items-center gap-4 px-gutter xl:gap-6">
         <Link href="/" className="pressable -ml-1 flex shrink-0 items-center rounded-sm p-1" aria-label="GARTS Africa home">
           <Wordmark />
         </Link>
@@ -108,7 +108,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
                     <button
                       type="button"
                       className={clsx(
-                        "pressable flex items-center gap-1.5 rounded-sm px-3 py-2 text-[0.92rem] font-medium",
+                        "pressable flex items-center gap-1.5 whitespace-nowrap rounded-sm px-2 py-2 text-[0.92rem] font-medium xl:px-3",
                         isActive(item.href) ? "text-ink" : "text-ink-soft hover:text-ink",
                       )}
                       aria-expanded={expanded}
@@ -127,7 +127,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     className={clsx(
-                      "pressable block rounded-sm px-3 py-2 text-[0.92rem] font-medium",
+                      "pressable block whitespace-nowrap rounded-sm px-2 py-2 text-[0.92rem] font-medium xl:px-3",
                       isActive(item.href) ? "text-ink" : "text-ink-soft hover:text-ink",
                     )}
                   >
@@ -141,7 +141,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
 
         <Link
           href={CTA.conversation.href}
-          className="pressable hidden rounded-sm bg-forest px-4 py-2.5 text-[0.9rem] font-semibold text-paper hover:bg-forest-2 lg:inline-flex"
+          className="pressable hidden shrink-0 whitespace-nowrap rounded-sm bg-forest px-4 py-2.5 text-[0.9rem] font-semibold text-paper hover:bg-forest-2 lg:inline-flex"
         >
           {CTA.conversation.label}
         </Link>

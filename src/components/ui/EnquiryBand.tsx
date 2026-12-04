@@ -25,7 +25,7 @@ export function EnquiryBand({
       <ContourField seed={11} className="absolute inset-y-0 right-0 -z-10 h-full w-2/3 text-[color:var(--data)] opacity-20" />
       <div className="mx-auto grid max-w-site gap-12 px-gutter py-section lg:grid-cols-[1.2fr_1fr] lg:items-end">
         <div>
-          <h2 id="enquiry-band-title" className="sc-display max-w-[20ch] text-t-2xl md:text-t-3xl">
+          <h2 id="enquiry-band-title" className="sc-display max-w-[26ch] text-t-2xl md:text-t-3xl">
             {title}
           </h2>
           <p className="sc-lede mt-6 text-ink-soft">Tell us where you are starting from. We will route it to the right people.</p>

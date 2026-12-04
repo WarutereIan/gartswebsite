@@ -15,7 +15,17 @@ export function ProjectCard({ project, className, sizes = "(min-width: 1024px) 3
     <article className={clsx("group relative flex flex-col", className)}>
       <div className="relative aspect-[4/3] overflow-hidden rounded-md bg-paper-2">
         {img ? (
-          <Image src={img.src} alt={img.alt} fill sizes={sizes} className="object-cover transition-transform duration-500 ease-out-expo group-hover:scale-[1.03]" />
+          <Image
+            src={img.src}
+            alt={img.alt}
+            fill
+            sizes={sizes}
+            className={clsx(
+              "transition-transform duration-300 ease-out-expo group-hover:scale-[1.03]",
+              // Screens, flyers and maps carry text: show them whole rather than cropped.
+              img.kind && img.kind !== "photo" ? "object-contain p-3" : "object-cover",
+            )}
+          />
         ) : (
           <div className="absolute inset-0 grid place-items-center text-ink-soft">
             <span className="sc-label">{PROJECT_TYPE_LABEL[project.type]}</span>

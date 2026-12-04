@@ -4,8 +4,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { InsightIndex } from "@/components/insights/InsightIndex";
-import Link from "next/link";
-import { SUNKEN_ACCENT, buildKindOptions, insightsCollectionJsonLd, sectorCoverage, toInsightItem } from "@/components/insights/data";
+import { INSIGHT_STRANDS, SUNKEN_ACCENT, buildKindOptions, insightsCollectionJsonLd, toInsightItem } from "@/components/insights/data";
 
 const DESCRIPTION =
   "Maps, dashboards and updates from GARTS Africa: GIS analysis of health facilities, WASH programme areas and nutrition coverage, interactive data dashboards and open opportunities.";
@@ -21,7 +20,6 @@ export default function InsightsPage() {
   const insights = getInsights();
   const items = insights.map(toInsightItem);
   const kinds = buildKindOptions(insights);
-  const sectors = sectorCoverage(insights);
 
   return (
     <>
@@ -31,29 +29,16 @@ export default function InsightsPage() {
         lede="Maps, dashboards and updates from our research, GIS and data systems work, published so the evidence can be seen and used beyond the project report."
         seed={23}
         aside={
-          sectors.length ? (
-            <nav aria-labelledby="insights-sectors" className="lg:ml-auto lg:w-full lg:max-w-[25rem]">
-              <p id="insights-sectors" className="sc-label text-ink">
-                Sectors covered
-              </p>
-              <ul className="mt-3 grid border-b border-hairline sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-1">
-                {sectors.map((s) => (
-                  <li key={s.slug} className="border-t border-hairline">
-                    <Link
-                      href={`/sectors/${s.slug}`}
-                      className="group flex min-h-11 items-center justify-between gap-4 py-2 text-[0.95rem] font-medium hover:text-accent-text"
-                    >
-                      <span>{s.title}</span>
-                      <span className="sc-nums text-sm text-ink-soft">
-                        {s.count}
-                        <span className="sr-only"> {s.count === 1 ? "insight" : "insights"}</span>
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          ) : null
+          <div className="lg:ml-auto lg:max-w-[25rem]">
+            <p className="sc-label text-ink">What this section is for</p>
+            <ul className="mt-3 grid border-b border-hairline sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-1">
+              {INSIGHT_STRANDS.map((s) => (
+                <li key={s} className="border-t border-hairline py-2.5 text-[0.95rem] font-medium">
+                  {s}
+                </li>
+              ))}
+            </ul>
+          </div>
         }
       />
 

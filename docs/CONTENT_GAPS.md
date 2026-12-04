@@ -87,3 +87,19 @@ These lines are kept deliberately. The content files do not yet support them, so
 | Contact hero (`src/app/contact/page.tsx`) | "your message reaches the people who do that work" | Routing of enquiries by route to the relevant team (today every enquiry goes to one inbox, set by `ENQUIRY_TO` or the webhook). |
 | Contact form intro (`src/components/contact/EnquiryForm.tsx`) | "so the people who do that work read it first" | As above. |
 | Contact meta description (`src/app/contact/page.tsx`) | "your enquiry reaches the right people in Nairobi" | As above. |
+| Enquiry band on inner pages (`src/components/ui/EnquiryBand.tsx`) | "We will route it to the right people." | As above. |
+| What we do, worked examples (`src/components/capabilities/data.ts`) | "each team tends to collect and report in its own way"; GeoPortal brings climate-risk layers together with programme data | A multi-country case that describes the problem; GeoPortal content that names climate-risk layers. |
+| About, Approach (`src/components/about/data.ts`) | Stage-by-stage practices: reading terms of reference and results frameworks, reviewing spreadsheets, ground-truthing GIS data, user research for products, staged releases, iterating on feedback | A methodology or approach statement from GARTS confirming these practices. |
+| About, Clients and partners (`src/components/about/ClientWall.tsx`) | "Organisations GARTS has worked for and alongside" | Project evidence for the 7 logos that no project page names yet. |
+| Insights hero (`src/app/insights/page.tsx`) | Section purpose: research publications, evaluation summaries, policy briefs, field stories | Published pieces of those kinds (today the section holds maps, dashboards and one opportunity). |
+
+
+## Before launch
+
+- **Embedded maps and dashboards** are static folders on the current gartsafrica.com (`/public_schools_nairobi/`, `/nyahururu_WASH_program/`, `/lwsc_butere/` and others). When this site takes over the domain, keep those folders hosted (for example copy them into `public/` or a subdomain) or every live map on Insights breaks.
+- **Salary dashboard embed** (`https://gartsafrica.com/salary_nairobi/`) already returns 404. It is skipped via `UNAVAILABLE_EMBEDS` in `src/components/insights/data.ts`; fix the URL in `content/insights.json`, then remove it from that list.
+- **Contract values** appear on case-study pages because they are in `keyFacts` in `content/projects.json`. Remove them there if they should not be public.
+- **Lisha Kwa Maarifa lead photo** has a phone-camera watermark ("Infinix HOT 40i") along its bottom edge. It is cropped out on the work pages (`KEEP_TOP` in `src/components/work/WorkFrame.tsx`) but shows uncropped in shared project cards. Replace the file with a clean copy.
+- **Logos:** World Vision and Concern files have wide built-in margins and render small; re-crop them.
+- **Privacy notice:** set a fixed retention period for enquiries and sign off the commitments in `/privacy`.
+- **Contact form delivery:** set `ENQUIRY_WEBHOOK_URL` or `RESEND_API_KEY` + `ENQUIRY_TO` in production, otherwise the form honestly reports that online sending is unavailable.

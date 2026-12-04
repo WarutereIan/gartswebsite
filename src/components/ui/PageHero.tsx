@@ -16,6 +16,7 @@ export function PageHero({
   ground = "paper",
   seed = 3,
   eyebrow,
+  size = "default",
   children,
 }: {
   title: React.ReactNode;
@@ -26,6 +27,8 @@ export function PageHero({
   ground?: "paper" | "sunken" | "forest" | "midnight";
   seed?: number;
   eyebrow?: React.ReactNode;
+  /** "compact" steps the headline down a size for long titles. */
+  size?: "default" | "compact";
   children?: React.ReactNode;
 }) {
   return (
@@ -38,7 +41,7 @@ export function PageHero({
         <div className={clsx("mt-10 grid gap-10", aside && "lg:grid-cols-[1.4fr_1fr] lg:items-end")}>
           <div>
             {eyebrow ? <p className="sc-label mb-5">{eyebrow}</p> : null}
-            <h1 className="sc-display max-w-[18ch] text-t-3xl md:text-t-4xl">{title}</h1>
+            <h1 className={clsx("sc-display", size === "compact" ? "max-w-[22ch] text-t-2xl md:text-t-3xl" : "max-w-[18ch] text-t-3xl md:text-t-4xl")}>{title}</h1>
             {lede ? <p className="sc-lede mt-7 max-w-[52ch] text-ink-soft">{lede}</p> : null}
             {actions ? <div className="mt-9 flex flex-wrap gap-3">{actions}</div> : null}
           </div>

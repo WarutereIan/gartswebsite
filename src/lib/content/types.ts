@@ -177,14 +177,22 @@ export interface Client {
   name: string;
   logo: string;
   confidence?: "high" | "low";
+  role?: string | null;
+  /** Legacy project URLs that name this organisation. */
+  projectEvidence?: string[];
+  /** Editorial notes; never rendered. */
+  notes?: string;
 }
 
 export interface Organisation {
   name: string;
   legalName?: string;
   expansion?: string;
+  fullName?: string;
+  region?: string;
   tagline: string;
   description: string;
+  descriptionParagraphs?: string[];
   contact: {
     email: string;
     phone: string;
@@ -200,4 +208,12 @@ export interface Organisation {
   countries: string[];
   clients: Client[];
   careers: { title: string; body: string; cta?: string }[];
+  careersHowToApply?: {
+    summary?: string;
+    eligibility?: string;
+    instructions?: string;
+    email?: string;
+    deadline?: string;
+    responsePromise?: string;
+  };
 }

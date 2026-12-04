@@ -24,6 +24,10 @@ function legacyRedirects(): Redirect[] {
     { source: "/projects", destination: "/work", permanent: true },
     { source: "/clusters/:cluster", destination: "/work", permanent: true },
     { source: "/category/careers", destination: "/careers", permanent: true },
+    { source: "/category/map", destination: "/insights?kind=map", permanent: true },
+    { source: "/category/maps", destination: "/insights?kind=map", permanent: true },
+    { source: "/category/dashboard", destination: "/insights?kind=dashboard", permanent: true },
+    { source: "/category/dashboards", destination: "/insights?kind=dashboard", permanent: true },
     { source: "/category/:cat", destination: "/insights", permanent: true },
   ];
 
