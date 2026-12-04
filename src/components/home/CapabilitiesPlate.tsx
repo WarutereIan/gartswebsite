@@ -7,6 +7,7 @@ import { getCapabilities, getProjectsByCapability, getSolutionsBySlugs } from "@
  */
 export function CapabilitiesPlate() {
   const capabilities = getCapabilities();
+  const count = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][capabilities.length] ?? String(capabilities.length);
 
   return (
     <section id="capabilities" data-ground="paper" aria-labelledby="capabilities-title" className="ground-paper">
@@ -15,7 +16,7 @@ export function CapabilitiesPlate() {
           <div>
             <div className="lg:sticky lg:top-[calc(var(--header-h)+3rem)]">
               <h2 id="capabilities-title" className="sc-display max-w-[12ch] text-t-2xl md:text-t-3xl">
-                Five capabilities, used together
+                {count} capabilities, used together
               </h2>
               <p className="mt-6 max-w-[34ch] text-ink-soft">Most engagements draw on more than one. Each links to its services, platforms and project record.</p>
               <Link href="/what-we-do" className="link-line mt-7 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">

@@ -26,18 +26,17 @@ export function ApproachPlate() {
     >
       <div data-sc-stage className="atlas-approach__stage">
         <div className="atlas-wrap flex h-full flex-col justify-center py-[clamp(4.5rem,9vw,8rem)] min-[861px]:pt-[calc(var(--header-h)+2rem)]">
-          <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end">
-            <h2 id="approach-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl">
+          {/* Stacked, not split: heading, one line of context and the link read as one block. */}
+          <div className="max-w-[46rem]">
+            <h2 id="approach-title" className="sc-display text-t-2xl md:text-t-3xl">
               How an engagement runs
             </h2>
-            <div>
-              <p className="max-w-[44ch] text-ink-soft">
-                Research, data systems, maps and software follow the same five stages, from the first question to what is learned afterwards.
-              </p>
-              <Link href="/about/approach" className="link-line mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
-                Our approach in detail<span aria-hidden="true">&nbsp;&rarr;</span>
-              </Link>
-            </div>
+            <p className="mt-5 max-w-[52ch] text-ink-soft">
+              Research, data systems, maps and software follow the same five stages, from the first question to what is learned afterwards.
+            </p>
+            <Link href="/about/approach" className="link-line mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+              Our approach in detail<span aria-hidden="true">&nbsp;&rarr;</span>
+            </Link>
           </div>
 
           <div className="atlas-approach__track relative mt-14 md:mt-20">

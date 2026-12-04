@@ -24,7 +24,7 @@ export type EnquiryIntent = "project" | "proposal" | "demo" | "partner" | "caree
 export const ENQUIRY_INTENTS: { value: EnquiryIntent; label: string; hint: string }[] = [
   { value: "project", label: "Discuss a project", hint: "Research, evaluation, GIS, data systems or energy work you are planning." },
   { value: "proposal", label: "Request a proposal", hint: "You have terms of reference or a defined scope and need a costed proposal." },
-  { value: "demo", label: "Request a demo", hint: "See DIMES, Jirani, Msafiri, OFSP Connect or another GARTS platform in action." },
+  { value: "demo", label: "Request a demo", hint: "See DIMES IDMS, Msafiri, GeoPortal or another GARTS platform in action." },
   { value: "partner", label: "Partner with us", hint: "Consortia, research partnerships, implementation and technology partnerships." },
   { value: "careers", label: "Join the team", hint: "Consultants, research assistants and systems developers." },
   { value: "general", label: "Something else", hint: "Any other question for the team." },

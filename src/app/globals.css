@@ -156,6 +156,8 @@ html:not(.js) [data-sc-cue] { opacity: 1; }
 .link-line { background-image: linear-gradient(currentColor, currentColor); background-size: 0% 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size var(--sc-d-base) var(--sc-ease-out); }
 @media (hover: hover) and (pointer: fine) { .link-line:hover { background-size: 100% 1px; } }
 .link-line:focus-visible { background-size: 100% 1px; }
+  /* Amber focus ring is ~1.9:1 on paper; use the ground's accent text tone (deep amber on light grounds, amber on dark) for >= 3:1 everywhere. */
+  :focus-visible { outline-color: var(--accent-text); }
 
 /* Topographic line work used as the recurring spatial identity. */
 .contours { color: currentColor; pointer-events: none; }

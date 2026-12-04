@@ -28,6 +28,7 @@ changes only grammar and world will fail it.
 
 | Build | Grammar | Nav treatment | Hero device | Act-sequence shape | Close pattern | Signature move | World | Port |
 |---|---|---|---|---|---|---|---|---|
+| garts-home | Field atlas (new): bound plates, hard-cut grounds, fixed legend label schema | Global header + fixed left-margin plate legend (titles only, current marked, IntersectionObserver) | Cover plate: inset real photo with graticule ticks, three parallax planes (far contour, photo plate, near contour crossing the plate edge), headline on paper | 9 plates: flow, count+reveal, quiet type, long pan peak (4.2), reveal index, editorial parallax spread, short pin with drawn line, flow, static close; ~17.6vh | Enquiry legend on forest: four routes as map legend keys carrying ?intent= | Survey lens: live VARI vegetation index computed from the photo's pixels inside a pointer/drag/keyboard lens | Real fieldwork photography, Natural Earth map, product screenshots; paper/forest/midnight + amber | Next dev :3000 |
 
 *(empty: your first build has nothing to clear, so build whatever the interview
 points at. From the second onwards, this table is the constraint.)*
@@ -41,7 +42,11 @@ reusing: a grammar, a nav treatment, a close pattern, a signature move, an
 act-count-and-length band. The shared columns are what the next build inherits
 as a constraint, so writing them down is the whole point.
 
-Nothing is taken yet.
+- **Field atlas** grammar (garts-home).
+- **Plate legend** margin nav: fixed titles-only list with the current plate marked (garts-home).
+- **Enquiry legend** close: routes as legend keys (garts-home).
+- **Survey lens** signature move: a live index computed from an image's pixels under a lens (garts-home).
+- 9 plates at about 17.6vh (garts-home).
 
 ---
 

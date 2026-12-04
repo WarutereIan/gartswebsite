@@ -504,14 +504,14 @@ export function SurveyLens({
         </div>
       </div>
 
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <p ref={readoutRef} aria-hidden="true" className="sc-label sc-nums min-h-[1.2em] normal-case tracking-[0.02em] text-ink">
-          {mode === "static" ? " " : null}
-        </p>
+      <div className="atlas-lens__live mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+        {/* Written imperatively by the effect. React renders no children here, so a
+            re-render (the mode change) never clears the live readout. */}
+        <p ref={readoutRef} aria-hidden="true" className="sc-label sc-nums min-h-[1.2em] normal-case tracking-[0.02em] text-ink" />
         <VariKey />
       </div>
       <figcaption className="mt-3 max-w-[60ch] text-sm leading-snug text-ink-soft">
-        <span className="font-semibold text-ink">VARI vegetation index, computed live in your browser from this photograph&rsquo;s pixels.</span>{" "}
+        <span className="atlas-lens__live font-semibold text-ink">VARI vegetation index, computed live in your browser from this photograph&rsquo;s pixels.</span>{" "}
         {caption}
       </figcaption>
       <p id={helpId} className="sr-only">

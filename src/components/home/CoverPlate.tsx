@@ -32,7 +32,7 @@ export function CoverPlate() {
         <ContourField seed={21} peaks={3} rings={10} className="absolute -left-[8%] top-[6%] h-[92%] w-[70%] text-[color:var(--data)] opacity-[0.09]" />
       </div>
 
-      <div className="atlas-wrap pb-[clamp(6rem,30vh,16rem)] pt-[calc(var(--header-h)+2.5rem)] lg:pt-[calc(var(--header-h)+3.5rem)]">
+      <div className="atlas-wrap pb-[clamp(4rem,12vh,7rem)] lg:pb-[clamp(6rem,30vh,16rem)] pt-[calc(var(--header-h)+2.5rem)] lg:pt-[calc(var(--header-h)+3.5rem)]">
         <div className="grid items-end gap-x-[clamp(2rem,4vw,4.5rem)] gap-y-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1fr)]">
           <div className="relative z-10 lg:pb-[5.5rem]">
             <h1 id="cover-title" className="atlas-hero-title sc-display">

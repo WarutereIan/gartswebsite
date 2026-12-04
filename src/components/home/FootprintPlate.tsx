@@ -121,7 +121,7 @@ export function FootprintPlate() {
         {clients.length ? (
           <div className="mt-[clamp(4.5rem,9vw,8rem)] border-t border-hairline-strong pt-8">
             <h3 className="sc-label">Clients and partners</h3>
-            <ul className="mt-8 flex flex-wrap items-center gap-x-[clamp(1.75rem,3.5vw,3.5rem)] gap-y-8" data-sc-in data-sc-stagger="30">
+            <ul className="atlas-logos mt-8 flex flex-wrap items-center gap-x-[clamp(1.75rem,3.5vw,3.5rem)] gap-y-8" data-sc-in data-sc-stagger="30">
               {clients.map((c) => {
                 const h = 44;
                 const w = Math.round((c.img.width / c.img.height) * h);

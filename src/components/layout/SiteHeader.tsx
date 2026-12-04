@@ -93,7 +93,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
         Skip to content
       </a>
       <div className="mx-auto flex h-header max-w-site items-center gap-6 px-gutter">
-        <Link href="/" className="pressable -ml-1 flex shrink-0 items-center rounded-sm p-1" aria-label="GARTS Africa, home">
+        <Link href="/" className="pressable -ml-1 flex shrink-0 items-center rounded-sm p-1" aria-label="GARTS Africa home">
           <Wordmark />
         </Link>
 

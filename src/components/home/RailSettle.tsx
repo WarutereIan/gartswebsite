@@ -11,6 +11,11 @@ import { useEffect } from "react";
  *
  * Desktop pinned rail only, and off under reduced motion: below 860px the
  * rail is a native scroll region and every item stays at --settle: 1.
+ *
+ * It also keeps keyboard focus visible. On the pinned rail the items sit in a
+ * clipped window that the browser cannot scroll, so when focus lands on an
+ * item the page is scrolled to the point in the act where that item is in
+ * view (the engine maps vertical scroll to the rail's travel linearly).
  */
 export function RailSettle({ railId }: { railId: string }) {
   useEffect(() => {
@@ -40,6 +45,24 @@ export function RailSettle({ railId }: { railId: string }) {
       if (visible) onScroll();
     });
     io.observe(rail.parentElement ?? rail);
+
+    const onFocusIn = (e: FocusEvent) => {
+      const pinned = window.matchMedia("(min-width: 861px)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!pinned) return;
+      const target = e.target as HTMLElement | null;
+      const act = rail.closest<HTMLElement>("[data-sc-act]");
+      const item = target ? (Array.from(rail.children) as HTMLElement[]).find((c) => c.contains(target)) : undefined;
+      if (!act || !item) return;
+      const run = act.offsetHeight - window.innerHeight;
+      const over = rail.scrollWidth - window.innerWidth;
+      if (run <= 0 || over <= 0) return;
+      const base = (rail.parentElement ?? rail).getBoundingClientRect().left;
+      const within = item.getBoundingClientRect().left - rail.getBoundingClientRect().left;
+      const p = Math.min(1, Math.max(0, (base + within - window.innerWidth * 0.3) / over));
+      const top = act.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo({ top: Math.round(top + p * run), behavior: "instant" });
+    };
+    rail.addEventListener("focusin", onFocusIn);
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll, { passive: true });
     mq.addEventListener("change", update);
@@ -47,6 +70,7 @@ export function RailSettle({ railId }: { railId: string }) {
     return () => {
       cancelAnimationFrame(raf);
       io.disconnect();
+      rail.removeEventListener("focusin", onFocusIn);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       mq.removeEventListener("change", update);

@@ -185,7 +185,16 @@ export interface Organisation {
   expansion?: string;
   tagline: string;
   description: string;
-  contact: { email: string; phone: string; whatsapp: string; postal: string; city?: string };
+  contact: {
+    email: string;
+    phone: string;
+    phoneE164?: string;
+    whatsapp: string;
+    postal: string;
+    city?: string;
+    office?: string;
+    openingHours?: { days: string; hours: string }[];
+  };
   socials: Record<string, string>;
   stats: { label: string; value: string; source?: string }[];
   countries: string[];

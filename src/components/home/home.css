@@ -82,9 +82,12 @@
 
 /* ----------------------------------------------------------------- cover -- */
 .atlas-hero-title {
-  font-size: clamp(3rem, 1.2rem + 4.6vw, 6.4rem);
+  /* Two lines on desktop: "Turning knowledge / into action." The phrase is
+     about 6em wide, so the size tracks the column width (about 0.34 to 0.36
+     of the viewport from 1024px up). */
+  font-size: clamp(3rem, 5.4vw, 5.3rem);
   line-height: 0.96;
-  max-width: 11ch;
+  max-width: 7.4em;
 }
 @media (max-width: 700px) {
   .atlas-hero-title { font-size: clamp(2.7rem, 1.6rem + 5.4vw, 3.6rem); }
@@ -110,6 +113,8 @@
   background: repeating-linear-gradient(to bottom, currentColor 0 1px, transparent 1px 10%) top / 100% calc(100% + 1px) no-repeat;
 }
 .atlas-lens__frame { box-shadow: var(--sc-e2); }
+/* Without JS there is no index, so the claim and its key are not shown. */
+html:not(.js) .atlas-lens__live { display: none; }
 .atlas-lens__handle { touch-action: none; will-change: transform; }
 .atlas-lens:focus-visible { outline-offset: 6px; }
 .atlas-lens[data-mode="lens"] .atlas-lens__frame { touch-action: pan-y; }
@@ -173,10 +178,14 @@
   .atlas-map__water { display: none; }
 }
 
+/* The list paints the ground itself: the reveal's transform isolates it, so
+   without a backdrop of its own multiply has nothing to blend with and the
+   white logo backgrounds show as boxes. */
+.atlas-logos { background: var(--sc-canvas); }
 .atlas-logo img {
-  filter: grayscale(1);
+  filter: grayscale(1) contrast(1.15);
   mix-blend-mode: multiply;
-  opacity: 0.78;
+  opacity: 0.9;
   transition: opacity var(--sc-d-fast) var(--sc-ease-out);
 }
 @media (hover: hover) and (pointer: fine) {

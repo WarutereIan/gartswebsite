@@ -123,7 +123,11 @@
       "https://gartsafrica.com/solutions/",
       "https://gartsafrica.com/",
       "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
-    ]
+    ],
+    "identity": {
+      "hue": "#8ee0a8",
+      "ground": "forest"
+    }
   },
   {
     "slug": "dimes-collect",
@@ -207,7 +211,11 @@
       "https://gartsafrica.com/solutions/dimes/",
       "https://gartsafrica.com/",
       "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
-    ]
+    ],
+    "identity": {
+      "hue": "#86e3b4",
+      "ground": "midnight"
+    }
   },
   {
     "slug": "dimes-bi",
@@ -324,7 +332,11 @@
       "https://gartsafrica.com/solutions/idmis/",
       "https://gartsafrica.com/",
       "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/"
-    ]
+    ],
+    "identity": {
+      "hue": "#6fd0f0",
+      "ground": "midnight"
+    }
   },
   {
     "slug": "jirani",
@@ -445,7 +457,11 @@
       "https://gartsafrica.com/solutions/",
       "https://gartsafrica.com/",
       "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/"
-    ]
+    ],
+    "identity": {
+      "hue": "#b3440a",
+      "ground": "paper"
+    }
   },
   {
     "slug": "ofsp-connect",
@@ -557,7 +573,11 @@
       "https://gartsafrica.com/solutions/ofsp-connect/",
       "https://gartsafrica.com/",
       "https://gartsafrica.com/projects/ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya/"
-    ]
+    ],
+    "identity": {
+      "hue": "#ff9b54",
+      "ground": "forest"
+    }
   },
   {
     "slug": "msafiri",
@@ -618,7 +638,11 @@
     "sourceUrls": [
       "https://gartsafrica.com/solutions/elms/",
       "https://gartsafrica.com/"
-    ]
+    ],
+    "identity": {
+      "hue": "#ff8a70",
+      "ground": "midnight"
+    }
   },
   {
     "slug": "idmis",
@@ -690,7 +714,11 @@
     "sourceUrls": [
       "https://gartsafrica.com/solutions/",
       "https://gartsafrica.com/solutions/idmis/"
-    ]
+    ],
+    "identity": {
+      "hue": "#0b6670",
+      "ground": "paper"
+    }
   },
   {
     "slug": "geoportal",
@@ -714,7 +742,7 @@
     "features": [
       {
         "title": "Hybrid data integration",
-        "body": "Seamless connection between field data collection and GIS analytics."
+        "body": "Connects field data collection directly to GIS analytics."
       },
       {
         "title": "Multi-tier validation",
@@ -791,7 +819,11 @@
       "https://gartsafrica.com/solutions/geoportal/",
       "https://gartsafrica.com/solutions/",
       "https://gartsafrica.com/"
-    ]
+    ],
+    "identity": {
+      "hue": "#62b6f0",
+      "ground": "midnight"
+    }
   },
   {
     "slug": "elms",
@@ -859,6 +891,10 @@
     "sourceUrls": [
       "https://gartsafrica.com/solutions/",
       "https://gartsafrica.com/"
-    ]
+    ],
+    "identity": {
+      "hue": "#9a3626",
+      "ground": "paper"
+    }
   }
 ]
