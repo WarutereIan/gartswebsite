@@ -66,7 +66,8 @@ export default function TeamPage() {
               ratio={4 / 5}
               position="50% 30%"
               sizes="(min-width: 768px) 38vw, 100vw"
-              className="max-w-[30rem]"
+              className="order-last max-w-[30rem] md:order-none"
+              caption="Research assistants with school staff at Nyansiongo D.E.B Primary School during fieldwork."
             />
           ) : null}
           <div>
