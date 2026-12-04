@@ -13,10 +13,27 @@
       "Weak market linkages between smallholder farmers, traders and service providers",
       "Programme data scattered across partners and spreadsheets"
     ],
-    "capabilities": ["research-advisory", "gis-climate", "digital-systems", "data-intelligence"],
-    "solutions": ["ofsp-connect", "jirani", "geoportal", "dimes-idms"],
-    "legacyClusters": ["agriculture", "livestock"],
-    "image": null
+    "capabilities": [
+      "research-advisory",
+      "gis-climate",
+      "digital-systems",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "ofsp-connect",
+      "jirani",
+      "geoportal",
+      "dimes-idms"
+    ],
+    "legacyClusters": [
+      "agriculture",
+      "livestock"
+    ],
+    "image": {
+      "file": "2025_09_LKM-MTE-61.jpeg",
+      "alt": "Three research assistants in vests marked Research Assistant walk through a maize field on a farm visit",
+      "kind": "photo"
+    }
   },
   {
     "slug": "climate-environment",
@@ -32,10 +49,25 @@
       "Monitoring land, vegetation and natural resources over time",
       "Reliable, affordable energy where the national grid does not reach"
     ],
-    "capabilities": ["gis-climate", "research-advisory", "energy-solutions", "data-intelligence"],
-    "solutions": ["geoportal", "dimes-bi"],
-    "legacyClusters": ["climate-adaptation", "climate-change"],
-    "image": null
+    "capabilities": [
+      "gis-climate",
+      "research-advisory",
+      "energy-solutions",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "geoportal",
+      "dimes-bi"
+    ],
+    "legacyClusters": [
+      "climate-adaptation",
+      "climate-change"
+    ],
+    "image": {
+      "file": "2024_04_WhatsApp-Image-2024-04-02-at-3.39.11-PM.jpeg",
+      "alt": "Herder walking a large flock of goats across dry, sparsely vegetated rangeland under a pale sky",
+      "kind": "photo"
+    }
   },
   {
     "slug": "health-nutrition",
@@ -51,10 +83,27 @@
       "Mapping health facilities and service coverage",
       "Evaluating One Health and integrated health programmes across borders"
     ],
-    "capabilities": ["research-advisory", "gis-climate", "data-intelligence"],
-    "solutions": ["dimes-idms", "dimes-collect", "dimes-bi"],
-    "legacyClusters": ["health", "nutrition", "infant-and-young-child-feeding", "wash"],
-    "image": null
+    "capabilities": [
+      "research-advisory",
+      "gis-climate",
+      "data-intelligence"
+    ],
+    "solutions": [
+      "dimes-idms",
+      "dimes-collect",
+      "dimes-bi"
+    ],
+    "legacyClusters": [
+      "health",
+      "nutrition",
+      "infant-and-young-child-feeding",
+      "wash"
+    ],
+    "image": {
+      "file": "2021_08_IMG-20210719-WA0003.jpg",
+      "alt": "Two girls work a hand pump at a borehole outside a rural school while an older woman waits beside buckets and a jerrycan",
+      "kind": "photo"
+    }
   },
   {
     "slug": "governance-humanitarian",
@@ -70,10 +119,25 @@
       "Understanding housing, land and property issues for displaced communities",
       "Evaluating peacebuilding, governance and livelihood programmes"
     ],
-    "capabilities": ["research-advisory", "data-intelligence", "gis-climate"],
-    "solutions": ["dimes-idms", "dimes-collect"],
-    "legacyClusters": ["protection", "shelter", "gender"],
-    "image": null
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence",
+      "gis-climate"
+    ],
+    "solutions": [
+      "dimes-idms",
+      "dimes-collect"
+    ],
+    "legacyClusters": [
+      "protection",
+      "shelter",
+      "gender"
+    ],
+    "image": {
+      "file": "2023_09_hse.jpg",
+      "alt": "Rigid prefabricated shelters with blue roofs and a white tarpaulin dome hut standing on bare red earth in a dry, open settlement under a clear blue sky",
+      "kind": "photo"
+    }
   },
   {
     "slug": "education-social-development",
@@ -89,10 +153,24 @@
       "Inclusive programming for people with disabilities",
       "Bringing multi-country programme data into one place"
     ],
-    "capabilities": ["research-advisory", "data-intelligence", "digital-systems"],
-    "solutions": ["dimes-idms", "elms", "dimes-bi"],
-    "legacyClusters": ["education"],
-    "image": null
+    "capabilities": [
+      "research-advisory",
+      "data-intelligence",
+      "digital-systems"
+    ],
+    "solutions": [
+      "dimes-idms",
+      "elms",
+      "dimes-bi"
+    ],
+    "legacyClusters": [
+      "education"
+    ],
+    "image": {
+      "file": "2022_10_class.jpg",
+      "alt": "Classroom block with a turquoise roof and stone walls on a dry school compound, with learners on the veranda, young trees planted in front and a sign reading 'Classrooms funded by UNHCR/EAC, implemented by FCA, FY 2021'",
+      "kind": "photo"
+    }
   },
   {
     "slug": "enterprise-private-sector",
@@ -108,9 +186,25 @@
       "Tracking fleets, orders and delivery performance",
       "Training staff and partners at scale"
     ],
-    "capabilities": ["digital-systems", "data-intelligence", "energy-solutions"],
-    "solutions": ["dimes-bi", "jirani", "msafiri", "elms"],
-    "legacyClusters": ["enterprise", "data-systems"],
-    "image": null
+    "capabilities": [
+      "digital-systems",
+      "data-intelligence",
+      "energy-solutions"
+    ],
+    "solutions": [
+      "dimes-bi",
+      "jirani",
+      "msafiri",
+      "elms"
+    ],
+    "legacyClusters": [
+      "enterprise",
+      "data-systems"
+    ],
+    "image": {
+      "file": "2026_04_BI-4.png",
+      "alt": "DIMES BI Outputs and Indicators screen for a sample project, showing a radar chart of achievement by indicator and grouped bar charts comparing baseline, current and target values for coverage and timeliness",
+      "kind": "screenshot"
+    }
   }
 ]

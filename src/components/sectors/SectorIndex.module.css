@@ -1,0 +1,103 @@
+/*
+ * Sector index: an editorial list with a photo stage.
+ *
+ * On fine pointers at desktop widths a sticky stage sits beside the list and
+ * shows the photograph of whichever row is hovered or holds focus (CSS :has,
+ * no client JS). Everywhere else the stage is absent and each row carries its
+ * own small photograph, so nothing depends on hover.
+ */
+
+.index {
+  position: relative;
+}
+
+.stage {
+  display: none;
+}
+
+.thumb {
+  display: block;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.035);
+  transition:
+    opacity 240ms var(--sc-ease-out),
+    transform 280ms var(--sc-ease-out);
+}
+
+.rowInner {
+  transition: opacity 180ms var(--sc-ease-out);
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform 180ms var(--sc-ease-out);
+}
+
+@media (min-width: 64rem) and (hover: hover) and (pointer: fine) {
+  .index {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: clamp(3rem, 6vw, 7rem);
+    align-items: start;
+  }
+
+  .stage {
+    display: block;
+    position: sticky;
+    top: calc(var(--header-h) + 2rem);
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    max-height: calc(100vh - var(--header-h) - 4rem);
+  }
+
+  .thumb {
+    display: none;
+  }
+
+  .list:has(.row:hover) .row:not(:hover) .rowInner {
+    opacity: 0.45;
+  }
+
+  .row:hover .arrow {
+    transform: translateX(0.3rem);
+  }
+}
+
+.row:focus-within .arrow {
+  transform: translateX(0.3rem);
+}
+
+.index:has(.row[data-i="0"]:is(:hover, :focus-within)) .layer[data-i="0"],
+.index:has(.row[data-i="1"]:is(:hover, :focus-within)) .layer[data-i="1"],
+.index:has(.row[data-i="2"]:is(:hover, :focus-within)) .layer[data-i="2"],
+.index:has(.row[data-i="3"]:is(:hover, :focus-within)) .layer[data-i="3"],
+.index:has(.row[data-i="4"]:is(:hover, :focus-within)) .layer[data-i="4"],
+.index:has(.row[data-i="5"]:is(:hover, :focus-within)) .layer[data-i="5"],
+.index:has(.row[data-i="6"]:is(:hover, :focus-within)) .layer[data-i="6"],
+.index:has(.row[data-i="7"]:is(:hover, :focus-within)) .layer[data-i="7"] {
+  opacity: 1;
+  transform: none;
+}
+
+.index:has(.row:is(:hover, :focus-within)) .plate {
+  opacity: 0;
+}
+
+.plate {
+  transition: opacity 240ms var(--sc-ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer {
+    transform: none;
+  }
+  .row:hover .arrow,
+  .row:focus-within .arrow {
+    transform: none;
+  }
+}

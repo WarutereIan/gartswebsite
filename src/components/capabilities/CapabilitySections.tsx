@@ -1,12 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
-import { getCapabilities, type Capability, type Project, type ResolvedImage, type Solution } from "@/lib/content";
+import { PROJECT_TYPE_LABEL, getCapabilities, resolveImage, type Capability, type Insight, type Project, type ResolvedImage, type Solution } from "@/lib/content";
 import { MediaFrame, isScreen } from "@/components/capabilities/MediaFrame";
 import { ContourField } from "@/components/ui/ContourField";
 import { darkHairlines } from "@/components/capabilities/darkHairlines";
 import { ProjectCard } from "@/components/site/ProjectCard";
 import { SolutionCard } from "@/components/site/SolutionCard";
-
 
 /* Overview ------------------------------------------------------------------ */
 
@@ -44,7 +44,7 @@ export function CapabilityOverview({ capability, images }: { capability: Capabil
         ) : null}
         <div className={clsx("lg:pt-2", lead ? "lg:col-span-5 lg:pl-6" : "lg:col-span-8")} data-sc-in>
           <h2 id="overview-title" className="sc-label">
-            What {capability.shortTitle} covers
+            What {capability.title} covers
           </h2>
           <p className="mt-5 font-serif text-t-lg leading-[1.28] text-pretty md:text-[1.7rem]">{first}</p>
           {rest.map((p) => (
@@ -187,7 +187,10 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
 export function CapabilityMethods({ capability }: { capability: Capability }) {
   const methods = capability.methods;
   if (!methods.length) return null;
-  const cols = methods.length >= 12 ? "sm:columns-2 lg:columns-3" : "sm:columns-2";
+  // Short tool names (languages, platforms) pair up even on phones; longer
+  // method descriptions keep a single column until there is room.
+  const short = methods.reduce((n, m) => n + m.length, 0) / methods.length < 20;
+  const cols = clsx(short && methods.length >= 10 && "columns-2", methods.length >= 12 ? "sm:columns-2 lg:columns-3" : "sm:columns-2");
   return (
     <section className="ground-midnight relative isolate overflow-hidden" style={darkHairlines} aria-labelledby="methods-title">
       <ContourField seed={capability.slug.length * 13} className="absolute -right-[15%] top-0 -z-10 h-full w-[70%] text-[color:var(--data)] opacity-[0.1]" />
@@ -268,7 +271,11 @@ export function CapabilitySolutions({ solutions }: { solutions: Solution[] }) {
 
 export function CapabilityProjects({ capability, projects }: { capability: Capability; projects: Project[] }) {
   if (!projects.length) return null;
-  const n = projects.length;
+  // Projects with imagery read as atlas plates; projects on record without
+  // imagery are set as a plain index below rather than as empty picture frames.
+  const plates = projects.filter((p) => resolveImage(p.images[0]));
+  const entries = projects.filter((p) => !resolveImage(p.images[0]));
+  const n = plates.length;
   const threeCol = n >= 5 || n === 3;
   return (
     <section className="ground-sunken" aria-labelledby="projects-title">
@@ -279,29 +286,131 @@ export function CapabilityProjects({ capability, projects }: { capability: Capab
           </h2>
           <Link
             href={`/work?capability=${capability.slug}`}
-            className="pressable inline-flex min-h-11 items-center gap-2 font-semibold text-accent-text underline decoration-1 underline-offset-[0.25em] hover:decoration-2"
+            className="pressable inline-flex min-h-11 items-center gap-2 font-semibold text-ink underline decoration-[color:var(--accent-text)] decoration-1 underline-offset-[0.25em] hover:decoration-2"
           >
-            All {capability.shortTitle} work <span aria-hidden="true">&rarr;</span>
+            All {capability.title} work <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
-        <div
-          className={clsx("mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 md:mt-16", threeCol && "lg:grid-cols-3")}
-          data-sc-in
-          data-sc-stagger="60"
-        >
-          {projects.map((p, i) => (
-            <ProjectCard
-              key={p.slug}
-              project={p}
-              className={clsx(n === 5 && i === 0 && "lg:col-span-2")}
-              sizes={threeCol ? "(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" : "(min-width: 640px) 45vw, 100vw"}
-            />
-          ))}
-        </div>
+        {n ? (
+          <div
+            className={clsx("mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 md:mt-16", threeCol && "lg:grid-cols-3")}
+            data-sc-in
+            data-sc-stagger="60"
+          >
+            {plates.map((p, i) => (
+              <ProjectCard
+                key={p.slug}
+                project={p}
+                className={clsx(n === 5 && i === 0 && "lg:col-span-2", n % 2 === 1 && i === n - 1 && !threeCol && "sm:col-span-2 sm:w-1/2")}
+                sizes={threeCol ? "(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" : "(min-width: 640px) 45vw, 100vw"}
+              />
+            ))}
+          </div>
+        ) : null}
+        {entries.length ? (
+          <div className={clsx("grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,9fr)] lg:gap-10", n ? "mt-16 md:mt-20" : "mt-12 md:mt-16")}>
+            <h3 className="sc-label lg:pt-6">{n ? "Also on record" : "On record"}</h3>
+            <ul className="border-b border-hairline-strong" data-sc-in data-sc-stagger="60">
+              {entries.map((p) => {
+                const place = p.countries.join(", ");
+                return (
+                  <li key={p.slug} className="border-t border-hairline-strong">
+                    <article className="group relative grid gap-x-10 gap-y-2 py-6 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+                      <div>
+                        <p className="sc-label flex flex-wrap gap-x-3">
+                          <span>{PROJECT_TYPE_LABEL[p.type]}</span>
+                          {place ? <span>{place}</span> : null}
+                          {p.year ? <span className="sc-nums">{p.year}</span> : null}
+                        </p>
+                        <h4 className="mt-2 text-t-lg font-semibold leading-snug text-balance">
+                          <Link href={`/work/${p.slug}`} className="after:absolute after:inset-0 group-hover:underline">
+                            {p.title}
+                          </Link>
+                        </h4>
+                      </div>
+                      <p className="max-w-[60ch] text-sm text-ink-soft md:pt-6">{p.summary}</p>
+                    </article>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ) : null}
       </div>
     </section>
   );
 }
+
+/* Maps and dashboards ----------------------------------------------------------- */
+
+export function CapabilityInsights({ capability, insights }: { capability: Capability; insights: Insight[] }) {
+  if (!insights.length) return null;
+  return (
+    <section className="ground-paper" aria-labelledby="insights-title">
+      <div className="mx-auto max-w-site px-gutter pb-4 pt-section md:pb-6">
+        <div className="flex flex-wrap items-end justify-between gap-6" data-sc-in>
+          <div>
+            <h2 id="insights-title" className="sc-display max-w-[18ch] text-t-2xl md:text-t-3xl">
+              Maps and dashboards
+            </h2>
+            <p className="sc-body mt-5 max-w-[56ch]">Published outputs from {capability.title} work, each with its own page.</p>
+          </div>
+          <Link
+            href="/insights"
+            className="pressable inline-flex min-h-11 items-center gap-2 font-semibold text-accent-text underline decoration-1 underline-offset-[0.25em] hover:decoration-2"
+          >
+            All insights <span aria-hidden="true">&rarr;</span>
+          </Link>
+        </div>
+        <ul className="mt-12 grid gap-x-12 border-b border-hairline md:mt-14 lg:grid-cols-2" data-sc-in data-sc-stagger="60">
+          {insights.map((i) => {
+            const img = resolveImage(i.images[0]);
+            const year = i.date?.slice(0, 4);
+            return (
+              <li key={i.slug} className="border-t border-hairline">
+                <article className="group relative grid grid-cols-[6.5rem_minmax(0,1fr)] gap-5 py-6 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-7">
+                  <div className="relative aspect-[4/3] overflow-hidden rounded-sm border border-hairline bg-surface">
+                    {img ? (
+                      <Image
+                        src={img.src}
+                        alt={img.alt}
+                        fill
+                        sizes="(min-width: 640px) 9rem, 6.5rem"
+                        className="object-cover transition-transform duration-300 ease-out-expo group-hover:scale-[1.04]"
+                      />
+                    ) : (
+                      <ContourField seed={i.slug.length * 11} className="absolute inset-0 h-full w-full text-[color:var(--data)] opacity-40" />
+                    )}
+                  </div>
+                  <div>
+                    <p className="sc-label flex flex-wrap gap-x-3">
+                      <span>{INSIGHT_KIND[i.kind]}</span>
+                      {year ? <span className="sc-nums">{year}</span> : null}
+                    </p>
+                    <h3 className="mt-2 font-semibold leading-snug text-balance">
+                      <Link href={`/insights/${i.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+                        {i.title}
+                      </Link>
+                    </h3>
+                    <p className="mt-2 line-clamp-3 text-sm text-ink-soft">{i.summary}</p>
+                  </div>
+                </article>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+const INSIGHT_KIND: Record<Insight["kind"], string> = {
+  map: "Map",
+  dashboard: "Dashboard",
+  news: "News",
+  report: "Report",
+  opportunity: "Opportunity",
+};
 
 /* Other capabilities ---------------------------------------------------------- */
 
@@ -313,10 +422,10 @@ export function OtherCapabilities({ current }: { current: string }) {
         <h2 id="other-capabilities-title" className="sc-label">
           Other capabilities
         </h2>
-        <ul className="mt-6 grid border-t border-hairline sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-6 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
           {others.map((c) => (
-            <li key={c.slug} className="border-b border-hairline sm:[&:nth-child(odd)]:border-r lg:border-r lg:last:border-r-0 lg:[&:nth-child(odd)]:border-r">
-              <Link href={`/what-we-do/${c.slug}`} className="group flex min-h-16 items-center justify-between gap-4 py-5 pr-5 sm:px-5 lg:first:pl-0">
+            <li key={c.slug} className="border-t border-hairline-strong">
+              <Link href={`/what-we-do/${c.slug}`} className="group flex min-h-16 items-center justify-between gap-4 py-5">
                 <span className="font-serif text-t-lg leading-tight group-hover:text-accent-text">{c.title}</span>
                 <span aria-hidden="true" className="text-accent-text transition-transform duration-200 group-hover:translate-x-1">
                   &rarr;

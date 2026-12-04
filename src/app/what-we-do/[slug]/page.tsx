@@ -7,6 +7,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
+  CapabilityInsights,
   CapabilityMethods,
   CapabilityOverview,
   CapabilityProblems,
@@ -15,7 +16,7 @@ import {
   CapabilitySolutions,
   OtherCapabilities,
 } from "@/components/capabilities/CapabilitySections";
-import { getCapabilityProjects, serviceJsonLd } from "@/components/capabilities/data";
+import { getCapabilityInsights, getCapabilityProjects, serviceJsonLd } from "@/components/capabilities/data";
 
 type Params = Promise<{ slug: string }>;
 
@@ -46,6 +47,7 @@ export default async function CapabilityPage({ params }: { params: Params }) {
   const images = resolveImages(capability.images);
   const solutions = getSolutionsBySlugs(capability.relatedSolutions);
   const projects = getCapabilityProjects(capability, 6);
+  const insights = getCapabilityInsights(capability, 4);
   const topic = new URLSearchParams({ intent: "project", topic: capability.title });
 
   return (
@@ -53,7 +55,7 @@ export default async function CapabilityPage({ params }: { params: Params }) {
       <PageHero
         crumbs={[
           { name: "What we do", path: "/what-we-do" },
-          { name: capability.shortTitle, path: `/what-we-do/${capability.slug}` },
+          { name: capability.title, path: `/what-we-do/${capability.slug}` },
         ]}
         title={capability.title}
         lede={capability.summary}
@@ -73,6 +75,7 @@ export default async function CapabilityPage({ params }: { params: Params }) {
       <CapabilityMethods capability={capability} />
       <CapabilitySolutions solutions={solutions} />
       <CapabilityProjects capability={capability} projects={projects} />
+      <CapabilityInsights capability={capability} insights={insights} />
       <OtherCapabilities current={capability.slug} />
       <EnquiryBand context={capability.title} />
       <JsonLd data={serviceJsonLd(capability)} />

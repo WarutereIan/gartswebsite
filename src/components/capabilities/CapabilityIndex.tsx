@@ -31,21 +31,21 @@ export function CapabilityIndex({ capabilities }: { capabilities: Capability[] }
                 </h3>
                 <div>
                   <p className="max-w-[56ch] text-pretty">{c.summary}</p>
-                  <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-ink-soft" aria-label={`${c.shortTitle} services`}>
+                  <ul className="mt-5 grid gap-x-6 gap-y-2 text-sm text-ink-soft sm:grid-cols-2" aria-label={`${c.title} services`}>
                     {shown.map((s) => (
-                      <li key={s.title} className="flex items-center gap-2">
-                        <span aria-hidden="true" className="h-px w-3 bg-[color:var(--data)]" />
+                      <li key={s.title} className="flex items-baseline gap-2">
+                        <span aria-hidden="true" className="h-px w-3 shrink-0 -translate-y-[0.3em] bg-[color:var(--data)]" />
                         {s.title}
                       </li>
                     ))}
-                    {more > 0 ? <li className="sc-nums">and {more} more</li> : null}
+                    {more > 0 ? <li className="sc-nums pl-5">and {more} more</li> : null}
                   </ul>
                   <p className="mt-6">
                     <Link
                       href={`/what-we-do/${c.slug}`}
                       className="pressable inline-flex min-h-11 items-center gap-2 font-semibold text-accent-text underline decoration-1 underline-offset-[0.25em] hover:decoration-2"
                     >
-                      {c.shortTitle} in detail <span aria-hidden="true">&rarr;</span>
+                      {c.title} in detail <span aria-hidden="true">&rarr;</span>
                     </Link>
                   </p>
                 </div>

@@ -18,15 +18,16 @@ export function WaysToEngage({ products }: { products: Solution[] }) {
         </h2>
 
         <div className="mt-12 grid gap-14 md:mt-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-0">
-          <div className="lg:pr-16" data-sc-in>
+          <div className="lg:sticky lg:top-[calc(var(--header-h)+3rem)] lg:self-start lg:pr-16" data-sc-in>
             <h3 className="font-serif text-t-xl leading-tight">Work with us</h3>
             <p className="mt-4 max-w-[52ch] text-ink-soft">
               Commission research, consultancy, an assessment, a system or an implementation. We scope it with you and
               bring in the capabilities the problem needs.
             </p>
-            <ul className="mt-7 flex flex-wrap gap-2" aria-label="What you can commission">
+            <ul className="mt-7 grid max-w-[34rem] border-t border-hairline sm:grid-cols-2" aria-label="What you can commission">
               {COMMISSIONS.map((c) => (
-                <li key={c} className="rounded-sm border border-hairline-strong px-3 py-1.5 text-sm">
+                <li key={c} className="flex items-baseline gap-3 border-b border-hairline py-3 sm:odd:pr-6">
+                  <span aria-hidden="true" className="h-px w-3 shrink-0 -translate-y-[0.3em] bg-[color:var(--data)]" />
                   {c}
                 </li>
               ))}

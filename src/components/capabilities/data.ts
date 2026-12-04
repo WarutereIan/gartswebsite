@@ -1,6 +1,7 @@
 import {
   getCapabilities,
   getCapability,
+  getInsights,
   getOrganisation,
   getProject,
   getProjectsByCapability,
@@ -9,31 +10,45 @@ import {
   resolveImage,
   type Capability,
   type CapabilitySlug,
+  type Insight,
   type Project,
+  type ResolvedImage,
   type Solution,
 } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
 
 /**
- * Related projects for a capability: the curated legacy URLs first, merged
- * with every project tagged with the capability, de-duplicated. Projects with
- * imagery and fuller case studies lead so the grid reads as an atlas, not a
- * wall of placeholders.
+ * Related projects for a capability: the curated legacy URLs first, then
+ * every other project tagged with the capability, de-duplicated. Within each
+ * group, projects with imagery and fuller case studies lead. Curated entries
+ * always outrank tagged-only ones so the most relevant work is never pushed
+ * out by a better-photographed but less relevant project.
  */
 export function getCapabilityProjects(capability: Capability, limit = 6): Project[] {
-  const seen = new Set<string>();
-  const merged: Project[] = [];
-  for (const p of [...getProjectsByUrls(capability.relatedProjectUrls), ...getProjectsByCapability(capability.slug)]) {
-    if (seen.has(p.slug)) continue;
-    seen.add(p.slug);
-    merged.push(p);
-  }
+  // Keep the curated list in the order the capability lists it.
+  const norm = (u: string) => u.replace(/^https?:\/\/[^/]+/, "").replace(/\/+$/, "");
+  const order = capability.relatedProjectUrls.map(norm);
+  const at = (p: Project) => {
+    const i = p.sourceUrl ? order.indexOf(norm(p.sourceUrl)) : -1;
+    return i < 0 ? order.length : i;
+  };
+  const curated = getProjectsByUrls(capability.relatedProjectUrls).sort((a, b) => at(a) - at(b));
+  const curatedSlugs = new Set(curated.map((p) => p.slug));
+  const tagged = getProjectsByCapability(capability.slug).filter((p) => !curatedSlugs.has(p.slug));
   const strength = { full: 0, partial: 1, thin: 2 } as const;
-  return merged
-    .map((p, i) => ({ p, i, img: resolveImage(p.images[0]) ? 0 : 1, s: strength[p.caseStudyStrength ?? "partial"] }))
-    .sort((a, b) => a.img - b.img || a.s - b.s || a.i - b.i)
-    .slice(0, limit)
-    .map((x) => x.p);
+  const rank = (list: Project[]) =>
+    list
+      .map((p, i) => ({ p, i, img: resolveImage(p.images[0]) ? 0 : 1, s: strength[p.caseStudyStrength ?? "partial"] }))
+      .sort((a, b) => a.img - b.img || a.s - b.s || a.i - b.i)
+      .map((x) => x.p);
+  return [...rank(curated), ...rank(tagged)].slice(0, limit);
+}
+
+/** Maps and dashboards published from this capability's work, newest first. */
+export function getCapabilityInsights(capability: Capability, limit = 4): Insight[] {
+  return getInsights()
+    .filter((i) => i.capabilities?.includes(capability.slug))
+    .slice(0, limit);
 }
 
 /** Schema.org Service for one capability, provided by the site-wide Organization. */
@@ -94,7 +109,7 @@ const EXAMPLES: ExampleSpec[] = [
   {
     id: "multi-country-me",
     title: "Multi-country monitoring and evaluation",
-    body: "When one programme runs in several countries, each team tends to collect and report in its own way. We set the M&E framework and SMART indicators, then run the programme in DIMES IDMS so every country plans, tracks and reports from a single source of data.",
+    body: "Organisations running several projects across regions and countries need to track indicators, outcomes and spending, while much of the data sits in different collection platforms and archives. We set the M&E framework and SMART indicators, then run the portfolio in DIMES IDMS so every country plans, tracks and reports from a single source of data.",
     capabilities: ["research-advisory", "data-intelligence"],
     solution: "dimes-idms",
     project: "ics-sp-integrated-data-management-system",
@@ -110,7 +125,7 @@ const EXAMPLES: ExampleSpec[] = [
   {
     id: "climate-adaptation",
     title: "Spatial analysis for climate adaptation",
-    body: "Adaptation is planned place by place. We analyse temperature and precipitation patterns and quantify climate risk to infrastructure, water resources and ecosystems, then bring those layers together with programme data in GeoPortal so interventions can be targeted where they matter.",
+    body: "Adaptation is planned place by place. We analyse temperature and precipitation patterns and quantify climate risk to infrastructure, water resources and ecosystems, then bring spatial data on agriculture, natural resources and infrastructure together in GeoPortal, so activities can be mapped against those conditions and interventions targeted where they are needed.",
     capabilities: ["gis-climate", "research-advisory"],
     solution: "geoportal",
   },
@@ -131,15 +146,27 @@ export interface WorkedExample {
   capabilities: Capability[];
   solution: Solution | null;
   project: Project | null;
+  /** A real screenshot of the product, when one is on record. */
+  image: ResolvedImage | null;
 }
 
 export function getWorkedExamples(): WorkedExample[] {
-  return EXAMPLES.map((e) => ({
-    id: e.id,
-    title: e.title,
-    body: e.body,
-    capabilities: e.capabilities.map((s) => getCapability(s)).filter((c): c is Capability => Boolean(c)),
-    solution: getSolution(e.solution) ?? null,
-    project: e.project ? (getProject(e.project) ?? null) : null,
-  })).filter((e) => e.capabilities.length > 0 && e.solution);
+  // The capability index on the same page already shows each capability's
+  // lead image, so prefer a product screenshot that is not repeated there.
+  const shown = new Set(getCapabilities().map((c) => c.images[0]?.file).filter(Boolean));
+  return EXAMPLES.map((e) => {
+    const solution = getSolution(e.solution) ?? null;
+    const shots = solution?.images ?? [];
+    const screens = shots.filter((i) => i.kind === "screenshot");
+    const pick = screens.find((i) => !shown.has(i.file)) ?? screens[0] ?? shots[0];
+    return {
+      id: e.id,
+      title: e.title,
+      body: e.body,
+      capabilities: e.capabilities.map((s) => getCapability(s)).filter((c): c is Capability => Boolean(c)),
+      solution,
+      project: e.project ? (getProject(e.project) ?? null) : null,
+      image: resolveImage(pick),
+    };
+  }).filter((e) => e.capabilities.length > 0 && e.solution);
 }

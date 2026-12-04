@@ -40,6 +40,11 @@ export function MediaFrame({
   const contain = (fit ?? (isScreen(image) ? "contain" : "cover")) === "contain";
   const natural = image.width / image.height;
   const r = ratio ?? Math.min(Math.max(natural, 1), 2);
+  // The engine moves a parallax plane by rate * (p - 0.5) * 100 px, so up to
+  // rate * 50 px either way. Bleed the plane past the frame by at least that
+  // much (or 7%, whichever is larger) so no edge of the frame shows through.
+  const moving = Boolean(parallax) && !contain;
+  const bleed = `calc(-1 * max(7%, ${Math.ceil(Math.abs(parallax) * 50) + 2}px))`;
   return (
     <div data-sc-act="flow" className={className}>
       <figure
@@ -52,8 +57,9 @@ export function MediaFrame({
         {...(reveal ? { "data-sc-reveal": "up", "data-sc-reveal-at": "0.02 0.3" } : {})}
       >
         <div
-          className={clsx("absolute", contain ? "inset-3 sm:inset-4" : "inset-x-0 -inset-y-[7%]")}
-          data-sc-parallax={parallax && !contain ? String(parallax) : undefined}
+          className={clsx("absolute", contain ? "inset-3 sm:inset-4" : "inset-x-0")}
+          style={contain ? undefined : { top: moving ? bleed : 0, bottom: moving ? bleed : 0 }}
+          data-sc-parallax={moving ? String(parallax) : undefined}
         >
           <Image
             src={image.src}

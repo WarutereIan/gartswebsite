@@ -140,11 +140,13 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
                           {i < products.length - 1 ? ", " : " "}
                         </span>
                       ))}
-                      and{" "}
-                      <Link href="/solutions" className="link-line text-ink hover:text-accent-text">
-                        more
-                      </Link>
-                      .
+                      <span className="whitespace-nowrap">
+                        and{" "}
+                        <Link href="/solutions" className="link-line text-ink hover:text-accent-text">
+                          more
+                        </Link>
+                        .
+                      </span>
                     </p>
                   </li>
                 </ul>
@@ -157,7 +159,7 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
               <h3 className="sc-label pb-4">One result</h3>
               <div className="relative flex items-center">
                 <Connector from={ENGAGE_Y} to={[50]} />
-                <p className="relative w-full py-2 font-serif text-t-2xl leading-[1.02] lg:pl-8">
+                <p className="relative w-full py-2 font-serif text-t-2xl leading-[1.04] lg:pl-8 lg:text-[clamp(1.6rem,2.35vw,2.6rem)]">
                   <Port side="left" />
                   <span className="block">Better decisions.</span>
                   <span className="block">Better systems.</span>
