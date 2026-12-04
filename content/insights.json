@@ -5,10 +5,10 @@
     "title": "Grid Extension for Public Health Centres",
     "kind": "map",
     "date": "2025-03-16",
-    "summary": "A spatial screen of primary health facilities by measured distance, combined with a viability map of grid extension, mini-grid and solar home system options.",
+    "summary": "Five health facilities listed with distances in kilometres, alongside a map assessing grid extension, mini-grid and solar home system options by viability.",
     "body": [
-      "The analysis lists five primary health facilities with their measured distances. Mbiama Health Center (1.38 km) and Lengro Medical Center and Maternity (1.89 km) are marked with a tick; Oshie Primary Health Center (5.74 km), Ogbeide Primary Health Care (6.15 km) and Okogbe Primary Health Center (9.29 km) are marked with a cross.",
-      "The accompanying map layers the existing grid, candidate mini-grid sites with a 15 km buffer, target and existing primary health centres, and transformers and buildings classified by supply option (grid extension, MV microgrid, LV minigrid or solar home system). Medium- and low-voltage lines are themed by viability as retained, unviable or stranded."
+      "The post lists five health facilities with distances. Mbiama Health Center (1.38 km) and Lengro Medical Center and Maternity (1.89 km) are marked with a tick; Oshie Primary Health Center (5.74 km), Ogbeide Primary Health Care (6.15 km) and Okogbe Primary Health Center (9.29 km) are marked with a cross.",
+      "The accompanying map layers the existing grid, mini-grid sites with a 15 km buffer, target primary health centres (primary, secondary and tertiary) and other primary health centres, and transformers and buildings classified by supply option (grid extension, MV microgrid, LV minigrid or solar home system). Medium- and low-voltage lines are themed by viability as retained, unviable or stranded."
     ],
     "relatedProjectUrls": [],
     "sectors": [
@@ -32,10 +32,10 @@
     "title": "Mapping of Public Health Centres",
     "kind": "map",
     "date": "2025-03-16",
-    "summary": "Catchment area mapping for public health centres, using walking-distance radii to show which households each facility realistically serves.",
+    "summary": "Catchment area mapping for public health centres, using a 5 km radius as the midway walking distance between two facilities 10 km apart.",
     "body": [
       "The catchment analysis for Enkoreiroi and Ilkilorit Health Centres used a 5 km radius. The two facilities are 10 km apart, so a 5 km catchment already marks the midway walking distance for clients travelling to either centre.",
-      "The published map views show household points around Emurkea Health Centre at several zoom levels, including a buffered catchment drawn over satellite imagery."
+      "The published map views show point data around Emurkea Health Centre at several zoom levels, including a circular buffer drawn over satellite imagery."
     ],
     "relatedProjectUrls": [],
     "sectors": [
@@ -47,7 +47,7 @@
     "images": [
       {
         "file": "2025_03_Public-Health-Centres-Maping-in-Uganda.png",
-        "alt": "Three web map panels on satellite imagery showing yellow household points around Emurkea Health Centre, including a green circular buffer labelled 15,000 m"
+        "alt": "Three web map panels on satellite imagery showing yellow points around Emurkea Health Centre, including a green circular buffer labelled 15,000 m"
       }
     ],
     "embedUrl": null
@@ -60,7 +60,7 @@
     "date": "2025-03-16",
     "summary": "GIS analysis supporting solar mini-grids that bring reliable electricity to health facilities in off-grid areas with little or no access to the main power grid.",
     "body": [
-      "GIS tools were used to plan solar mini-grid systems that provide reliable electricity to healthcare facilities in off-grid areas.",
+      "GIS tools were used in developing solar mini-grid systems to provide reliable electricity to healthcare facilities in off-grid areas.",
       "These solutions matter most where access to the main power grid is unreliable or absent. By offering a sustainable, cost-effective energy alternative, the systems reduced operational costs and kept electricity consistent for healthcare services."
     ],
     "relatedProjectUrls": [],
@@ -75,7 +75,7 @@
     "images": [
       {
         "file": "2025_03_solar-mini-grid-systems.png",
-        "alt": "Web map with a national-scale inset, showing colour-coded settlement squares, a dense magenta network of lines and labelled health centres including Ilkilorit, Enkoreiroi, Tunoswi and Emurkea"
+        "alt": "Web map on satellite imagery showing colour-coded settlement squares, a dense magenta network of lines and labelled health centres including Ilkilorit, Enkoreiroi and Emurkea, beside a country-scale inset"
       }
     ],
     "embedUrl": null
@@ -102,7 +102,7 @@
     "images": [
       {
         "file": "2025_03_WISH2ACTION.png",
-        "alt": "Map of Uganda shaded from blue to red by the number of women aged 15 to 49 per 100 m grid cell, with IPPF Uganda service delivery points marked as red circles, concentrated in the east and around Lake Victoria"
+        "alt": "Map of Uganda shaded from blue (low) to red (high) by the number of women aged 15 to 49 per 100 m grid cell, with IPPF Uganda service delivery points marked as red circles, most densely in the east"
       }
     ],
     "embedUrl": null
@@ -163,10 +163,6 @@
       {
         "file": "2025_01_WISE-II-Nairobi.png",
         "alt": "Dark-themed web map of Nairobi with surveyed schools as circles coloured and sized by 2024 enrolment, beside a filter panel for water source, storage type and water quality"
-      },
-      {
-        "file": "2025_01_WISE-II-Nairobi-1.png",
-        "alt": "Dark-themed map of the Nairobi city boundary with surveyed public schools shown as pink, amber and green circles by enrolment size"
       }
     ],
     "embedUrl": "https://gartsafrica.com/public_schools_nairobi/"
@@ -177,7 +173,7 @@
     "title": "Mapping of WASH and MHM Infrastructure in Public Schools, Nairobi City",
     "kind": "dashboard",
     "date": "2025-01-30",
-    "summary": "Dashboard view of water, sanitation, hygiene and menstrual health management infrastructure in Nairobi's public schools.",
+    "summary": "Dashboard view of water, sanitation, hygiene and menstrual hygiene management infrastructure in Nairobi's public schools.",
     "body": [
       "An interactive dashboard mapping WASH and menstrual hygiene management (MHM) infrastructure in public schools across Nairobi City, built from the Nairobi Citywide WASH in Schools (WISE) survey. It opens the same interactive map as the Nairobi Citywide WASH in Public Schools Map."
     ],
@@ -208,7 +204,7 @@
     "date": "2025-01-30",
     "summary": "Dashboard view of schools, health facilities, churches and community resources in the Laikipia West WASH programme area.",
     "body": [
-      "An interactive dashboard mapping WASH infrastructure in the Laikipia West programme area of Laikipia County, built from the Nyahururu WASH Program Area baseline survey. It opens the same interactive map as the Nyahururu WASH Program Area Map."
+      "An interactive dashboard mapping WASH infrastructure in the Laikipia West programme area of Laikipia County, linked to the Nyahururu WASH Program Area baseline survey. It opens the same interactive map as the Nyahururu WASH Program Area Map."
     ],
     "relatedProjectUrls": [
       "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
@@ -278,7 +274,7 @@
     "images": [
       {
         "file": "2023_02_OTP.jpg",
-        "alt": "District map of Somalia classifying OTP coverage as high (green), moderate (yellow) or low (red), with an inset enlarging Daynile and Kaxda near Mogadishu"
+        "alt": "District map of Somalia classifying OTP coverage as high (green), moderate (yellow) or low (red), with an inset enlarging Daynile and Kaxda"
       }
     ],
     "embedUrl": null
@@ -305,7 +301,7 @@
     "images": [
       {
         "file": "2023_02_SFP.jpg",
-        "alt": "District map of Somalia classifying SFP coverage as moderate (yellow) or low (red), with an inset enlarging Daynile and Kaxda near Mogadishu"
+        "alt": "District map of Somalia classifying SFP coverage as moderate (yellow) or low (red), with an inset enlarging Daynile and Kaxda"
       }
     ],
     "embedUrl": null
@@ -319,7 +315,7 @@
     "summary": "Interactive map from the endline evaluation of the Butere WASH Program Area, plotting programme data across Butere Sub-County, Kakamega.",
     "body": [
       "This interactive map accompanies the endline evaluation of the LWSC Butere WASH Program Area (WPA) in Butere Sub-County, Kakamega County.",
-      "Data points are plotted inside the programme boundary on a satellite basemap, alongside health facilities, schools and other community infrastructure."
+      "Data points are plotted inside the programme boundary on a satellite basemap, alongside symbols for health facilities and other community features."
     ],
     "relatedProjectUrls": [
       "https://gartsafrica.com/projects/butere_evaluation_wash_kenya/"
@@ -334,7 +330,7 @@
     "images": [
       {
         "file": "2021_08_LWSC-Butere-Map.png",
-        "alt": "Satellite map of the Butere programme area outlined in red, densely marked with blue data points and icons for health facilities and schools, with Kakamega and Vihiga county labels"
+        "alt": "Satellite map of the Butere programme area outlined in red, densely marked with blue data points and symbols including red health-facility crosses, with Kakamega and Vihiga county labels"
       }
     ],
     "embedUrl": "https://gartsafrica.com/lwsc_butere/#12/0.1976/34.5541"

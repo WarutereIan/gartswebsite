@@ -1,0 +1,76 @@
+# Content gaps and questions for GARTS
+
+The new site publishes only facts found on the previous gartsafrica.com. Every
+project, product and figure was extracted from the old pages and then
+independently fact-checked against them. This file lists what is missing or
+inconsistent, so the team can supply it. Each item, once answered, is a JSON
+edit in `content/`.
+
+## Gaps to fill
+
+**Outcomes and impact (all 33 projects).** No page reports findings, results, recommendations adopted or change caused. Every `outcome` field describes only report delivery. For each featured project ask for 2 or 3 headline findings, one decision the report informed, and permission to name them.
+
+**Clients versus funders.** Most evaluations list a donor (BMZ, UNHCR, Finland MFA, World Bank) but not who commissioned GARTS. `client` is null on 26 of 33 projects. Implementers are named in `partners` (e.g. FCA Kenya, Malteser International, MID-P, BRCIS, Save the Children, HIJRA, Kakenya's Dream); the client must confirm which of these hired GARTS and whether they may be named publicly.
+
+**Sample sizes.** No project gives the number of households, respondents, KIIs or FGDs. Ask for n per method on featured projects.
+
+**Dates and years.**
+- Butere endline: "January to April 2018" conflicts with a 2013 to 2021 programme and an August 2021 map. Correct year needed.
+- Nyakach baseline and Butere endline share identical days, field days and period: check one was not copied from the other.
+- SURP-II IYCF: a 2026 evaluation follows a 2025 "final evaluation". Confirm the sequence and names (baseline, midline, endline?).
+- DIMES IDMS, DIMES BI, Jirani and OFSP Hub have no year or country.
+- Many records state only months, not a delivery year range for the programme.
+
+**Copy errors on source pages.** The SCORE final evaluation page says GARTS designed "the mid-term evaluation"; the DIPAK II page title is missing the site name; several meta descriptions are copied from other pages (see `organisation.json` > `inconsistencies`).
+
+**Sector for CHMP International.** Source does not say what CHMP does. Sector left empty; client to supply.
+
+**Energy and solar.** The energy-solutions capability has a service page and three 2025 map insights (solar mini-grid, grid extension to health centres) but zero project pages. Ask for solar PV installations delivered (site, client, kW, year, photos), or decide whether to soften this capability.
+
+**Solutions without evidence.** IDMIS, Msafiri, GeoPortal and ELMS have no related project. DIMES Collect links only to the DIMES IDMS product page. Ask for deployments, user numbers, client names and screenshots. Confirm whether IDMIS is a separate product from DIMES BI (the source page mixes the two names) and whether the ICS SP system is an instance of DIMES IDMS (assumed from the name).
+
+**Images.** 11 projects have no image: featured ICS SP IDMS, GECT MEAL system, CHMP MIS, Jirani, all three SURP-II IYCF records, the UNHCR PDM and three UNHCR TPMs (refugee education, GBV/CCCM, protection and livelihoods). Featured projects need at least one hero image each (field photo, map or system screenshot).
+
+**Team.** No staff names, roles, bios or photos exist anywhere on the old site. Needed for About and for credibility on research work (lead evaluators, GIS lead, developers).
+
+**Organisation-level claims.** "50+ projects" and "50+ clients" conflict with 33 project pages and 27 logos. Confirm figures, founding year, registration details, and the countries GARTS has worked in (only 5 are evidenced by projects).
+
+**Client logos.** Confirm permission to show all 27 logos; remove or justify Qesla Car Care (no related work); supply clean logo files for duplicates (two Finn Church Aid versions).
+
+**Testimonials.** None exist. Ask 3 to 5 repeat clients (FCA, Malteser, Sign of Hope / MID-P, LWSC, UNHCR) for a quote.
+
+**Contact.** No contact form or physical address on the old site; confirm address, preferred enquiry email and whether to keep WhatsApp as a channel.
+
+
+## Featured case studies (10)
+
+Selected on caseStudyStrength, narrative length, images, a named client or implementer, and spread across all six sectors and four of five capabilities. No project in the source contains real findings or results, so every case study will rely on challenge, approach and scale until the client supplies outcomes.
+
+| # | Slug | Sector / capability | Why |
+|---|---|---|---|
+| 1 | lisha-kwa-maarifa-school-feeding-midterm-evaluation | Health, education, agriculture / research | One of two "full" records. Named clients (Rise Against Hunger, Rural Family Hope), 3 counties, 4 images, unusually rich methods (anthropometrics, cognitive tests, farmer economics, JMP WASH). |
+| 2 | nairobi-wash-in-schools-wise-baseline | Health (WASH), education / research, GIS | Named client (Splash), city-wide scope, water-quality testing, ArcGIS web map, and two linked insights (map and MHM dashboard). Best showcase of research plus GIS. |
+| 3 | one-health-kenya-ethiopia-final-evaluation | Health, climate / research | Cross-border (Kenya and Ethiopia), 61,000-person programme, Malteser International and PACIDA, BMZ funding. Repeat engagement after the 2024 mid-term: shows client trust. |
+| 4 | score-isiolo-final-evaluation | Climate / research | The flagship climate-adaptation work: 1,500 households and 45 community organisations, BMZ via Sign of Hope, MID-P. Mid-term plus final shows a long relationship. Only primary-climate project. |
+| 5 | dipak-final-evaluation-kerio-valley | Governance (peace) / research | Peace-building and livelihoods across 3 counties for Finn Church Aid (Finland MFA). Repeat client (DIPAK II followed). |
+| 6 | nrc-hlp-assessment-luuq-beletweyne | Governance (HLP) / research | Somalia humanitarian work for a recognisable client (NRC), two regions, NVivo analysis, has an image. Represents the Somalia portfolio. |
+| 7 | jijue-health-leadership-impact-assessment | Health, education, gender / research | Kakenya's Dream: 80+ partner schools, 24,000 adolescents, comparison across programme phases 2 to 4. Strong human story for girls' leadership. |
+| 8 | ics-sp-integrated-data-management-system | Education, governance / digital, data | Three-country system (Kenya, Tanzania, Côte d'Ivoire) with a linked dashboard insight. Best evidence of DIMES IDMS deployed for a real client. |
+| 9 | dimes-idms-multi-project-me-system | Cross-sector / digital, data | GARTS' own live product (dimes-system.com), 3 screenshots; anchors the Solutions section. |
+| 10 | dmdp-ii-banana-value-chain-baseline | Agriculture, climate / research | Chosen for sector spread: the only project whose primary sector is agriculture (Danish MFA, Taita Taveta). Weakest narrative of the ten; needs client input. |
+
+**Reserves:** nyahururu-wash-programme-baseline (GIS map and dashboard, but a second WASH baseline), butere-wash-endline-evaluation ("full", but dates conflict), gect-meal-system-leonard-cheshire (strong disability-inclusion story, no images), unhcr-somalia-cbi-post-distribution-monitoring (largest contract at USD 95,000, 6 districts, no images).
+
+**Not covered by any featured project:** energy-solutions (no project exists at all, see gaps).
+
+
+## Near-duplicate review (all kept: genuinely distinct engagements)
+
+| Pair / group | Verdict | Evidence |
+|---|---|---|
+| `gect-meal-system-leonard-cheshire` vs `ics-sp-integrated-data-management-system` (the two "MEAL data management system" URLs) | Distinct | Different client (Leonard Cheshire / UK Aid vs ICS SP), country (Kenya vs Kenya, Tanzania, Côte d'Ivoire), dates (Jan to Mar 2024 vs May to Jun 2025) and budget (USD 42,500 vs 35,500). Only the technical methodology text is shared boilerplate. The legacy slug `development-of-meal-data-management-system-2` is misleading; the new slug fixes this. |
+| `one-health-kenya-ethiopia-midterm-evaluation` vs `-final-evaluation` | Distinct | Mid-term Apr to Jun 2024 (EUR 46,000) vs final Jul to Sep 2025 (EUR 35,000). Same project, two phases. Present as a linked series. |
+| `score-isiolo-midterm-evaluation` vs `score-isiolo-final-evaluation` | Distinct | Mid-term Oct to Dec 2022 vs final Feb to Mar 2024; different field days (6 vs 10). Present as a linked series. |
+| `dipak-final-evaluation-kerio-valley` vs `dipak-ii-final-evaluation` | Distinct | DIPAK (Jan to Mar 2024, KES 3.25m) vs DIPAK II (Aug to Sep 2026, KES 2.45m). |
+| `surp-ii-iycf-kap-baseline` / `surp-ii-iycf-kap-final-evaluation` / `surp-ii-iycf-kap-evaluation-2026` | Distinct, but confirm with client | Baseline Sep to Dec 2023 (USD 42,000), "final" Sep to Nov 2025 (USD 35,000), evaluation Jun to Aug 2026 (USD 28,000). A further evaluation after the "final" one is unusual. |
+

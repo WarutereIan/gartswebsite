@@ -11,7 +11,7 @@
       "governance-humanitarian",
       "education-social-development"
     ],
-    "problem": "Organisations running several projects in parallel, often across regions and countries, need to track key performance indicators, outcomes and spending against activities, and to report to donors and stakeholders with confidence. When data is scattered across different collection platforms and archives, oversight is slow and reports are hard to trust.",
+    "problem": "Organisations running several projects in parallel, often across regions and countries, need to track key performance indicators, outcomes and spending against activities, and to report to donors and stakeholders with confidence. Much of the data they need sits in different collection platforms and in organisational archives.",
     "description": [
       "DIMES (Data and Information Monitoring and Evaluation System) is the GARTS platform for multi-project and multi-country management. It brings real-time data collection, planning, tracking and monitoring, learning and reporting into one centralised, web-based system, with integrated KPI analytics, spatial analysis and a feedback and complaints (FCRM) framework.",
       "The architecture supports automated data aggregation, API integration with existing data sources, real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy and results tracking. It is organised into layers for data collection (mobile and offline), secure central storage, processing (validation, quality control and a KPI analytics engine), presentation (real-time dashboards), security (access control, encryption and audit trails) and integration (third-party APIs and data import and export).",
@@ -57,7 +57,7 @@
       }
     ],
     "audiences": [
-      "Development and humanitarian organisations",
+      "Organisations in the development space",
       "Organisations managing multi-project, multi-country programmes",
       "Programmes reporting to donors and stakeholders"
     ],
@@ -79,9 +79,7 @@
     },
     "relatedProjects": [
       "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/",
-      "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/",
-      "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
-      "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
+      "https://gartsafrica.com/projects/development-of-meal-data-management-system-2/"
     ],
     "images": [
       {
@@ -102,11 +100,6 @@
       {
         "file": "2026_01_Cloud-system-3.png",
         "alt": "DIMES Cloud System landing page headed 'Your Data Infrastructure, Simplified' with a Form Management screen preview",
-        "kind": "screenshot"
-      },
-      {
-        "file": "2026_01_Cloud-system-2.png",
-        "alt": "DIMES Cloud System website call-to-action band and footer linking to features, mobile app, pricing, API and documentation",
         "kind": "screenshot"
       },
       {
@@ -156,7 +149,7 @@
       },
       {
         "title": "Secure synchronisation",
-        "body": "Submissions sync securely to DIMES IDMS for analysis and reporting."
+        "body": "Data syncs securely to the DIMES IDMS M&E system."
       },
       {
         "title": "Form downloads",
@@ -344,7 +337,7 @@
     "sectors": [
       "enterprise-private-sector"
     ],
-    "problem": "African MSMEs, many of them women- and youth-led, sell in markets shaped by low bandwidth, mobile-first usage and a wide mix of payment methods, which generic e-commerce tools rarely handle well.",
+    "problem": "African MSMEs, many of them women- and youth-led, sell in markets shaped by low bandwidth, mobile-first usage and a wide mix of payment methods.",
     "description": [
       "Jirani is the GARTS proprietary digital marketplace platform for African micro, small and medium enterprises, with a strong focus on women-led and youth-led businesses. It was developed and refined from real-world deployment experience to address the realities of African markets, including low bandwidth, mobile-first usage and diverse payment methods.",
       "Beyond selling, Jirani offers business support: AI-powered market linkage, access to financial services, bookkeeping, events, logistics integration and professional digital microsites. Its WhatsApp integration gives full platform access through the most popular communication channel in Africa, from browsing and ordering to payment and tracking.",
@@ -445,11 +438,6 @@
         "file": "2025_10_Jirani4.png",
         "alt": "Jirani website call-to-action section in orange inviting businesses to start a free trial, with mobile-first, instant payments and support highlights",
         "kind": "screenshot"
-      },
-      {
-        "file": "2025_10_Jirani2.png",
-        "alt": "Jirani website section titled 'Success Metrics That Matter' with six metric cards",
-        "kind": "screenshot"
       }
     ],
     "sourceUrls": [
@@ -474,7 +462,7 @@
     "description": [
       "OFSP Connect is a digital marketplace built for actors in the orange-fleshed sweet potato (OFSP) value chain: farmers and producers, buyers and traders, extension and advisory services, input providers, and service providers in logistics, training and technology. It was developed from real-world deployment experience to address the challenges farmers face in rural and peri-urban settings.",
       "The platform combines a marketplace with business support, including market linkage, financial services, bookkeeping and logistics integration, and offers full access through WhatsApp. Buyers can aggregate orders from multiple farmers and search by location, quantity, quality grade, price range and variety.",
-      "Built on the same scalable, white-label architecture as Jirani, it can be adopted by donors, financial institutions and MSMEs, and provides a centralised, web-based system with automated information aggregation and API integration with existing data sources.",
+      "It is a scalable, white-label platform that can be adopted by donors, financial institutions and MSMEs, and provides a centralised, web-based system with automated information aggregation and API integration with existing data sources.",
       "Delivery followed six phases: needs assessment and stakeholder engagement; core and advanced feature development; data integration, validation and management; analytics and visualisation dashboards; deployment, testing and support; and training and capacity building."
     ],
     "features": [
@@ -556,7 +544,7 @@
       },
       {
         "file": "2026_02_OFSP-1-1.png",
-        "alt": "OFSP Connect aggregation centre dashboard with stock in and stock out, current stock, capacity gauge and stock by variety, and menu items for buyer matching, inventory and farmers",
+        "alt": "OFSP marketplace centre dashboard for stock management and quality control, showing current stock, stock in and out, a capacity gauge and stock by variety, with menu items for buyer matching, inventory and farmers",
         "kind": "screenshot"
       },
       {
@@ -603,7 +591,7 @@
     ],
     "audiences": [
       "Courier companies",
-      "Delivery and freight operators"
+      "Courier and delivery operators"
     ],
     "useCases": [
       "Fleet management",
@@ -694,11 +682,6 @@
     "relatedProjects": [],
     "images": [
       {
-        "file": "2026_02_IDMIS.jpg",
-        "alt": "Illustrative image of three monitors displaying analytics dashboards with charts and maps",
-        "kind": "marketing"
-      },
-      {
         "file": "2025_12_IDMIS-2.jpg",
         "alt": "Illustrative image of a large analytics dashboard screen in a bright open-plan office",
         "kind": "marketing"
@@ -726,7 +709,7 @@
     "description": [
       "GeoPortal is a web-based dashboard that integrates new and existing GIS data on agriculture, natural resources and infrastructure. It supports cross-platform data integration, aggregation, visualisation and analysis of spatial data, so that project activities can be mapped spatially.",
       "The portal links field data collection directly to GIS analytics, validates data with AI-powered anomaly detection and human review, rolls results up automatically from sub-catchment to basin and national levels, and raises automated alerts when monitored parameters exceed thresholds. A Progressive Web App interface keeps it usable offline and on low-bandwidth connections.",
-      "It is built on an open-source stack: a geospatial database with robust spatial indexing, a web framework with native GIS support, high-performance vector mapping with a component-based interface, open-source tools for offline field data collection, established libraries for anomaly detection and predictive modelling, asynchronous processing for webhooks and heavy calculations, and portable, reproducible deployment on the client's infrastructure."
+      "It is built on an open-source stack: a geospatial database with robust spatial indexing, a web framework with native GIS support, high-performance vector mapping with a component-based interface, open-source tools for offline field data collection, established libraries for anomaly detection and predictive modelling, asynchronous processing for webhooks and heavy calculations, and portable, reproducible deployment."
     ],
     "features": [
       {
@@ -776,10 +759,7 @@
       "label": "Request a demo",
       "kind": "demo"
     },
-    "relatedProjects": [
-      "https://gartsafrica.com/projects/nairobi-citywide-wash-in-schools-wise-survey/",
-      "https://gartsafrica.com/projects/nyahururu-wash-program-area-wpa-baseline-survey/"
-    ],
+    "relatedProjects": [],
     "images": [
       {
         "file": "2025_01_WISE-II-Nairobi-1.png",
@@ -793,7 +773,7 @@
       },
       {
         "file": "2025_03_Public-Health-Centres-Maping-in-Uganda.png",
-        "alt": "Web map views of a health centre on satellite imagery, with surrounding households and a 15 km service radius",
+        "alt": "Web map views of Emurkea Health Centre on satellite imagery, with surrounding mapped points and a 15 km radius",
         "kind": "screenshot"
       },
       {
@@ -803,7 +783,7 @@
       },
       {
         "file": "2021_08_LWSC-Butere-Map.png",
-        "alt": "Satellite map of Butere area with ward boundaries and mapped water points, health facilities and schools",
+        "alt": "Map of the Butere area over satellite imagery, with administrative boundaries and mapped water points, health facilities and other community features",
         "kind": "screenshot"
       }
     ],

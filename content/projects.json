@@ -49,7 +49,7 @@
       "A draft report was shared with the project team for comment and additional information, then refined into the final evaluation report."
     ],
     "methods": [
-      "Household and individual KAP survey (KoBo Collect)",
+      "Individual KAP survey (KoBo Collect)",
       "Focus group discussions",
       "Key informant interviews",
       "Descriptive statistics",
@@ -83,9 +83,9 @@
     "legacySlug": "baseline_survey_dmdp_programme",
     "sourceUrl": "https://gartsafrica.com/projects/baseline_survey_dmdp_programme/",
     "title": "Baseline Survey for the DMDP II Greening of the Banana Value Chain Project",
-    "summary": "Baseline survey for the Danida-funded DMDP II project, which supports banana farmers in Taveta Sub-county to adopt green, environment-friendly technologies and practices.",
+    "summary": "Baseline survey for DMDP II, funded by Denmark's Ministry of Foreign Affairs, which supports banana farmers in Taveta Sub-county to adopt green, environment-friendly technologies and practices.",
     "client": null,
-    "funder": "Ministry of Foreign Affairs of Denmark (Danida)",
+    "funder": "Ministry of Foreign Affairs of Denmark (DMFA)",
     "partners": [],
     "countries": [
       "Kenya"
@@ -114,18 +114,18 @@
     ],
     "challenge": [
       "The Danida Market Development Partnership (DMDP) II project, \"Greening of the Banana Value Chain\", runs for five years (1 July 2020 to 30 June 2025) in Taveta Sub-county, Kenya. It builds on DMDP I by supporting farmers to adopt green technologies and environment-friendly practices, including demonstration farms that model how these technologies can be integrated into banana orchards.",
-      "The programme needed a baseline to benchmark its indicators at the start of implementation."
+      "GARTS was engaged to support the programme's baseline survey."
     ],
     "approach": [
-      "GARTS refined the survey tools, built the mobile survey tools, supported data collection, and led data analysis and report development.",
+      "GARTS refined the survey tools, built the mobile survey tools, supported data collection, and carried out the data analysis and report development.",
       "Before analysis, the team ran cross-tabulations of related variables to check consistency and the internal logic of responses, correcting errors. Descriptive statistics (frequencies, proportions and averages) were generated for each indicator.",
       "Qualitative data from focus group discussions and key informant interviews was thematically coded: passages linked by a common idea were indexed into categories to build a framework of themes, focusing on the aspects most relevant to the assessment questions and objectives."
     ],
     "outcome": [
-      "The baseline report established reference values for the programme's indicators against which DMDP II progress can be measured."
+      "GARTS delivered the analysed data and the baseline survey report."
     ],
     "methods": [
-      "Mobile household survey",
+      "Mobile survey",
       "Focus group discussions",
       "Key informant interviews",
       "Cross-tabulation and consistency checks",
@@ -154,12 +154,12 @@
     "images": [
       {
         "file": "2022_10_IMG_20220726_134114_265.jpg",
-        "alt": "A heavy bunch of green bananas hanging from a banana plant in a mulched orchard"
+        "alt": "A heavy bunch of green bananas hanging from a banana plant in an orchard, with more bunches and plants behind"
       }
     ],
     "caseStudyStrength": "partial",
-    "featuredCandidate": false,
-    "featured": false
+    "featuredCandidate": true,
+    "featured": true
   },
   {
     "slug": "butere-wash-endline-evaluation",
@@ -189,7 +189,10 @@
     ],
     "solutions": [],
     "legacyClusters": [
-      "health"
+      "education",
+      "gender",
+      "health",
+      "wash"
     ],
     "challenge": [
       "LWSC implemented the Butere WASH Program Area (WPA) between 2013 and 2021 with funding from Living Water International, working in households, schools, churches and health facilities in Butere Sub-County, Kakamega County. A 2012 baseline benchmarked indicators in three thematic areas: access to safe, clean water; adoption of good sanitation and hygiene behaviours; and community mobilisation through gospel proclamation.",
@@ -206,7 +209,7 @@
     ],
     "methods": [
       "Desk study and document review",
-      "Household KAP survey",
+      "KAP survey",
       "Semi-structured interviews",
       "Focus group discussions",
       "Key informant interviews",
@@ -239,16 +242,16 @@
     "images": [
       {
         "file": "2021_08_IMG-20210719-WA0003.jpg",
-        "alt": "Two girls and an older woman at a hand-pump borehole outside a rural primary school, filling yellow and orange water containers"
+        "alt": "Two girls work a hand pump at a borehole outside a rural school while an older woman waits beside buckets and a jerrycan"
       },
       {
         "file": "2021_08_LWSC-Butere-Map.png",
-        "alt": "Map of Butere Sub-County outlined in red on satellite imagery, with clusters of blue markers and icons for water points, schools and health facilities"
+        "alt": "Map of Butere Sub-County outlined in red on satellite imagery, with dense clusters of blue markers and other point symbols, including red cross icons, across the sub-county"
       }
     ],
     "caseStudyStrength": "full",
-    "featuredCandidate": true,
-    "featured": true
+    "featuredCandidate": false,
+    "featured": false
   },
   {
     "slug": "unhcr-refugee-education-tpm-puntland",
@@ -281,6 +284,7 @@
     ],
     "solutions": [],
     "legacyClusters": [
+      "education",
       "enterprise"
     ],
     "challenge": [
@@ -289,7 +293,7 @@
     "approach": [
       "The monitoring used quantitative methods with primary and secondary data. Beneficiaries were interviewed remotely by phone using a structured questionnaire captured in KoBo Collect, targeting household heads, spouses or another knowledgeable adult. Respondents were drawn by systematic random sampling from the beneficiary master list so the sample was statistically representative.",
       "Enumerators were trained on methodology, interview technique and ethics, and informed consent was obtained from every respondent, with privacy and confidentiality protected. Mobile data capture removed manual data entry and reduced errors.",
-      "A GARTS consultant led data analysis and report development: descriptive statistics and cross-tabulations by respondent group, triangulated with programme records such as payment sheets and beneficiary lists, and presented in tables and charts."
+      "A GARTS consultant carried out the data analysis and report development: descriptive statistics and cross-tabulations by respondent group, triangulated with programme documents and master beneficiary lists, and presented in tables and charts."
     ],
     "outcome": [
       "A third-party monitoring report for the project's monitoring activities."
@@ -350,6 +354,7 @@
     ],
     "solutions": [],
     "legacyClusters": [
+      "education",
       "enterprise"
     ],
     "challenge": [
@@ -358,7 +363,7 @@
     "approach": [
       "The monitoring used quantitative methods with primary and secondary data. Beneficiaries were interviewed remotely by phone using a structured questionnaire captured in KoBo Collect, targeting household heads, spouses or another knowledgeable adult. Respondents were selected by systematic random sampling from the beneficiary master list to give a statistically representative sample.",
       "Enumerators were trained on methodology, interview technique and ethics; informed consent was obtained from all respondents and their privacy and confidentiality protected.",
-      "A GARTS consultant led data analysis and report development, using descriptive statistics and cross-tabulations by respondent group, triangulated with programme documents and beneficiary lists and presented in tables and charts."
+      "A GARTS consultant carried out the data analysis and report development, using descriptive statistics and cross-tabulations by respondent group, triangulated with programme documents and master beneficiary lists and presented in tables and charts."
     ],
     "outcome": [
       "A third-party monitoring report for the project's monitoring activities."
@@ -442,9 +447,9 @@
     ],
     "methods": [
       "School survey with head teacher interviews",
-      "Pupil anthropometric measurement",
-      "Pupil cognitive assessment",
-      "Farmer socio-economic survey",
+      "Pupil anthropometric data (height, weight and age)",
+      "Pupil cognitive performance (memory, problem solving and decision-making)",
+      "Farmer socio-economic data (income, acreage and production volumes)",
       "WASH in Schools assessment (UNICEF JMP)",
       "KoBo Toolbox and KoBo Collect",
       "Desk study and document review"
@@ -479,7 +484,7 @@
       },
       {
         "file": "2025_09_LKM-MTE-56-scaled.jpeg",
-        "alt": "Research assistants in hi-vis vests stand with school staff on the steps of Nyansiongo D.E.B Primary and Junior School"
+        "alt": "Research assistants in hi-vis vests stand with school staff on the steps of Nyansiongo D.E.B Primary School"
       },
       {
         "file": "2025_09_LKM-MTE-61.jpeg",
@@ -499,7 +504,7 @@
     "legacySlug": "evaluation_creatives_industry_kenya",
     "sourceUrl": "https://gartsafrica.com/projects/evaluation_creatives_industry_kenya/",
     "title": "Final Evaluation of the Digital Competence and Creative Industries Project, Eastlands",
-    "summary": "End-term evaluation of a two-phase digital competency and creative industries training project for young people in the informal settlements of Eastlands, Nairobi.",
+    "summary": "End-term evaluation of a two-phase digital competency and creative industries training project in the informal settlements of Eastlands, Nairobi.",
     "client": null,
     "funder": "Ministry of Foreign Affairs of Estonia",
     "partners": [
@@ -533,7 +538,7 @@
       "The evaluation assessed the project's performance against its objectives and the level of success in activities, outputs, outcomes and any impacts among both targeted and non-targeted participants."
     ],
     "approach": [
-      "GARTS designed the evaluation approach and methodology, including the survey and mobile survey tools, and led data collection, analysis and reporting. The mixed-methods design applied the OECD-DAC criteria (relevance, effectiveness, efficiency, impact, coherence and sustainability) and additionally assessed scalability for future programming.",
+      "GARTS designed the evaluation approach and methodology, including the survey and mobile survey tools, and carried out data collection, analysis and reporting. The mixed-methods design applied the OECD-DAC criteria (relevance, effectiveness, efficiency, impact, coherence and sustainability) and additionally assessed scalability for future programming.",
       "A desk study and document review informed the tools, followed by semi-structured interviews, focus group discussions and key informant interviews. Enumerators were recruited from the Eastlands informal settlements, trained, and agreed translations jointly; role-play pre-testing refined the tools. Data collection took six days.",
       "Data was cleaned for outliers and inconsistencies, analysed with descriptive statistics, and qualitative themes were coded to triangulate the quantitative results."
     ],
@@ -668,7 +673,7 @@
     ],
     "caseStudyStrength": "partial",
     "featuredCandidate": true,
-    "featured": false
+    "featured": true
   },
   {
     "slug": "eie-kakuma-endline-evaluation",
@@ -940,7 +945,7 @@
     ],
     "caseStudyStrength": "partial",
     "featuredCandidate": true,
-    "featured": false
+    "featured": true
   },
   {
     "slug": "one-health-kenya-ethiopia-midterm-evaluation",
@@ -1247,7 +1252,7 @@
     ],
     "caseStudyStrength": "partial",
     "featuredCandidate": true,
-    "featured": false
+    "featured": true
   },
   {
     "slug": "dipak-ii-final-evaluation",
@@ -1338,7 +1343,7 @@
     ],
     "caseStudyStrength": "partial",
     "featuredCandidate": false,
-    "featured": true
+    "featured": false
   },
   {
     "slug": "one-health-kenya-ethiopia-final-evaluation",
@@ -1478,8 +1483,8 @@
     "solutions": [],
     "legacyClusters": [],
     "challenge": [
-      "The UNHCR-funded project set out to improve living conditions and protection for internally displaced people (IDPs), ensure equitable access to services and assistance for everyone in need, and reduce and mitigate all forms of gender-based violence (GBV) against women, men and children in target districts of Puntland through community empowerment and sensitisation. It also covered camp coordination and camp management (CCCM) mechanisms.",
-      "UNHCR required an independent third-party monitoring (TPM) report on the project's activities."
+      "The UNHCR-funded project set out to improve living conditions and protection for internally displaced people (IDPs), ensure equitable access to services and assistance for everyone in need, and reduce and mitigate all forms of gender-based violence (GBV) against women, men and children in target districts of Puntland through community empowerment and sensitisation. The project title also names coordination mechanisms for camp coordination and camp management (CCCM).",
+      "The assignment was to develop a third-party monitoring (TPM) report on the project's monitoring activities."
     ],
     "approach": [
       "A GARTS consultant led data analysis and report development for the monitoring exercise.",
@@ -1488,7 +1493,7 @@
       "Analysis used frequencies, averages, percentages and proportions, with cross-tabulations to compare respondent groups. Findings were triangulated with CBI documents, cash distribution records and payment sheets, and the master beneficiary lists, and validated through feedback sessions with the assessment team."
     ],
     "outcome": [
-      "UNHCR received a TPM report presenting the results in tables and charts for ease of interpretation."
+      "The TPM report presented the results in tables and charts for ease of interpretation."
     ],
     "methods": [
       "Remote phone survey with structured questionnaire (KoBo Collect)",
@@ -1566,7 +1571,7 @@
       "Qualitative data was thematically coded in NVivo: passages linked by a common theme were indexed into categories to build a framework of thematic ideas, and the key themes were aggregated into summary reports. Descriptive statistics (frequencies, proportions and averages) were generated for each indicator."
     ],
     "outcome": [
-      "Draft reports were shared with the project team for comment and additional information, then refined into the final assessment report to inform NRC's HLP interventions."
+      "Draft reports were shared with the project team for comment and additional information, then refined into the final assessment report to inform HLP interventions."
     ],
     "methods": [
       "Key informant interviews (KIIs)",
@@ -1617,8 +1622,7 @@
     "client": null,
     "funder": "World Bank, Federal Government of Somalia",
     "partners": [
-      "BRCIS consortium",
-      "International Organization for Migration (IOM)"
+      "BRCIS consortium (implementer)"
     ],
     "countries": [
       "Somalia"
@@ -1688,7 +1692,7 @@
     "images": [],
     "caseStudyStrength": "partial",
     "featuredCandidate": false,
-    "featured": true
+    "featured": false
   },
   {
     "slug": "surp-ii-iycf-kap-baseline",
@@ -1699,8 +1703,7 @@
     "client": null,
     "funder": "World Bank, Federal Government of Somalia",
     "partners": [
-      "BRCIS consortium",
-      "International Organization for Migration (IOM)"
+      "BRCIS consortium (implementer)"
     ],
     "countries": [
       "Somalia"
@@ -1737,7 +1740,7 @@
       "Descriptive statistics (frequencies, proportions and averages) were generated for each question. Qualitative data was thematically coded against the research questions and used to triangulate the quantitative findings."
     ],
     "outcome": [
-      "A draft report was shared with the project team for comment and additional information, then refined into the final baseline report with recommendations to inform AF2 interventions."
+      "A draft report was shared with the project team for comment and additional information, then refined into the final baseline report with recommendations to guide interventions in the area."
     ],
     "methods": [
       "In-person individual surveys (KoBo Collect)",
@@ -1805,7 +1808,7 @@
     "legacyClusters": [],
     "challenge": [
       "The SCORE project (Promotion of Climate-Resilient Communities and Capacity Building of Local Institutions and Community Organisations in Isiolo County) was funded by the German Federal Ministry for Economic Cooperation and Development (BMZ) through Hoffnungszeichen | Sign of Hope e.V. and implemented by the local organisation MID-P from 1 April 2021 to 31 March 2024.",
-      "It aimed to support sustainable livelihoods in Isiolo County by increasing resilience to climate change and raising adaptation capacity at three levels: micro (1,500 households), meso (45 community organisations) and macro (policy makers, government agencies and institutions). A mid-term evaluation was needed to assess progress."
+      "It aimed to support sustainable livelihoods in Isiolo County by increasing resilience to climate change and raising adaptation capacity at three levels: micro (1,500 households), meso (45 community organisations) and macro (policy makers, government agencies and institutions)."
     ],
     "approach": [
       "GARTS designed the evaluation approach and methodology, including the survey and mobile survey tools, and led data collection, analysis and report development.",
@@ -1923,7 +1926,7 @@
     ],
     "outcome": [
       "After data cleaning and descriptive analysis, GARTS presented key findings to the project team and incorporated their feedback into the final report.",
-      "GARTS also built a dynamic map in ArcGIS, hosted online, so the programme team could review and visualise the results school by school."
+      "GARTS also built a dynamic map in ArcGIS, hosted online, with a link shared so the programme team could review and visualise the map."
     ],
     "methods": [
       "Quantitative school survey (primary and secondary schools)",
@@ -1961,7 +1964,7 @@
     "images": [
       {
         "file": "2025_01_WISE-II-Nairobi-1.png",
-        "alt": "Dark-themed web map of Nairobi City with the county boundary shaded blue and green, amber and pink circles marking surveyed public schools across the city"
+        "alt": "Dark-themed web map of Nairobi City, with the city area shaded dark blue and green, amber and pink circles of varying size marking public schools"
       },
       {
         "file": "2024_12_hwash.png",
@@ -2009,7 +2012,7 @@
       "wash"
     ],
     "challenge": [
-      "The Laikipia West WASH Programme Area covers Marmanet and Githiga wards. The programme takes a holistic, integrated approach to access to safe water, sanitation and hygiene, waste management, spiritual development, environmental stewardship and disaster preparedness.",
+      "The Laikipia West WASH Programme Area covers Marmanet and Githiga wards. The programme uses holistic, integrated approaches to address challenges in access to safe water, sanitation and hygiene, waste management, spiritual development, environmental stewardship and disaster preparedness.",
       "The baseline was commissioned to establish knowledge, attitudes and practices among community members, schools, churches and health facilities across six themes: water access; sanitation and waste management; hygiene and menstrual health management; environmental stewardship; disaster preparedness; and church engagement in development and evangelisation."
     ],
     "approach": [
@@ -2019,7 +2022,7 @@
     ],
     "outcome": [
       "Key findings were presented to the project team, and their comments were incorporated into the final baseline report.",
-      "A web map of the WASH Programme Area, showing community resources, schools, health facilities, churches and ward boundaries, was published alongside the survey."
+      "The project page links to a web map of the WASH Programme Area, with layers for community resources, schools, health facilities, churches, the programme area and ward boundaries."
     ],
     "methods": [
       "Mixed-methods household and institutional survey",
@@ -2035,7 +2038,7 @@
       "Programmed mobile survey tools",
       "Findings presentation to the project team",
       "Draft and final baseline report",
-      "Web map of the Nyahururu WASH Programme Area"
+      "Web map of the Nyahururu WASH Programme Area (linked from the project page)"
     ],
     "keyFacts": [
       {
@@ -2074,7 +2077,7 @@
       }
     ],
     "caseStudyStrength": "partial",
-    "featuredCandidate": true,
+    "featuredCandidate": false,
     "featured": false
   },
   {
@@ -2107,9 +2110,9 @@
     "solutions": [],
     "legacyClusters": [],
     "challenge": [
-      "Living Water Service Center (LWSC) runs a WASH Programme Area in South and West Nyakach that aims to improve the physical, spiritual and social wellbeing of 83,896 people.",
+      "Living Water Service Center (LWSC) has been operating a WASH Programme Area in South and West Nyakach that aims to improve the physical, spiritual and social wellbeing of 83,896 people.",
       "The programme has four expected outcomes: raising community access to sustainable safe water from 42% to 85%; raising adoption of proper sanitation and hygiene practices from 44% to 80%; raising the share of churches engaged in WASH development from 15% to 90%; and increasing community resilience, all by December 2026.",
-      "LWSC commissioned the study to assess knowledge, attitudes and practices on Christian witness, water, sanitation and hygiene in the community and to provide foundational information for the programme area, so that results could inform changes to programme design."
+      "LWSC commissioned the study to assess knowledge, attitudes and practices on Christian witness, water, sanitation and hygiene in the community and to provide foundational information for the programme area."
     ],
     "approach": [
       "The study used a mixed-methods design. A desk study and document review shaped the survey tools and aligned the questions with the programme's objectives, outputs, outcomes and previous assessments, followed by semi-structured interviews, focus group discussions and key informant interviews with key stakeholders.",
@@ -2134,7 +2137,7 @@
     ],
     "keyFacts": [
       {
-        "label": "Programme reach",
+        "label": "People the programme aims to reach",
         "value": "83,896 people"
       },
       {
@@ -2200,7 +2203,7 @@
     "legacyClusters": [],
     "challenge": [
       "IDP settlements in Mudug and Galgadud had grown because of evictions, drought and conflict, and violence against women and girls was part of that picture.",
-      "The UNHCR-funded project aimed to improve the livelihoods and protection of about 20,500 IDPs and 4,000 vulnerable host community members in Galkacyo, Hobyo, Dhusamareb, Adaado, Balanbale and Abudwak districts through community-centred protection and livelihoods services: support for survivors of sexual and gender-based violence (medical, material, legal and psychosocial), small business support and core relief items. UNHCR required an independent third-party monitoring (TPM) report on project activities."
+      "The UNHCR-funded project aimed to improve the livelihoods and protection of about 20,500 IDPs and 4,000 vulnerable host community members in Galkacyo, Hobyo, Dhusamareb, Adaado, Balanbale and Abudwak districts through community-centred protection and livelihoods services: support for survivors of sexual and gender-based violence (medical, material, legal and psychosocial), small business support and core relief items. The assignment was to develop a third-party monitoring (TPM) report on the project's monitoring activities."
     ],
     "approach": [
       "A GARTS consultant led data analysis and report development for the monitoring exercise.",
@@ -2209,7 +2212,7 @@
       "Analysis used frequencies, averages, percentages and proportions, with cross-tabulations to compare respondent groups, triangulated against cash distribution records, payment sheets and master beneficiary lists and validated through feedback sessions with the assessment team."
     ],
     "outcome": [
-      "UNHCR received a TPM report presenting the results in tables and charts for ease of interpretation."
+      "The TPM report presented the results in tables and charts for ease of interpretation."
     ],
     "methods": [
       "Remote phone survey with structured questionnaire (KoBo Collect)",
@@ -2295,7 +2298,7 @@
       "protection"
     ],
     "challenge": [
-      "Development organisations need to plan, implement, monitor and report on several projects at once while keeping every project aligned with organisational strategy. Data often sits across different collection tools and archives, and much of it relates to sensitive work with vulnerable people.",
+      "Development organisations need to plan, implement, monitor and report on several projects at once while keeping every project aligned with organisational strategy. Existing data often sits in other collection tools and in organisational archives, and the work itself can be sensitive.",
       "The requirement was a centralised, web-based system with automated data aggregation, API integration with existing data sources, real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy and results tracking."
     ],
     "approach": [
@@ -2340,7 +2343,7 @@
     "images": [
       {
         "file": "2025_10_Cloud-system-3.png",
-        "alt": "DIMES Cloud System homepage with the headline 'Your Data Infrastructure, Simplified' beside a screenshot of the Form Management screen for a project called SCORE"
+        "alt": "DIMES Cloud System web page with the headline 'Your Data Infrastructure, Simplified' beside a screenshot of the Form Management screen for a project called SCORE"
       },
       {
         "file": "2025_12_Screenshot_20251230-084226.png",
@@ -2353,7 +2356,7 @@
     ],
     "caseStudyStrength": "partial",
     "featuredCandidate": true,
-    "featured": false
+    "featured": true
   },
   {
     "slug": "chmp-departmental-data-management-system",
@@ -2376,9 +2379,7 @@
       "digital-systems",
       "data-intelligence"
     ],
-    "solutions": [
-      "dimes-idms"
-    ],
+    "solutions": [],
     "legacyClusters": [
       "data-systems"
     ],
@@ -2550,9 +2551,7 @@
       "digital-systems",
       "data-intelligence"
     ],
-    "solutions": [
-      "dimes-idms"
-    ],
+    "solutions": [],
     "legacyClusters": [
       "data-systems",
       "education",
@@ -2605,7 +2604,7 @@
     ],
     "images": [],
     "caseStudyStrength": "partial",
-    "featuredCandidate": true,
+    "featuredCandidate": false,
     "featured": false
   },
   {
@@ -2639,7 +2638,7 @@
       "enterprise"
     ],
     "challenge": [
-      "Organisations in the development space need to see whether programmes and projects are meeting their goals without wading through every data point, and their data is often spread across collection platforms and archives.",
+      "Organisations in the development space need to see whether programmes and projects are meeting their goals without wading through every data point, and to bring in data held in existing collection platforms and archives.",
       "The requirement was a centralised, web-based dashboard with automated aggregation, API integration with existing sources, real-time monitoring and visualisation, secure role-based access, a multi-level data hierarchy and results tracking, built with care for the sensitive nature of each organisation's work."
     ],
     "approach": [
@@ -2671,7 +2670,7 @@
     "images": [
       {
         "file": "2026_04_BI-4.png",
-        "alt": "DIMES BI Outputs and Indicators screen showing a radar chart of achievement by indicator and grouped bar charts comparing baseline, current and target values for coverage and timeliness"
+        "alt": "DIMES BI Outputs and Indicators screen for a sample project, showing a radar chart of achievement by indicator and grouped bar charts comparing baseline, current and target values for coverage and timeliness"
       },
       {
         "file": "2026_04_BI-3.png",
@@ -2687,7 +2686,7 @@
     "legacySlug": "jirani-a-digital-marketplace-for-msmes-in-africa",
     "sourceUrl": "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/",
     "title": "Jirani: Digital Marketplace for MSMEs in Africa",
-    "summary": "Jirani is GARTS's white-label, mobile-first marketplace for African MSMEs, with mobile money payments, seller tools, bookkeeping and full WhatsApp commerce in English and Swahili.",
+    "summary": "Jirani is GARTS's white-label, mobile-first marketplace for African MSMEs, with mobile money payments, seller tools, bookkeeping and WhatsApp commerce in English and Swahili.",
     "client": null,
     "funder": null,
     "partners": [],
@@ -2721,7 +2720,7 @@
       "Jirani is built as a customisable, scalable white-label platform that donors, financial institutions and MSMEs can adopt, with a centralised web architecture and API integration with existing data sources. Development ran in six phases, from needs assessment through core and advanced feature build, data integration, analytics dashboards, deployment and testing, to training and capacity building."
     ],
     "outcome": [
-      "Jirani is available as a live demo store, and the platform is offered to donors, financial institutions and MSME programmes as a white-label marketplace."
+      "A live demo store is linked from the project page. Jirani is offered as a white-label marketplace that donors, financial institutions and MSMEs can adopt."
     ],
     "methods": [
       "Mobile-first web platform",
@@ -2752,16 +2751,7 @@
         "value": "https://jirani-mu.vercel.app/"
       }
     ],
-    "images": [
-      {
-        "file": "2025_10_Jirani1.png",
-        "alt": "Jirani homepage hero reading 'Run Your Business Online, Anywhere - FAST!' with links to features, benefits and a free trial"
-      },
-      {
-        "file": "2025_10_Jirani4.png",
-        "alt": "Orange Jirani call-to-action section headed 'Ready to Transform Your Business?' highlighting a free trial, five-minute setup and mobile-first payments"
-      }
-    ],
+    "images": [],
     "caseStudyStrength": "partial",
     "featuredCandidate": false,
     "featured": false
@@ -2807,7 +2797,7 @@
       "The marketplace is a scalable white-label platform with a centralised web architecture and API integration with existing data sources. Development followed six phases, from needs assessment and stakeholder engagement through feature build, data integration, analytics dashboards, deployment and testing, to training and capacity building."
     ],
     "outcome": [
-      "The OFSP marketplace is live online. Screenshots on the project page show an aggregation centre dashboard for stock in and out, ward receipts, order processing, buyer matching, inventory, reports and farmer records."
+      "A link to the marketplace (ofsp-value-chain.aura.build) is published on the project page. A screenshot on the page shows its centre dashboard for stock management and quality control, with menus for stock in, receipts from wards, stock out, order processing, buyer matching, inventory, reports and farmers."
     ],
     "methods": [
       "Mobile-first web platform",
@@ -2817,7 +2807,7 @@
     ],
     "deliverables": [
       "OFSP digital marketplace",
-      "Aggregation centre stock management dashboard",
+      "Centre stock management and quality control dashboard",
       "WhatsApp commerce channel",
       "Analytics and visualisation dashboards"
     ],
@@ -2827,18 +2817,14 @@
         "value": "Farmers and producers; buyers and traders; extension and advisory services; service providers"
       },
       {
-        "label": "Live platform",
+        "label": "Marketplace link",
         "value": "https://ofsp-value-chain.aura.build/"
       }
     ],
     "images": [
       {
         "file": "2026_02_OFSP-1-1.png",
-        "alt": "OFSP marketplace centre dashboard with menu items for stock in, receive from ward, stock out, order processing, buyer matching, inventory, reports and farmers, plus current stock and capacity gauge panels"
-      },
-      {
-        "file": "2026_10_ofsp.png",
-        "alt": "OFSP Connect web page section 'Why OFSP Connect?' with cards for improved market linkages, better coordination, transparency and traceability, and inclusive digital access via web, SMS and USSD"
+        "alt": "OFSP Marketplace v1.0 centre dashboard for stock management and quality control, with menu items for stock in, receive from ward, stock out, order processing, buyer matching, inventory, reports and farmers, and empty current stock and capacity gauge panels"
       },
       {
         "file": "2026_02_OFSP-2.jpg",
@@ -2894,7 +2880,7 @@
       "The post-distribution monitoring assessed how the cash was delivered, how recipients experienced the programme, how far the assistance met their most pressing needs, what needs remained unmet and which coping strategies they used, and how the transfers contributed to outcomes: meeting immediate consumption needs, access to secure shelter, improved well-being and psychosocial well-being, and reduced reliance on harmful coping strategies."
     ],
     "approach": [
-      "A GARTS consultant led data analysis and report development. The consultant built data cleaning and coding frameworks and ran cross-tabulations of related variables to check consistency and internal logic, correcting errors before analysis began.",
+      "A GARTS consultant was involved in data analysis and report development. The consultant developed data cleaning and coding frameworks and ran cross-tabulations of related variables to check consistency and internal logic, correcting errors before analysis began.",
       "Qualitative data, collected mainly through key informant interviews and focus group discussions, was analysed through thematic coding in NVivo: passages linked by common themes were indexed into categories and aggregated into summary reports. Quantitative analysis produced descriptive statistics (frequencies, proportions and averages) for each indicator."
     ],
     "outcome": [

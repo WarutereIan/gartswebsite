@@ -67,7 +67,7 @@
       "Anthropometric measurement",
       "Enumerator training on survey methodology and questionnaires",
       "Supervisor review of completed questionnaires, interview duration and 'don't know' and refusal rates",
-      "Field team debriefs every 2 to 3 days",
+      "Enumerator debriefs after 2 to 3 days of fieldwork",
       "Pre-fieldwork risk analysis with local administrative authorities",
       "Informed consent and assent in local languages",
       "Do No Harm"
@@ -144,7 +144,7 @@
       },
       {
         "file": "2025_09_Group-photo-for-training-participants.jpg",
-        "alt": "Group photo of training participants holding certificates and documents outside a training venue"
+        "alt": "Group photo of training participants holding documents outside a training venue"
       }
     ],
     "sourceUrls": [
@@ -238,10 +238,13 @@
       "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
       "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
     ],
+    "relatedInsightUrls": [
+      "https://gartsafrica.com/development-of-an-integrated-data-management-system-idms/"
+    ],
     "images": [
       {
         "file": "2025_12_New-dimes.png",
-        "alt": "DIMES dashboard screenshot showing organisation strategic goals with KPI cards and a SCORE project goal on climate resilience in Isiolo County"
+        "alt": "DIMES dashboard showing organisation strategic goals, summary cards and a goal on climate resilience in Isiolo County"
       },
       {
         "file": "2026_01_web-dimes.png",
@@ -252,7 +255,8 @@
       "https://gartsafrica.com/service/data-information-and-knowledge-management/",
       "https://gartsafrica.com/service/",
       "https://gartsafrica.com/",
-      "https://gartsafrica.com/projects/"
+      "https://gartsafrica.com/projects/",
+      "https://gartsafrica.com/development-of-an-integrated-data-management-system-idms/"
     ],
     "legacyTitle": "Data, Information and Knowledge Management Systems"
   },
@@ -267,7 +271,7 @@
       "For climate action, we use spatial data to quantify climate-related risks to infrastructure, water resources and natural ecosystems, helping governments and communities anticipate and reduce the impacts of rapid climate change, including modelling changes in species distribution, biodiversity and ecosystem services."
     ],
     "problems": [
-      "Problem areas in agricultural fields that are hard to detect before yields suffer",
+      "Problem areas in agricultural fields that are hard to identify without satellite imagery",
       "Uncertainty about crop yields, crop health, soil conditions and weather patterns",
       "Climate risks to infrastructure, water resources and ecosystems that are not quantified",
       "Programme data that cannot show where activities, beneficiaries and results are located",
@@ -376,7 +380,8 @@
       "https://gartsafrica.com/service/gis-mapping-and-spatial-analysis/",
       "https://gartsafrica.com/service/",
       "https://gartsafrica.com/",
-      "https://gartsafrica.com/projects/"
+      "https://gartsafrica.com/projects/",
+      "https://gartsafrica.com/mapping-of-public-health-centre-in-uganda/"
     ],
     "legacyTitle": "GIS for Sustainable Agriculture and Climate Action"
   },
@@ -387,7 +392,7 @@
     "summary": "Custom software, web and mobile applications, integrations and design that help organisations operate efficiently and reach their audiences.",
     "intro": [
       "We provide software solutions and professional IT services, including graphic design and custom web applications, sites and portals for organisations and individual internet-focused projects.",
-      "Our engineering covers desktop and web development, native and cross-platform mobile apps, database and server management, USSD, SMS and payment gateway integrations, and cloud services on AWS, Google Cloud Platform and Microsoft Azure.",
+      "Our engineering covers software development in Visual Studio, web development, mobile apps for iOS, Android and Windows, database and server management, USSD, SMS and payment gateway integrations, and cloud services on AWS, Google Cloud Platform and Microsoft Azure.",
       "We combine design with functionality, because strong visibility helps organisations reach their target audience, generate leads and build brand awareness. The same capability underpins our own products, from M&E platforms to digital marketplaces."
     ],
     "problems": [
@@ -408,7 +413,7 @@
         "body": "Mobile apps for iOS (Swift and Objective-C), Android and Windows, including offline-capable data collection apps."
       },
       {
-        "title": "Desktop and enterprise software",
+        "title": "Software development in Visual Studio",
         "body": "Software development in Visual Studio with C#.NET, C++, Java, Visual Basic and ASP."
       },
       {
@@ -483,6 +488,7 @@
       "https://gartsafrica.com/projects/development-of-meal-data-management-system/",
       "https://gartsafrica.com/projects/development-of-departmental-data-management-information-system-mis/"
     ],
+    "relatedInsightUrls": [],
     "images": [
       {
         "file": "2026_10_msafiri-2-1.png",
@@ -517,7 +523,7 @@
     ],
     "problems": [
       "Homes, schools and enterprises in areas with no access to the national grid",
-      "Unreliable grid supply that interrupts essential services",
+      "Unreliable grid supply where uninterrupted power is needed",
       "High upfront cost of solar panels, batteries and appliances",
       "Health facilities in off-grid areas that need consistent, affordable electricity",
       "Uncertainty about whether to extend the grid or build a mini-grid to reach a facility"
@@ -537,7 +543,7 @@
       },
       {
         "title": "GIS planning for mini-grids and grid extension",
-        "body": "Using GIS tools to plan solar mini-grid systems and grid extension for healthcare facilities in off-grid areas, including measuring each facility's distance to the existing grid."
+        "body": "Using GIS tools to plan solar mini-grid systems and grid extension for healthcare facilities in off-grid areas, including classifying buildings for grid extension, mini-grid or solar home system options."
       }
     ],
     "deliverables": [
@@ -562,7 +568,7 @@
     "images": [
       {
         "file": "2025_03_solar-mini-grid-systems.png",
-        "alt": "Satellite web map showing building points coloured by electrification option and a magenta network of proposed lines around health centres, with an inset of Kenya"
+        "alt": "Satellite web map showing building points coloured by electrification option and a magenta network of proposed lines around health centres, with an inset country map"
       },
       {
         "file": "2025_03_Renewable-Energy-Mini-Grid-Extension.png",
