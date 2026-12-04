@@ -1,0 +1,338 @@
+/* =============================================================================
+   Homepage: the Field atlas.
+   Plates on hard-cut grounds, a plate legend in the left margin (desktop), a
+   cover plate with a survey lens, a pinned lateral rail as the peak.
+   Scoped with the .atlas root and atlas-* class names.
+   ========================================================================== */
+
+.atlas {
+  /* Distance from the viewport's left edge that content must clear for the legend. */
+  --legend-w: 0px;
+}
+@media (min-width: 1024px) {
+  .atlas { --legend-w: 13rem; }
+}
+
+.atlas-wrap {
+  width: 100%;
+  max-width: var(--sc-maxw);
+  margin-inline: auto;
+  padding-inline: var(--sc-gutter);
+}
+@media (min-width: 1024px) {
+  .atlas-wrap {
+    padding-left: max(var(--sc-gutter), calc(var(--legend-w) - max(0px, (100vw - var(--sc-maxw)) / 2)));
+  }
+}
+
+/* ---------------------------------------------------------------- legend -- */
+.atlas-legend {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .atlas-legend {
+    --sc-ink: var(--g-ink);
+    --sc-ink-soft: var(--g-ink-soft);
+    display: block;
+    position: fixed;
+    z-index: 40;
+    left: clamp(1.25rem, 2vw, 2.5rem);
+    top: 50%;
+    width: calc(var(--legend-w) - clamp(1.25rem, 2vw, 2.5rem) - 1.5rem);
+    transform: translateY(-50%);
+    color: var(--sc-ink);
+    transition: opacity var(--sc-d-base) var(--sc-ease-out);
+  }
+  .atlas-legend[data-tone="dark"] { --sc-ink: #eef1f4; --sc-ink-soft: #b4c0cc; }
+  .atlas-legend--off { opacity: 0; visibility: hidden; transition: opacity var(--sc-d-base) var(--sc-ease-out), visibility 0s linear var(--sc-d-base); }
+  .atlas-legend--on { opacity: 1; visibility: visible; }
+}
+.atlas-legend ol { list-style: none; margin: 0; padding: 0; }
+.atlas-legend__link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--sc-ink-soft);
+  text-decoration: none;
+  transition: color var(--sc-d-fast) var(--sc-ease-out);
+}
+.atlas-legend__mark {
+  flex: none;
+  width: 0.9rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.45;
+  transform-origin: left center;
+  transition: transform var(--sc-d-base) var(--sc-ease-out), opacity var(--sc-d-base) var(--sc-ease-out);
+}
+.atlas-legend__link[aria-current="location"] { color: var(--sc-ink); font-weight: 650; }
+.atlas-legend__link[aria-current="location"] .atlas-legend__mark {
+  height: 2px;
+  background: var(--g-amber);
+  opacity: 1;
+  transform: scaleX(1.8);
+}
+@media (hover: hover) and (pointer: fine) {
+  .atlas-legend__link:hover { color: var(--sc-ink); }
+}
+
+/* ----------------------------------------------------------------- cover -- */
+.atlas-hero-title {
+  font-size: clamp(3rem, 1.2rem + 4.6vw, 6.4rem);
+  line-height: 0.96;
+  max-width: 11ch;
+}
+@media (max-width: 700px) {
+  .atlas-hero-title { font-size: clamp(2.7rem, 1.6rem + 5.4vw, 3.6rem); }
+}
+
+/* Graticule ticks round the plate photograph: printed plate furniture. */
+.atlas-graticule::before,
+.atlas-graticule::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  color: var(--g-ink);
+  opacity: 0.55;
+}
+.atlas-graticule::before {
+  inset: -10px 0 auto 0;
+  height: 7px;
+  background: repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 10%) left / calc(100% + 1px) 100% no-repeat;
+}
+.atlas-graticule::after {
+  inset: 0 auto 0 -10px;
+  width: 7px;
+  background: repeating-linear-gradient(to bottom, currentColor 0 1px, transparent 1px 10%) top / 100% calc(100% + 1px) no-repeat;
+}
+.atlas-lens__frame { box-shadow: var(--sc-e2); }
+.atlas-lens__handle { touch-action: none; will-change: transform; }
+.atlas-lens:focus-visible { outline-offset: 6px; }
+.atlas-lens[data-mode="lens"] .atlas-lens__frame { touch-action: pan-y; }
+.atlas-chip {
+  font-family: var(--sc-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: var(--sc-track-wide);
+  text-transform: uppercase;
+  background: var(--g-paper);
+  color: var(--g-ink);
+  padding: 0.25rem 0.5rem;
+}
+
+/* ------------------------------------------------------------- footprint -- */
+.atlas-plate-frame {
+  background: var(--g-paper);
+  padding: clamp(0.75rem, 1.6vw, 1.25rem);
+  border: 1px solid var(--sc-hairline-strong);
+  box-shadow: var(--sc-e1);
+}
+.atlas-map__label,
+.atlas-map__ref,
+.atlas-map__place {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  line-height: 1;
+}
+.atlas-map__label {
+  font-size: clamp(0.68rem, 0.6rem + 0.25vw, 0.82rem);
+  background: var(--g-paper);
+  color: var(--g-ink);
+  padding: 0.3em 0.45em;
+  box-shadow: 0 1px 2px hsl(150 30% 12% / 0.18);
+}
+.atlas-map__ref {
+  font-family: var(--sc-font-display);
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--g-ink-soft);
+}
+.atlas-map__water { color: var(--g-blue); font-size: clamp(0.8rem, 0.7rem + 0.4vw, 1.1rem); letter-spacing: 0.04em; }
+.atlas-map__place {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--g-ink);
+  transform: translate(calc(-100% - 0.7rem), -50%);
+  text-shadow: 0 0 3px var(--g-paper), 0 0 3px var(--g-paper), 0 0 2px var(--g-paper);
+}
+.atlas-map__tick {
+  position: absolute;
+  font-family: var(--sc-font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+  color: var(--g-ink-soft);
+}
+.atlas-map__tick--lon { bottom: 0.35rem; transform: translateX(-50%); }
+.atlas-map__tick--lat { left: 0.4rem; transform: translateY(-50%); }
+@media (max-width: 520px) {
+  .atlas-map__tick { display: none; }
+  .atlas-map__water { display: none; }
+}
+
+.atlas-logo img {
+  filter: grayscale(1);
+  mix-blend-mode: multiply;
+  opacity: 0.78;
+  transition: opacity var(--sc-d-fast) var(--sc-ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .atlas-logo:hover img { filter: none; opacity: 1; }
+}
+
+/* ------------------------------------------------------- solutions: peak -- */
+.atlas-sol {
+  --cw: clamp(21rem, 33vw, 33rem);
+  --rail-gap: clamp(2rem, 3.4vw, 3.5rem);
+}
+.atlas-sol__stage {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: var(--header-h);
+}
+.atlas-sol__window {
+  margin-left: var(--legend-w);
+  overflow: clip;
+}
+.atlas-rail {
+  width: max-content;
+  align-items: flex-end;
+  gap: var(--rail-gap);
+  padding-left: var(--sc-gutter);
+  padding-right: calc(var(--legend-w) + var(--sc-gutter));
+  padding-block: 1.5rem 2rem;
+}
+@media (min-width: 1024px) {
+  .atlas-rail { padding-left: 0; }
+}
+.atlas-rail__intro {
+  width: clamp(17rem, 25vw, 25rem);
+  flex: none;
+  align-self: center;
+  padding-right: clamp(0rem, 2vw, 2rem);
+}
+.atlas-rail__card {
+  width: var(--cw);
+  flex: none;
+  display: flex;
+  flex-direction: column;
+}
+.atlas-rail__media {
+  aspect-ratio: 16 / 10;
+  max-height: 48vh;
+  width: 100%;
+}
+.atlas-rail__outro {
+  width: clamp(17rem, 24vw, 23rem);
+  flex: none;
+  align-self: center;
+}
+@media (min-width: 861px) and (prefers-reduced-motion: no-preference) {
+  .atlas-rail__card,
+  .atlas-rail__outro {
+    opacity: calc(0.55 + 0.45 * var(--settle, 1));
+    transform: translate3d(calc((1 - var(--settle, 1)) * 2.5rem), 0, 0);
+  }
+}
+
+/* Below 860px, and with reduced motion: a native horizontal scroll with snap
+   instead of the pinned pan. The engine still sizes the act; these undo it. */
+@media (max-width: 860px) {
+  .atlas-sol { --cw: min(82vw, 24rem); height: auto !important; }
+  .atlas-sol__stage { height: auto; overflow: visible; padding-block: var(--sc-section); padding-top: var(--sc-section); }
+  .atlas-sol__window { margin-left: 0; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--sc-gutter); scrollbar-width: thin; }
+  .atlas-rail { transform: none !important; align-items: stretch; }
+  .atlas-rail > * { scroll-snap-align: start; }
+  .atlas-rail__intro { width: min(82vw, 22rem); align-self: flex-start; }
+  .atlas-rail__media { max-height: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-sol { height: auto !important; }
+  .atlas-sol__stage { height: auto; overflow: visible; padding-block: var(--sc-section); }
+  .atlas-sol__window { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; }
+  .atlas-rail { transform: none !important; }
+  .atlas-rail > * { scroll-snap-align: start; }
+}
+
+/* ---------------------------------------------------------------- approach -- */
+.atlas-approach {
+  /* Drawn fraction of the line, from the act's scroll progress. */
+  --draw: clamp(0, calc((var(--sc-p, 1) - 0.06) / 0.72), 1);
+}
+.atlas-approach__stage { overflow: visible; }
+.atlas-approach__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  width: 100%;
+  height: 24px;
+  overflow: visible;
+}
+.atlas-approach__line path { fill: none; vector-effect: non-scaling-stroke; }
+.atlas-approach__base { stroke: var(--sc-hairline-strong); stroke-width: 1; }
+.atlas-approach__draw {
+  stroke: var(--data);
+  stroke-width: 2.5;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--draw));
+}
+.atlas-approach__stages {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(1.25rem, 2.4vw, 2.5rem);
+}
+.atlas-approach__stage-item { position: relative; padding-top: 3rem; }
+.atlas-approach__node {
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 15px;
+  height: 15px;
+  translate: 0 -50%;
+  border-radius: 50%;
+  border: 1.5px solid var(--data);
+  background: var(--sc-canvas);
+}
+.atlas-approach__node::after {
+  content: "";
+  position: absolute;
+  inset: 2.5px;
+  border-radius: 50%;
+  background: var(--g-amber);
+  opacity: clamp(0, calc((var(--draw) - var(--at) * 0.94) * 30), 1);
+}
+/* The line spans node to node: nodes sit at each column's left edge, so the
+   SVG runs from the first column's left to the last column's left. */
+@media (min-width: 861px) {
+  .atlas-approach__line {
+    right: calc((100% - 4 * clamp(1.25rem, 2.4vw, 2.5rem)) / 5 + clamp(1.25rem, 2.4vw, 2.5rem) - 8px);
+    left: 7px;
+    width: auto;
+  }
+}
+@media (max-width: 860px) {
+  .atlas-approach { height: auto !important; --draw: 1; }
+  .atlas-approach__stage { height: auto; }
+  .atlas-approach__line { display: none; }
+  .atlas-approach__stages {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+    border-left: 2px solid var(--data);
+    margin-left: 7px;
+    padding-left: 0;
+  }
+  .atlas-approach__stage-item { padding-top: 0; padding-left: 2rem; }
+  .atlas-approach__node { left: -9.5px; top: 0.55em; translate: 0 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-approach { --draw: 1; height: auto !important; }
+  .atlas-approach__stage { height: auto; }
+}
