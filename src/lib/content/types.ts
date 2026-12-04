@@ -63,7 +63,11 @@ export interface Project {
   legacySlug?: string | null;
   sourceUrl?: string | null;
   title: string;
+  /** Shorter title for the browser tab and search results, when the title is long. */
+  metaTitle?: string;
   summary: string;
+  /** Meta description of 160 characters or fewer, when the summary is longer. */
+  metaDescription?: string;
   client?: string | null;
   funder?: string | null;
   partners?: string[];
@@ -99,6 +103,8 @@ export interface Solution {
   productLine?: string | null;
   tagline: string;
   positioning: string;
+  /** Meta description of 160 characters or fewer, when the positioning is longer. */
+  metaDescription?: string;
   category: string;
   capability: CapabilitySlug;
   sectors: SectorSlug[];
@@ -155,6 +161,10 @@ export interface Insight {
   kind: InsightKind;
   date?: string | null;
   summary: string;
+  /** Shorter title for the browser tab and search results, when the title is long. */
+  metaTitle?: string;
+  /** Meta description of 160 characters or fewer, when the summary is longer. */
+  metaDescription?: string;
   body: string[];
   relatedProjectUrls?: string[];
   sectors?: SectorSlug[];

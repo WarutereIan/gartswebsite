@@ -222,6 +222,8 @@ html:not(.js) .atlas-lens__live { display: none; }
   width: clamp(17rem, 25vw, 25rem);
   flex: none;
   align-self: center;
+  /* Room for the focus ring (2px at 3px offset) inside the window's clip edge. */
+  padding-left: 0.375rem;
   padding-right: clamp(0rem, 2vw, 2rem);
 }
 .atlas-rail__card {

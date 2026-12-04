@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, share } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getProjectsBySolution, getProjectsByUrls, getSolution, getSolutions } from "@/lib/content";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -31,15 +32,14 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const title = `${solution.name}: ${solution.tagline}`;
   const img = heroImage(solution);
   return {
-    title,
-    description: solution.positioning,
+    // The tagline stays in the h1 and the share card; search results get the shorter category.
+    title: `${solution.name}: ${solution.category}`,
+    description: solution.metaDescription ?? clip(solution.positioning),
     alternates: { canonical: path },
-    openGraph: {
-      title: `${title} | GARTS Africa`,
-      description: solution.positioning,
-      url: path,
-      ...(img ? { images: [{ url: img.src, width: img.width, height: img.height, alt: img.alt }] } : {}),
-    },
+    ...share(
+      { title: `${title} | GARTS Africa`, description: solution.positioning, url: path },
+      img ? { url: img.src, width: img.width, height: img.height, alt: img.alt } : null,
+    ),
   };
 }
 

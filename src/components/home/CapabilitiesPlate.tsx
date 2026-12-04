@@ -15,7 +15,7 @@ export function CapabilitiesPlate() {
         <div className="grid gap-x-[clamp(2rem,5vw,6rem)] gap-y-12 lg:grid-cols-[minmax(0,0.62fr)_minmax(0,1.38fr)]">
           <div>
             <div className="lg:sticky lg:top-[calc(var(--header-h)+3rem)]">
-              <h2 id="capabilities-title" className="sc-display max-w-[12ch] text-t-2xl md:text-t-3xl">
+              <h2 id="capabilities-title" className="sc-display max-w-[12ch] text-t-2xl md:text-t-3xl lg:text-t-2xl xl:text-t-3xl">
                 {count} capabilities, used together
               </h2>
               <p className="mt-6 max-w-[34ch] text-ink-soft">Most engagements draw on more than one. Each links to its services, platforms and project record.</p>

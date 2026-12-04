@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, share } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getProject, getProjects, getRelatedProjects, getSolutionsBySlugs, resolveImages } from "@/lib/content";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
@@ -30,16 +31,13 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const path = `/work/${project.slug}`;
   const [image] = resolveImages(project.images);
   return {
-    title: project.title,
-    description: project.summary,
+    title: project.metaTitle ?? project.title,
+    description: project.metaDescription ?? clip(project.summary),
     alternates: { canonical: path },
-    openGraph: {
-      type: "article",
-      title: `${project.title} | GARTS Africa`,
-      description: project.summary,
-      url: path,
-      ...(image ? { images: [{ url: image.src, width: image.width, height: image.height, alt: image.alt }] } : {}),
-    },
+    ...share(
+      { type: "article", title: `${project.title} | GARTS Africa`, description: project.summary, url: path },
+      image ? { url: image.src, width: image.width, height: image.height, alt: image.alt } : null,
+    ),
   };
 }
 

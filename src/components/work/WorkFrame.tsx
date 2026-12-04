@@ -1,6 +1,7 @@
 import Image from "next/image";
 import clsx from "clsx";
 import type { ResolvedImage } from "@/lib/content";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 /** Interface screenshots and maps read better whole (contained) than cropped. */
 export const isScreen = (img: ResolvedImage) =>
@@ -43,7 +44,7 @@ export function WorkFrame({
   ratio?: number;
   reveal?: boolean;
   parallax?: number;
-  priority?: boolean;
+  priority?: ImagePriority;
   caption?: React.ReactNode;
   fit?: "cover" | "contain";
 }) {
@@ -69,7 +70,7 @@ export function WorkFrame({
         {...(reveal ? { "data-sc-reveal": "up", "data-sc-reveal-at": "0.02 0.3" } : {})}
       >
         <div className={clsx("absolute", contain ? "inset-3 sm:inset-4" : moving ? "inset-x-0 -inset-y-[max(7%,3.25rem)]" : "inset-0")} data-sc-parallax={moving ? String(parallax) : undefined}>
-          <Image src={image.src} alt={alt} fill sizes={sizes} priority={priority} className={contain ? "object-contain" : keep ? "object-cover object-top" : "object-cover"} />
+          <Image src={image.src} alt={alt} fill sizes={sizes} {...imageLoading(priority)} className={contain ? "object-contain" : keep ? "object-cover object-top" : "object-cover"} />
         </div>
       </div>
       {caption ? <figcaption className="mt-3 max-w-[60ch] text-sm leading-snug text-ink-soft">{caption}</figcaption> : null}

@@ -1,5 +1,10 @@
 @import "tailwindcss";
 @import "../vendor/scrollcraft/scrollcraft.css" layer(base);
+/* Section styles that used to be imported by a single route. Each such route
+   got its own CSS chunk, which every other page then preloaded (unused) when it
+   prefetched that route. Unlayered, as before, so they still win over utilities. */
+@import "../components/home/home.css";
+@import "../components/sectors/sector-index.css";
 
 /* =============================================================================
    GARTS Africa design system

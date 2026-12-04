@@ -129,7 +129,8 @@ function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
             src={item.image.src}
             alt={item.image.alt}
             fill
-            priority
+            loading="eager"
+            fetchPriority="high"
             sizes="(min-width: 1024px) 56vw, 100vw"
             className="object-contain p-3 transition-transform duration-300 ease-out-expo group-hover:scale-[1.015] sm:p-4"
           />
@@ -147,7 +148,7 @@ function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
           {item.date ? <time dateTime={item.date}>{item.dateLabel}</time> : null}
         </p>
         <h3 className="mt-4 font-serif text-t-2xl leading-[1.04] tracking-[-0.02em] text-balance">
-          <Link href={`/insights/${item.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+          <Link href={`/insights/${item.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
             {item.title}
           </Link>
         </h3>
@@ -183,7 +184,7 @@ function ArchiveRow({ item, first }: { item: InsightItem; first: boolean }) {
           {item.interactive ? <span className="text-[color:var(--data)]">Interactive</span> : null}
         </p>
         <h4 className="mt-2.5 font-serif text-[1.55rem] leading-[1.1] text-balance md:text-[1.85rem]">
-          <Link href={`/insights/${item.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+          <Link href={`/insights/${item.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
             {item.title}
           </Link>
         </h4>

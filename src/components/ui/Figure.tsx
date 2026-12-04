@@ -1,6 +1,7 @@
 import Image from "next/image";
 import clsx from "clsx";
 import type { ResolvedImage } from "@/lib/content";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 export function Figure({
   image,
@@ -16,14 +17,14 @@ export function Figure({
   className?: string;
   imgClassName?: string;
   sizes?: string;
-  priority?: boolean;
+  priority?: ImagePriority;
   /** Fill the parent box (parent must be positioned and sized). */
   fill?: boolean;
 }) {
   return (
     <figure className={clsx(fill && "relative h-full w-full", className)}>
       {fill ? (
-        <Image src={image.src} alt={image.alt} fill sizes={sizes} priority={priority} className={clsx("object-cover", imgClassName)} />
+        <Image src={image.src} alt={image.alt} fill sizes={sizes} {...imageLoading(priority)} className={clsx("object-cover", imgClassName)} />
       ) : (
         <Image
           src={image.src}
@@ -31,7 +32,7 @@ export function Figure({
           width={image.width}
           height={image.height}
           sizes={sizes}
-          priority={priority}
+          {...imageLoading(priority)}
           className={clsx("h-auto w-full", imgClassName)}
         />
       )}

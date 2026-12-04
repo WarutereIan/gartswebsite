@@ -171,6 +171,7 @@
     "slug": "nairobi-schools-wash-mhm-dashboard",
     "legacyUrl": "https://gartsafrica.com/wash-in-public-schools/",
     "title": "Mapping of WASH and MHM Infrastructure in Public Schools, Nairobi City",
+    "metaTitle": "WASH and MHM in Nairobi Public Schools",
     "kind": "dashboard",
     "date": "2025-01-30",
     "summary": "Dashboard view of water, sanitation, hygiene and menstrual hygiene management infrastructure in Nairobi's public schools.",
@@ -200,6 +201,7 @@
     "slug": "laikipia-west-wash-infrastructure-dashboard",
     "legacyUrl": "https://gartsafrica.com/wash-in-laikipia-west/",
     "title": "Mapping of WASH Infrastructure in Laikipia County",
+    "metaTitle": "WASH Infrastructure, Laikipia County",
     "kind": "dashboard",
     "date": "2025-01-30",
     "summary": "Dashboard view of schools, health facilities, churches and community resources in the Laikipia West WASH programme area.",
@@ -339,9 +341,11 @@
     "slug": "ics-sp-idms-dashboard",
     "legacyUrl": "https://gartsafrica.com/development-of-an-integrated-data-management-system-idms/",
     "title": "Development of an Integrated Data Management System (IDMS)",
+    "metaTitle": "Integrated Data Management System (IDMS)",
     "kind": "dashboard",
     "date": "2025-07-17",
     "summary": "A centralised, web-based data management system built for ICS SP, combining automated aggregation, KoBo data collection, real-time dashboards and finance-linked results tracking.",
+    "metaDescription": "A web-based data management system for ICS SP, combining automated aggregation, KoBo data collection, real-time dashboards and finance-linked results tracking.",
     "body": [
       "The system was designed around ICS SP's requirements for a centralised, web-based platform. It provides automated data aggregation, API integration with existing data sources, data collection (with KoBo installed on the organisation's own server), real-time monitoring and visualisation, secure role-based access control, a multi-level data hierarchy, and results tracking linked to financial data.",
       "The solution follows established practice in data management, security, scalability and user experience, with particular care for the sensitive nature of ICS SP's work with vulnerable children and communities. Its architecture fits the organisation's operational footprint across Africa, with room to expand to other regions."
@@ -367,6 +371,7 @@
     "kind": "opportunity",
     "date": "2025-04-28",
     "summary": "GARTS welcomes full-time consultants, associate consultants, data systems developers and research assistants based in Eastern Africa, engaged on a project basis.",
+    "metaDescription": "GARTS welcomes full-time and associate consultants, data systems developers and research assistants based in Eastern Africa, engaged on a project basis.",
     "body": [
       "We are open to collaborating with experts across different areas of specialisation, including full-time consultants, associate or part-time consultants, data systems developers and research assistants.",
       "The opportunity is open to applicants currently residing in Eastern Africa. Send your CV to solutions@gartsafrica.com with the role and sector in the subject line, for example \"Associate Consultant: Nutrition\" or \"Research Assistant: WASH\".",

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import clsx from "clsx";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 type Img = { src: string; alt: string; width: number; height: number };
 
@@ -27,7 +28,7 @@ export function MapFigure({
   title: string;
   kindLabel: string;
   sizes: string;
-  priority?: boolean;
+  priority?: ImagePriority;
 }) {
   const [open, setOpen] = useState(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -66,7 +67,7 @@ export function MapFigure({
           style={{ "--r": ratio.toFixed(3) } as React.CSSProperties}
         >
           <span className="absolute inset-2 sm:inset-5">
-            <Image src={image.src} alt="" fill sizes={sizes} priority={priority} className="object-contain" />
+            <Image src={image.src} alt="" fill sizes={sizes} {...imageLoading(priority)} className="object-contain" />
           </span>
         </a>
       </div>

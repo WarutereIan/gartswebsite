@@ -9,7 +9,7 @@ import clsx from "clsx";
 export function Wordmark({ className, inverse = false }: { className?: string; inverse?: boolean }) {
   return (
     <span className={clsx("flex items-center gap-2.5", className)}>
-      <Image src="/images/2019_09_logo-garts-2.webp" alt="" width={36} height={37} priority className="h-9 w-auto" />
+      <Image src="/images/2019_09_logo-garts-2.webp" alt="" width={36} height={37} className="h-9 w-auto" />
       <span className="flex items-baseline gap-1.5 leading-none">
         <span className={clsx("text-[1.2rem] font-bold tracking-[0.18em]", inverse ? "text-paper" : "text-garts-blue")}>GARTS</span>
         <span className={clsx("font-serif text-[1.25rem] italic", inverse ? "text-paper/85" : "text-ink")}>Africa</span>

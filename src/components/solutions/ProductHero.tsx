@@ -85,7 +85,7 @@ export function ProductHero({ solution }: { solution: Solution }) {
       {image && !side ? (
         <div className="relative mx-auto mt-14 max-w-site px-gutter md:mt-20">
           <div className="w-[165%] sm:w-[125%] lg:ml-[9%] lg:w-auto" data-sc-parallax="0.6">
-            <BrowserFrame image={image} sizes="(min-width: 1440px) 1200px, (min-width: 1024px) 82vw, 165vw" priority />
+            <BrowserFrame image={image} sizes="(min-width: 1440px) 1200px, (min-width: 1024px) 82vw, (min-width: 640px) 120vw, 150vw" priority />
           </div>
         </div>
       ) : side ? null : (

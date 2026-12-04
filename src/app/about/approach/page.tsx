@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import Link from "next/link";
 import { CTA } from "@/lib/site";
 import { PageHero } from "@/components/ui/PageHero";
@@ -11,13 +12,13 @@ import { getOrganisationRecord, getQualityPractices } from "@/components/about/d
 const PATH = "/about/approach";
 const TITLE = "Our approach";
 const DESCRIPTION =
-  "How GARTS Africa runs an engagement in five stages: understand, investigate, design, implement, and learn and improve, across research, data systems, GIS and digital products.";
+  "How GARTS Africa runs an engagement in five stages: understand, investigate, design, implement, and learn and improve.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: `${TITLE}: five stages from question to result`, description: DESCRIPTION, url: PATH },
+  openGraph: og({ title: `${TITLE}: five stages from question to result`, description: DESCRIPTION, url: PATH }),
 };
 
 /** Sentences from the organisation profile about quality, used as the closing principle. */

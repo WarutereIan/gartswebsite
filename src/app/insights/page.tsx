@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getInsights } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
@@ -7,13 +8,13 @@ import { InsightIndex } from "@/components/insights/InsightIndex";
 import { INSIGHT_STRANDS, SUNKEN_ACCENT, buildKindOptions, insightsCollectionJsonLd, toInsightItem } from "@/components/insights/data";
 
 const DESCRIPTION =
-  "Maps, dashboards and updates from GARTS Africa: GIS analysis of health facilities, WASH programme areas and nutrition coverage, interactive data dashboards and open opportunities.";
+  "Maps, dashboards and updates from GARTS Africa: GIS analysis of health facilities, WASH areas and nutrition coverage, data dashboards and open opportunities.";
 
 export const metadata: Metadata = {
   title: "Insights: maps, dashboards and updates",
   description: DESCRIPTION,
   alternates: { canonical: "/insights" },
-  openGraph: { title: "Insights | GARTS Africa", description: DESCRIPTION, url: "/insights" },
+  openGraph: og({ title: "Insights | GARTS Africa", description: DESCRIPTION, url: "/insights" }),
 };
 
 export default function InsightsPage() {

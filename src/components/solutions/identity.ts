@@ -164,7 +164,8 @@ export function softwareJsonLd(s: Solution) {
     applicationSubCategory: s.category,
     operatingSystem: s.platforms.join(", "),
     ...(s.externalUrl ? { url: s.externalUrl } : {}),
-    ...(s.downloadUrl ? { downloadUrl: s.downloadUrl } : {}),
+    // A site-relative file (for example /downloads/DIMES-Collect.apk) becomes absolute for crawlers.
+    ...(s.downloadUrl ? { downloadUrl: s.downloadUrl.startsWith("/") ? absoluteUrl(s.downloadUrl) : s.downloadUrl } : {}),
     ...(img ? { image: absoluteUrl(img.src), screenshot: productScreens(s).map((i) => absoluteUrl(i.src)) } : {}),
     mainEntityOfPage: absoluteUrl(`/solutions/${s.slug}`),
     publisher: { "@type": "Organization", "@id": absoluteUrl("/#organization"), name: "GARTS Africa" },

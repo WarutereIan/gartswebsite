@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
 import type { Project, ResolvedImage } from "@/lib/content";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 /**
  * A field photograph in a fixed frame: a slow parallax plane inside the frame
@@ -25,7 +26,7 @@ export function FieldFrame({
   className?: string;
   position?: string;
   caption?: React.ReactNode;
-  priority?: boolean;
+  priority?: ImagePriority;
 }) {
   return (
     <figure className={clsx("m-0", className)} data-sc-act="flow">
@@ -36,7 +37,7 @@ export function FieldFrame({
         data-sc-reveal-at="0.02 0.3"
       >
         <div className="absolute inset-x-0 -inset-y-[6%]" data-sc-parallax="0.6">
-          <Image src={image.src} alt={image.alt} fill sizes={sizes} priority={priority} className="object-cover" style={{ objectPosition: position }} />
+          <Image src={image.src} alt={image.alt} fill sizes={sizes} {...imageLoading(priority)} className="object-cover" style={{ objectPosition: position }} />
         </div>
       </div>
       {caption || project ? (

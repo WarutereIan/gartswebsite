@@ -53,10 +53,19 @@ export function SiteHeader({ nav }: { nav: NavData }) {
   useEffect(() => {
     if (!open && !mobileOpen) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
-        setOpen(null);
-        setMobileOpen(false);
-      }
+      if (e.key !== "Escape") return;
+      // Hiding the container that holds focus would drop focus to <body>, so
+      // hand it back to the control that opened the panel or the drawer.
+      const active = document.activeElement;
+      const header = headerRef.current;
+      let returnTo: HTMLElement | null = null;
+      const panel = open ? document.getElementById(`${baseId}-${open}`) : null;
+      const drawer = mobileOpen ? document.getElementById(`${baseId}-mobile`) : null;
+      if (panel?.contains(active)) returnTo = header?.querySelector<HTMLElement>(`button[aria-controls="${baseId}-${open}"]`) ?? null;
+      else if (drawer?.contains(active)) returnTo = header?.querySelector<HTMLElement>(`button[aria-controls="${baseId}-mobile"]`) ?? null;
+      setOpen(null);
+      setMobileOpen(false);
+      returnTo?.focus();
     };
     const onPointer = (e: PointerEvent) => {
       if (headerRef.current && !headerRef.current.contains(e.target as Node)) setOpen(null);
@@ -67,14 +76,110 @@ export function SiteHeader({ nav }: { nav: NavData }) {
       window.removeEventListener("keydown", onKey);
       window.removeEventListener("pointerdown", onPointer);
     };
-  }, [open, mobileOpen]);
+  }, [open, mobileOpen, baseId]);
 
+  // While the drawer is open it covers the page, so the page behind it is made
+  // inert: Tab stays in the header and drawer instead of moving to hidden content.
   useEffect(() => {
-    document.documentElement.style.overflow = mobileOpen ? "hidden" : "";
+    if (!mobileOpen) return;
+    const root = document.documentElement;
+    const behind = [document.getElementById("main"), document.querySelector("body > footer")].filter((el): el is HTMLElement => Boolean(el));
+    root.style.overflow = "hidden";
+    behind.forEach((el) => el.setAttribute("inert", ""));
+    // The drawer only exists below lg; widening the window closes it.
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const onWide = () => {
+      if (mq.matches) setMobileOpen(false);
+    };
+    mq.addEventListener("change", onWide);
     return () => {
-      document.documentElement.style.overflow = "";
+      root.style.overflow = "";
+      behind.forEach((el) => el.removeAttribute("inert"));
+      mq.removeEventListener("change", onWide);
     };
   }, [mobileOpen]);
+
+  const panels: Record<PanelKey, React.ReactNode> = {
+    what: (
+      <>
+        <PanelIntro
+          title="What we do"
+          body="Five connected capabilities. Most engagements draw on more than one."
+          href="/what-we-do"
+          linkLabel="All capabilities"
+        />
+        <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
+          {nav.capabilities.map((c) => (
+            <li key={c.slug}>
+              <Link href={`/what-we-do/${c.slug}`} className="group block rounded-md px-3 py-3 hover:bg-paper-2">
+                <span className="block font-semibold text-ink">{c.title}</span>
+                <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{c.summary}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </>
+    ),
+    solutions: (
+      <>
+        <PanelIntro
+          title="Solutions"
+          body="Platforms we build, deploy and support, from M&E to marketplaces."
+          href="/solutions"
+          linkLabel="All solutions"
+        />
+        <ul className="grid grid-cols-3 gap-x-6 gap-y-1">
+          {nav.solutions.map((s) => (
+            <li key={s.slug}>
+              <Link href={`/solutions/${s.slug}`} className="block rounded-md px-3 py-3 hover:bg-paper-2">
+                <span className="block font-semibold text-ink">{s.name}</span>
+                <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{s.tagline}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </>
+    ),
+    sectors: (
+      <>
+        <PanelIntro
+          title="Sectors"
+          body="The same capabilities, applied to the problems of each sector."
+          href="/sectors"
+          linkLabel="All sectors"
+        />
+        <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
+          {nav.sectors.map((s) => (
+            <li key={s.slug}>
+              <Link href={`/sectors/${s.slug}`} className="block rounded-md px-3 py-3 font-semibold text-ink hover:bg-paper-2">
+                {s.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </>
+    ),
+    about: (
+      <>
+        <PanelIntro
+          title="About GARTS"
+          body="GeoAnalytics Research & Technology Solutions, based in Nairobi and working across Eastern Africa and the Horn."
+          href="/about"
+          linkLabel="Who we are"
+        />
+        <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
+          {ABOUT_NAV.map((a) => (
+            <li key={a.href}>
+              <Link href={a.href} className="block rounded-md px-3 py-3 hover:bg-paper-2">
+                <span className="block font-semibold text-ink">{a.label}</span>
+                <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{a.summary}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </>
+    ),
+  };
 
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/"));
 
@@ -104,7 +209,16 @@ export function SiteHeader({ nav }: { nav: NavData }) {
               if (item.key) {
                 const expanded = open === item.key;
                 return (
-                  <li key={item.href} className="relative">
+                  // Not positioned: the panel places itself against the fixed <header>.
+                  // It follows its trigger in the DOM so Tab moves from the button into
+                  // the open panel, and it closes once focus leaves both.
+                  <li
+                    key={item.href}
+                    onBlur={(e) => {
+                      const next = e.relatedTarget as Node | null;
+                      if (next && !e.currentTarget.contains(next)) setOpen((o) => (o === item.key ? null : o));
+                    }}
+                  >
                     <button
                       type="button"
                       className={clsx(
@@ -118,6 +232,9 @@ export function SiteHeader({ nav }: { nav: NavData }) {
                       {item.label}
                       <Chevron open={expanded} />
                     </button>
+                    <MegaPanel id={panelId} open={expanded} onNavigate={close}>
+                      {panels[item.key]}
+                    </MegaPanel>
                   </li>
                 );
               }
@@ -156,84 +273,6 @@ export function SiteHeader({ nav }: { nav: NavData }) {
           <span>{mobileOpen ? "Close" : "Menu"}</span>
           <Burger open={mobileOpen} />
         </button>
-      </div>
-
-      {/* Desktop mega panels */}
-      <div className="hidden lg:block">
-        <MegaPanel id={`${baseId}-what`} open={open === "what"} onNavigate={close}>
-          <PanelIntro
-            title="What we do"
-            body="Five connected capabilities. Most engagements draw on more than one."
-            href="/what-we-do"
-            linkLabel="All capabilities"
-          />
-          <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
-            {nav.capabilities.map((c) => (
-              <li key={c.slug}>
-                <Link href={`/what-we-do/${c.slug}`} className="group block rounded-md px-3 py-3 hover:bg-paper-2">
-                  <span className="block font-semibold text-ink">{c.title}</span>
-                  <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{c.summary}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </MegaPanel>
-
-        <MegaPanel id={`${baseId}-solutions`} open={open === "solutions"} onNavigate={close}>
-          <PanelIntro
-            title="Solutions"
-            body="Platforms we build, deploy and support, from M&E to marketplaces."
-            href="/solutions"
-            linkLabel="All solutions"
-          />
-          <ul className="grid grid-cols-3 gap-x-6 gap-y-1">
-            {nav.solutions.map((s) => (
-              <li key={s.slug}>
-                <Link href={`/solutions/${s.slug}`} className="block rounded-md px-3 py-3 hover:bg-paper-2">
-                  <span className="block font-semibold text-ink">{s.name}</span>
-                  <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{s.tagline}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </MegaPanel>
-
-        <MegaPanel id={`${baseId}-sectors`} open={open === "sectors"} onNavigate={close}>
-          <PanelIntro
-            title="Sectors"
-            body="The same capabilities, applied to the problems of each sector."
-            href="/sectors"
-            linkLabel="All sectors"
-          />
-          <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
-            {nav.sectors.map((s) => (
-              <li key={s.slug}>
-                <Link href={`/sectors/${s.slug}`} className="block rounded-md px-3 py-3 font-semibold text-ink hover:bg-paper-2">
-                  {s.title}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </MegaPanel>
-
-        <MegaPanel id={`${baseId}-about`} open={open === "about"} onNavigate={close}>
-          <PanelIntro
-            title="About GARTS"
-            body="GeoAnalytics Research & Technology Solutions, based in Nairobi and working across Eastern Africa and the Horn."
-            href="/about"
-            linkLabel="Who we are"
-          />
-          <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
-            {ABOUT_NAV.map((a) => (
-              <li key={a.href}>
-                <Link href={a.href} className="block rounded-md px-3 py-3 hover:bg-paper-2">
-                  <span className="block font-semibold text-ink">{a.label}</span>
-                  <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{a.summary}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </MegaPanel>
       </div>
 
       {/* Mobile drawer */}

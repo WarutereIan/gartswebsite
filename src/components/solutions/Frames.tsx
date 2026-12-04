@@ -1,6 +1,7 @@
 import Image from "next/image";
 import clsx from "clsx";
 import type { ResolvedImage } from "@/lib/content";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 /**
  * Clean device frames around REAL product screenshots. The frame is chrome
@@ -16,7 +17,7 @@ export function BrowserFrame({
 }: {
   image: ResolvedImage;
   sizes: string;
-  priority?: boolean;
+  priority?: ImagePriority;
   className?: string;
   imgClassName?: string;
 }) {
@@ -33,7 +34,7 @@ export function BrowserFrame({
         width={image.width}
         height={image.height}
         sizes={sizes}
-        priority={priority}
+        {...imageLoading(priority)}
         className={clsx("block h-auto w-full", imgClassName)}
       />
     </div>
@@ -48,13 +49,13 @@ export function PhoneFrame({
 }: {
   image: ResolvedImage;
   sizes: string;
-  priority?: boolean;
+  priority?: ImagePriority;
   className?: string;
 }) {
   return (
     <div className={clsx("rounded-[1.6rem] bg-[#0e1512] p-[5px] shadow-e3 ring-1 ring-[color-mix(in_oklab,var(--sc-ink)_18%,transparent)]", className)}>
       <div className="overflow-hidden rounded-[1.3rem]">
-        <Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes={sizes} priority={priority} className="block h-auto w-full" />
+        <Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes={sizes} {...imageLoading(priority)} className="block h-auto w-full" />
       </div>
     </div>
   );
@@ -69,14 +70,14 @@ export function PhotoFrame({
 }: {
   image: ResolvedImage;
   sizes: string;
-  priority?: boolean;
+  priority?: ImagePriority;
   className?: string;
   /** width / height; defaults to the image's own. */
   ratio?: number;
 }) {
   return (
     <div className={clsx("relative overflow-hidden rounded-md bg-paper-2 shadow-e1", className)} style={{ aspectRatio: (ratio ?? image.width / image.height).toFixed(3) }}>
-      <Image src={image.src} alt={image.alt} fill sizes={sizes} priority={priority} className="object-cover" />
+      <Image src={image.src} alt={image.alt} fill sizes={sizes} {...imageLoading(priority)} className="object-cover" />
     </div>
   );
 }
@@ -90,7 +91,7 @@ export function Screen({
 }: {
   image: ResolvedImage;
   sizes: string;
-  priority?: boolean;
+  priority?: ImagePriority;
   className?: string;
 }) {
   if (image.kind === "mobile") return <PhoneFrame image={image} sizes={sizes} priority={priority} className={className} />;

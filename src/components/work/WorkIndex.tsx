@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useId, useMemo, useRef, useSyncExternalStore } from "react";
+import { useEffect, useId, useMemo, useRef, useSyncExternalStore } from "react";
 import clsx from "clsx";
 import { ContourField } from "@/components/ui/ContourField";
 import type { Facet, FacetKey, WorkItem } from "@/components/work/types";
@@ -58,6 +58,18 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
   const search = useSyncExternalStore(subscribe, getSearch, () => initialSearch);
   const baseId = useId();
   const rootRef = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+
+  // Publish the sticky filter bar's height (it changes as the controls wrap) so
+  // focused rows can keep clear of it: see SCROLL_CLEAR below.
+  useEffect(() => {
+    const root = rootRef.current;
+    const bar = barRef.current;
+    if (!root || !bar) return;
+    const ro = new ResizeObserver(() => root.style.setProperty("--index-bar-h", `${bar.offsetHeight}px`));
+    ro.observe(bar);
+    return () => ro.disconnect();
+  }, []);
 
   const { active, activeKeys, view, params } = useMemo(() => {
     const raw = new URLSearchParams(search);
@@ -129,14 +141,15 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
 
   return (
     <div ref={rootRef} className="scroll-mt-[calc(var(--header-h)+1rem)]">
-      {/* Controls: a GET form that works without JS; with JS each change applies at once. */}
-      <div className="lg:sticky lg:top-header lg:z-30 lg:-mx-4 lg:bg-canvas lg:px-4">
+      {/* Controls: a GET form that works without JS; with JS each change applies at once.
+          Only the controls stay stuck; the count and view switch scroll away to keep the bar short. */}
+      <div ref={barRef} className="lg:sticky lg:top-header lg:z-30 lg:-mx-4 lg:bg-canvas lg:px-4">
         <form
           method="get"
           action="/work#index"
           onSubmit={(e) => e.preventDefault()}
           aria-label="Filter projects"
-          className="border-y border-hairline-strong py-5"
+          className="border-y border-hairline-strong py-5 lg:py-3"
         >
           {view === "table" ? <input type="hidden" name="view" value="table" /> : null}
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-[repeat(4,minmax(0,1fr))_auto] lg:items-end">
@@ -211,31 +224,32 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
             </div>
           </div>
         </form>
+      </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
-          <p role="status" aria-live="polite" aria-atomic="true" className="sc-label sc-nums text-ink">
-            {statusText}
-          </p>
-          <nav aria-label="Display projects as" className="flex rounded-sm border border-hairline-strong p-0.5">
-            {(["list", "table"] as const).map((v) => (
-              <a
-                key={v}
-                href={viewHref(v)}
-                aria-current={view === v ? "true" : undefined}
-                onClick={(e) => {
-                  e.preventDefault();
-                  if (view !== v) setView(v);
-                }}
-                className={clsx(
-                  "pressable inline-flex min-h-10 min-w-20 items-center justify-center rounded-[3px] px-4 text-sm font-semibold",
-                  view === v ? "bg-forest text-paper" : "text-ink-soft hover:text-ink",
-                )}
-              >
-                {v === "list" ? "List" : "Table"}
-              </a>
-            ))}
-          </nav>
-        </div>
+      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-4">
+        <p role="status" aria-live="polite" aria-atomic="true" className="sc-label sc-nums text-ink">
+          {statusText}
+        </p>
+        <nav aria-label="Display projects as" className="flex rounded-sm border border-hairline-strong p-0.5">
+          {(["list", "table"] as const).map((v) => (
+            <a
+              key={v}
+              href={viewHref(v)}
+              aria-current={view === v ? "true" : undefined}
+              onClick={(e) => {
+                e.preventDefault();
+                if (view !== v) setView(v);
+              }}
+              className={clsx(
+                "pressable inline-flex min-h-10 min-w-20 items-center justify-center rounded-[3px] px-4 text-sm font-semibold",
+                SCROLL_CLEAR,
+                view === v ? "bg-forest text-paper" : "text-ink-soft hover:text-ink",
+              )}
+            >
+              {v === "list" ? "List" : "Table"}
+            </a>
+          ))}
+        </nav>
       </div>
 
       {visible.length === 0 ? (
@@ -262,6 +276,9 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
   );
 }
 
+/** Focus scrolling keeps a row below the stuck filter bar (html scroll-padding already clears the header). */
+const SCROLL_CLEAR = "lg:scroll-mt-[calc(var(--index-bar-h,7rem)+0.5rem)]";
+
 /* List view ------------------------------------------------------------------- */
 
 function WorkList({ items }: { items: WorkItem[] }) {
@@ -272,7 +289,7 @@ function WorkList({ items }: { items: WorkItem[] }) {
           <p className="sc-label sc-nums col-span-2 text-ink md:col-span-1 md:pt-1.5">{item.year ?? <span className="sr-only">Year not stated</span>}</p>
           <div className="min-w-0">
             <h3 className="font-serif text-[1.4rem] leading-[1.12] text-balance md:text-[1.75rem]">
-              <Link href={`/work/${item.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+              <Link href={`/work/${item.slug}`} prefetch={false} className={clsx("after:absolute after:inset-0 group-hover:text-accent-text", SCROLL_CLEAR)}>
                 {item.title}
               </Link>
             </h3>
@@ -313,7 +330,12 @@ function WorkList({ items }: { items: WorkItem[] }) {
 
 function WorkTable({ items }: { items: WorkItem[] }) {
   return (
-    <div role="region" aria-label="Projects table" tabIndex={0} className="-mx-gutter overflow-x-auto px-gutter focus-visible:outline-offset-[-2px] sm:mx-0 sm:px-0">
+    <div
+      role="region"
+      aria-label="Projects table"
+      tabIndex={0}
+      className={clsx("-mx-gutter overflow-x-auto px-gutter focus-visible:outline-offset-[-2px] sm:-mx-1.5 sm:px-1.5", SCROLL_CLEAR)}
+    >
       <table className="w-full min-w-[46rem] border-collapse text-left text-[0.95rem]">
         <caption className="sr-only">Projects in the GARTS record, with type, country, year and sector</caption>
         <thead>
@@ -339,7 +361,7 @@ function WorkTable({ items }: { items: WorkItem[] }) {
           {items.map((item) => (
             <tr key={item.slug} className="border-b border-hairline align-top">
               <th scope="row" className="w-[42%] py-4 pr-6 font-semibold leading-snug">
-                <Link href={`/work/${item.slug}`} className="link-line hover:text-accent-text">
+                <Link href={`/work/${item.slug}`} prefetch={false} className={clsx("link-line hover:text-accent-text", SCROLL_CLEAR)}>
                   {item.title}
                 </Link>
               </th>

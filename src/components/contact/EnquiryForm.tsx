@@ -56,6 +56,7 @@ const inputCls = (invalid: boolean) =>
 export function EnquiryForm({
   initialIntent,
   initialSent,
+  initialErrors,
   topic,
   solution,
   contact,
@@ -64,6 +65,8 @@ export function EnquiryForm({
 }: {
   initialIntent: EnquiryIntent;
   initialSent: boolean;
+  /** Field errors from a no-JS post that failed validation (?invalid=). */
+  initialErrors?: FieldErrors;
   topic: string;
   solution: { slug: string; name: string } | null;
   contact: DirectContact;
@@ -76,7 +79,7 @@ export function EnquiryForm({
   const [topicCtx, setTopicCtx] = useState(topic);
   const [solutionCtx, setSolutionCtx] = useState(solution);
   const [values, setValues] = useState<Values>(EMPTY);
-  const [errors, setErrors] = useState<FieldErrors>({});
+  const [errors, setErrors] = useState<FieldErrors>(initialErrors ?? {});
   const [phase, setPhase] = useState<Phase>(initialSent ? "sent" : "idle");
   const [sentTo, setSentTo] = useState<{ name: string; email: string } | null>(null);
   const [copied, setCopied] = useState(false);
@@ -359,6 +362,8 @@ export function EnquiryForm({
               id="enq-email"
               name="email"
               type="email"
+              // Matches the server check, so the no-JS post is stopped before it leaves the browser.
+              pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}"
               autoComplete="email"
               inputMode="email"
               required

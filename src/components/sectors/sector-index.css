@@ -1,0 +1,104 @@
+/*
+ * Sector index: an editorial list with a photo stage. Global (imported by
+ * globals.css) so no route ships its own stylesheet for prefetches to preload.
+ *
+ * On fine pointers at desktop widths a sticky stage sits beside the list and
+ * shows the photograph of whichever row is hovered or holds focus (CSS :has,
+ * no client JS). Everywhere else the stage is absent and each row carries its
+ * own small photograph, so nothing depends on hover.
+ */
+
+.sector-index {
+  position: relative;
+}
+
+.sector-index__stage {
+  display: none;
+}
+
+.sector-index__thumb {
+  display: block;
+}
+
+.sector-index__layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.035);
+  transition:
+    opacity 240ms var(--sc-ease-out),
+    transform 280ms var(--sc-ease-out);
+}
+
+.sector-index__row-inner {
+  transition: opacity 180ms var(--sc-ease-out);
+}
+
+.sector-index__arrow {
+  display: inline-block;
+  transition: transform 180ms var(--sc-ease-out);
+}
+
+@media (min-width: 64rem) and (hover: hover) and (pointer: fine) {
+  .sector-index {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: clamp(3rem, 6vw, 7rem);
+    align-items: start;
+  }
+
+  .sector-index__stage {
+    display: block;
+    position: sticky;
+    top: calc(var(--header-h) + 2rem);
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    max-height: calc(100vh - var(--header-h) - 4rem);
+  }
+
+  .sector-index__thumb {
+    display: none;
+  }
+
+  .sector-index__list:has(.sector-index__row:hover) .sector-index__row:not(:hover) .sector-index__row-inner {
+    opacity: 0.45;
+  }
+
+  .sector-index__row:hover .sector-index__arrow {
+    transform: translateX(0.3rem);
+  }
+}
+
+.sector-index__row:focus-within .sector-index__arrow {
+  transform: translateX(0.3rem);
+}
+
+.sector-index:has(.sector-index__row[data-i="0"]:is(:hover, :focus-within)) .sector-index__layer[data-i="0"],
+.sector-index:has(.sector-index__row[data-i="1"]:is(:hover, :focus-within)) .sector-index__layer[data-i="1"],
+.sector-index:has(.sector-index__row[data-i="2"]:is(:hover, :focus-within)) .sector-index__layer[data-i="2"],
+.sector-index:has(.sector-index__row[data-i="3"]:is(:hover, :focus-within)) .sector-index__layer[data-i="3"],
+.sector-index:has(.sector-index__row[data-i="4"]:is(:hover, :focus-within)) .sector-index__layer[data-i="4"],
+.sector-index:has(.sector-index__row[data-i="5"]:is(:hover, :focus-within)) .sector-index__layer[data-i="5"],
+.sector-index:has(.sector-index__row[data-i="6"]:is(:hover, :focus-within)) .sector-index__layer[data-i="6"],
+.sector-index:has(.sector-index__row[data-i="7"]:is(:hover, :focus-within)) .sector-index__layer[data-i="7"] {
+  opacity: 1;
+  transform: none;
+}
+
+.sector-index:has(.sector-index__row:is(:hover, :focus-within)) .sector-index__plate {
+  opacity: 0;
+}
+
+.sector-index__plate {
+  transition: opacity 240ms var(--sc-ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sector-index__layer {
+    transform: none;
+  }
+  .sector-index__row:hover .sector-index__arrow,
+  .sector-index__row:focus-within .sector-index__arrow {
+    transform: none;
+  }
+}

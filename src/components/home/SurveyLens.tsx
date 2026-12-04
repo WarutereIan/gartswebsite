@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
 import clsx from "clsx";
 import { VARI_COLOURS, VARI_STOPS, formatVari, variBand, variReading } from "./vari";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 /**
  * The survey lens: the signature move of the homepage.
@@ -23,7 +24,7 @@ import { VARI_COLOURS, VARI_STOPS, formatVari, variBand, variReading } from "./v
 
 type Mode = "static" | "lens" | "split";
 
-const WORK_W = 1200; // working resolution for the index (px)
+const WORK_W = 640; // working resolution for the index (px); the canvas scales it to the frame
 
 function hexToRgb(hex: string): [number, number, number] {
   const n = parseInt(hex.slice(1), 16);
@@ -46,7 +47,7 @@ export function SurveyLens({
   width: number;
   height: number;
   sizes: string;
-  priority?: boolean;
+  priority?: ImagePriority;
   className?: string;
   /** Sizing for the photo frame (aspect ratio per breakpoint). */
   frameClassName?: string;
@@ -394,10 +395,11 @@ export function SurveyLens({
     };
 
     // ---- compute the index once -------------------------------------------
-    const img = new window.Image();
-    img.decoding = "async";
-    img.src = src;
-    img.onload = () => {
+    // Reads the pixels of the optimised copy next/image already loaded (same
+    // origin, so the canvas is not tainted) rather than fetching the original
+    // again, and only once the figure is near the viewport and the main thread
+    // is idle.
+    const compute = (img: HTMLImageElement) => {
       if (disposed) return;
       vw = Math.min(WORK_W, img.naturalWidth);
       vh = Math.round((img.naturalHeight / img.naturalWidth) * vw);
@@ -455,6 +457,28 @@ export function SurveyLens({
       }
     };
 
+    const whenIdle = (cb: () => void) =>
+      typeof window.requestIdleCallback === "function" ? window.requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 1);
+    const start = () => {
+      const img = frame.querySelector("img");
+      if (!img) return;
+      img
+        .decode()
+        .catch(() => undefined)
+        .then(() => {
+          if (!disposed && img.naturalWidth) whenIdle(() => compute(img));
+        });
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        io.disconnect();
+        start();
+      },
+      { rootMargin: "200px 0px" },
+    );
+    io.observe(fig);
+
     const ro = new ResizeObserver(() => {
       if (vari) resize();
     });
@@ -465,6 +489,7 @@ export function SurveyLens({
       cancelAnimationFrame(raf);
       window.clearTimeout(announceTimer);
       ro.disconnect();
+      io.disconnect();
       frame.removeEventListener("pointermove", onFrameMove);
       frame.removeEventListener("pointerdown", onFrameDown);
       frame.removeEventListener("pointerup", onFrameUp);
@@ -488,7 +513,7 @@ export function SurveyLens({
     >
       <div className="atlas-graticule relative">
         <div ref={frameRef} className={clsx("atlas-lens__frame relative overflow-hidden bg-paper-2", interactive && "cursor-crosshair", frameClassName)}>
-          <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover object-[50%_55%]" />
+          <Image src={src} alt={alt} fill sizes={sizes} {...imageLoading(priority)} className="object-cover object-[50%_55%]" />
           <canvas ref={canvasRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full" />
           <div
             ref={handleRef}

@@ -15,6 +15,23 @@ export interface Enquiry {
 
 export type FieldErrors = Partial<Record<keyof Enquiry, string>>;
 
+/** One message per validated field, shared by the client, the API and the no-JS redirect. */
+export const ERROR_MESSAGES = {
+  name: "Please tell us your name.",
+  email: "Please enter a valid email address.",
+  message: "Please tell us a little more (at least 10 characters).",
+  consent: "Please confirm we may use these details to reply to you.",
+} as const satisfies FieldErrors;
+
+/** Rebuilds field errors from the comma-separated keys the no-JS redirect carries in ?invalid=. */
+export function errorsFromKeys(keys: string | undefined): FieldErrors {
+  const errors: FieldErrors = {};
+  for (const k of (keys ?? "").split(",")) {
+    if (k in ERROR_MESSAGES) errors[k as keyof typeof ERROR_MESSAGES] = ERROR_MESSAGES[k as keyof typeof ERROR_MESSAGES];
+  }
+  return errors;
+}
+
 const INTENTS = new Set(ENQUIRY_INTENTS.map((i) => i.value));
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -37,9 +54,9 @@ export function parseEnquiry(input: Record<string, unknown>): { data: Enquiry; e
     consent: input.consent === true || input.consent === "on" || input.consent === "true",
   };
   const errors: FieldErrors = {};
-  if (data.name.length < 2) errors.name = "Please tell us your name.";
-  if (!EMAIL.test(data.email)) errors.email = "Please enter a valid email address.";
-  if (data.message.length < 10) errors.message = "Please tell us a little more (at least 10 characters).";
-  if (!data.consent) errors.consent = "Please confirm we may use these details to reply to you.";
+  if (data.name.length < 2) errors.name = ERROR_MESSAGES.name;
+  if (!EMAIL.test(data.email)) errors.email = ERROR_MESSAGES.email;
+  if (data.message.length < 10) errors.message = ERROR_MESSAGES.message;
+  if (!data.consent) errors.consent = ERROR_MESSAGES.consent;
   return { data, errors };
 }

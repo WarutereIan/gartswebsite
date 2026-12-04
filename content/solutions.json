@@ -5,6 +5,7 @@
     "productLine": "DIMES suite",
     "tagline": "Multi-project management and M&E in one centralised platform",
     "positioning": "A web-based monitoring and evaluation system that lets organisations plan, track, and report on many projects across regions and countries from a single source of data.",
+    "metaDescription": "A web-based M&E system that lets organisations plan, track and report on many projects across regions and countries from a single source of data.",
     "category": "M&E platform",
     "capability": "digital-systems",
     "sectors": [
@@ -431,7 +432,7 @@
       "Web",
       "WhatsApp"
     ],
-    "externalUrl": "https://jirani.shop/",
+    "externalUrl": "https://jirani-mu.vercel.app/",
     "downloadUrl": null,
     "primaryCta": {
       "label": "Visit platform",
@@ -650,6 +651,7 @@
     "productLine": "DIMES suite",
     "tagline": "Integrated data management for private companies",
     "positioning": "An end-to-end Integrated Data Management Information System that connects a company's ERP, CRM, finance, HR and operations data into one reliable source of truth.",
+    "metaDescription": "An end-to-end Integrated Data Management Information System connecting a company's ERP, CRM, finance, HR and operations data into one reliable source of truth.",
     "category": "Data management platform",
     "capability": "data-intelligence",
     "sectors": [
@@ -726,6 +728,7 @@
     "productLine": "GIS mapping",
     "tagline": "A web GIS portal to integrate, analyse and map spatial data",
     "positioning": "A web-based GIS mapping portal that brings new and existing spatial data on agriculture, natural resources and infrastructure together for aggregation, visualisation and analysis.",
+    "metaDescription": "A web GIS mapping portal that brings new and existing spatial data on agriculture, natural resources and infrastructure together for aggregation and analysis.",
     "category": "GIS portal",
     "capability": "gis-climate",
     "sectors": [

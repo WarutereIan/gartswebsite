@@ -26,7 +26,7 @@ export function organisationJsonLd(): Json {
     description: SITE.description,
     email: org.contact.email,
     telephone: org.contact.phone,
-    address: { "@type": "PostalAddress", postOfficeBoxNumber: org.contact.postal, addressLocality: "Nairobi", addressCountry: "KE" },
+    address: { "@type": "PostalAddress", postOfficeBoxNumber: org.contact.postal.match(/Box\s*(\d+)/i)?.[1] ?? org.contact.postal, addressLocality: "Nairobi", addressCountry: "KE" },
     areaServed: org.countries.map((c) => ({ "@type": "Country", name: c })),
     sameAs: Object.values(org.socials ?? {}).filter(Boolean),
   };

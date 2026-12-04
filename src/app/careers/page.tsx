@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import Link from "next/link";
 import { getInsights } from "@/lib/content";
 import { ENQUIRY_INTENTS } from "@/lib/site";
@@ -12,13 +13,13 @@ import { getOrganisationRecord, plural, sentence } from "@/components/about/data
 const PATH = "/careers";
 const TITLE = "Careers and opportunities";
 const DESCRIPTION =
-  "Work with GARTS Africa as a full-time consultant, associate consultant, research assistant or systems developer. Open to applicants residing in Eastern Africa; engagement is project based.";
+  "Work with GARTS Africa as a full-time or associate consultant, research assistant or systems developer. Open to applicants in Eastern Africa; project based.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: `${TITLE} at GARTS Africa`, description: DESCRIPTION, url: PATH },
+  openGraph: og({ title: `${TITLE} at GARTS Africa`, description: DESCRIPTION, url: PATH }),
 };
 
 const JOIN = ENQUIRY_INTENTS.find((i) => i.value === "careers")!;
@@ -91,7 +92,7 @@ export default function CareersPage() {
                       className="link-line mt-3 inline-flex min-h-11 items-center font-semibold text-accent-text"
                     >
                       {JOIN.label}
-                      <span className="sr-only"> as a {r.title}</span>
+                      <span className="sr-only"> as {/^[aeiou]/i.test(r.title) ? "an" : "a"} {r.title}</span>
                       <span aria-hidden="true">&nbsp;&rarr;</span>
                     </Link>
                   </div>

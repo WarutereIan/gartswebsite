@@ -17,18 +17,21 @@ function mulberry32(seed: number) {
   };
 }
 
+/** Whole units: in the 1000 x 640 viewBox a unit is about a pixel, and decimals only add page weight. */
+const r0 = Math.round;
+
 function closedCurve(points: [number, number][]) {
   // Catmull-Rom to cubic Bezier, closed.
   const n = points.length;
   const p = (i: number) => points[(i + n) % n];
-  let d = `M${points[0][0].toFixed(1)} ${points[0][1].toFixed(1)}`;
+  let d = `M${r0(points[0][0])} ${r0(points[0][1])}`;
   for (let i = 0; i < n; i++) {
     const p0 = p(i - 1), p1 = p(i), p2 = p(i + 1), p3 = p(i + 2);
     const c1x = p1[0] + (p2[0] - p0[0]) / 6;
     const c1y = p1[1] + (p2[1] - p0[1]) / 6;
     const c2x = p2[0] - (p3[0] - p1[0]) / 6;
     const c2y = p2[1] - (p3[1] - p1[1]) / 6;
-    d += `C${c1x.toFixed(1)} ${c1y.toFixed(1)} ${c2x.toFixed(1)} ${c2y.toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+    d += `C${r0(c1x)} ${r0(c1y)} ${r0(c2x)} ${r0(c2y)} ${r0(p2[0])} ${r0(p2[1])}`;
   }
   return d + "Z";
 }
@@ -50,7 +53,9 @@ export function contourPaths(seed = 1, { width = 1000, height = 640, peaks = 3, 
     for (let r = 0; r < rings; r++) {
       const radius = base + step * r;
       const pts: [number, number][] = [];
-      const segs = 48;
+      // 24 points per ring keep the curves smooth (the harmonics go up to 5 waves)
+      // at half the markup of 48; every field is inlined in the HTML and the RSC payload.
+      const segs = 24;
       for (let s = 0; s < segs; s++) {
         const t = (s / segs) * Math.PI * 2;
         let m = 1;

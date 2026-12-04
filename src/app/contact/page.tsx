@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getOrganisation, getSolutions, type Organisation } from "@/lib/content";
 import { CTA, ENQUIRY_INTENTS, SITE, absoluteUrl, type EnquiryIntent } from "@/lib/site";
 import { PageHero } from "@/components/ui/PageHero";
@@ -7,6 +8,7 @@ import { EnquiryForm, type DirectContact } from "@/components/contact/EnquiryFor
 import { ContactAside, type ContactDetails } from "@/components/contact/ContactAside";
 import { PlatformList } from "@/components/contact/PlatformList";
 import { StatusNotice, parseStatus } from "@/components/contact/StatusNotice";
+import { errorsFromKeys } from "@/lib/enquiry/schema";
 
 type Search = Promise<Record<string, string | string[] | undefined>>;
 
@@ -18,8 +20,9 @@ export async function generateMetadata({ searchParams }: { searchParams: Search 
   return {
     title: CTA.conversation.label,
     description,
-    alternates: { canonical: "/contact" },
-    openGraph: { title: `${CTA.conversation.label} | ${SITE.name}`, description, url: "/contact" },
+    // A noindex result page should not also point a canonical at the indexable form.
+    alternates: first(sp.status) ? undefined : { canonical: "/contact" },
+    openGraph: og({ title: `${CTA.conversation.label} | ${SITE.name}`, description, url: "/contact" }),
     // Result pages of the no-JS form path are not worth indexing.
     robots: first(sp.status) ? { index: false, follow: true } : undefined,
   };
@@ -55,6 +58,8 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
     ENQUIRY_INTENTS.find((i) => i.value === intentParam)?.value ?? (solution ? "demo" : "general");
   const topic = cleanTopic(first(sp.topic));
   const status = parseStatus(first(sp.status));
+  // The no-JS path returns the keys of the fields that failed validation.
+  const initialErrors = status === "invalid" ? errorsFromKeys(first(sp.invalid)) : undefined;
 
   const direct: DirectContact = {
     email: c.email,
@@ -91,6 +96,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
             key={`${intent}|${solution?.slug ?? ""}|${topic}|${status ?? ""}`}
             initialIntent={intent}
             initialSent={status === "sent"}
+            initialErrors={initialErrors}
             topic={topic}
             solution={solution ? { slug: solution.slug, name: solution.name } : null}
             contact={direct}

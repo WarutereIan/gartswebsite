@@ -29,9 +29,12 @@ export function SectorsPlate() {
                 <div data-sc-reveal="left" data-sc-reveal-at={`${from} ${to}`}>
                   <Link
                     href={`/sectors/${s.slug}`}
-                    className="group grid gap-x-10 gap-y-2 py-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)_7rem] md:items-baseline md:py-7"
+                    // The reveal wrapper keeps a clip-path after it plays, so the ring is drawn inside the box.
+                    className="group grid gap-x-10 gap-y-2 py-6 focus-visible:outline-offset-[-3px] md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)_7rem] md:items-baseline md:py-7"
                   >
-                    <span className="font-serif text-t-xl leading-[1.05] group-hover:text-accent-text md:text-t-2xl">{s.title}</span>
+                    <span className="font-serif text-t-xl leading-[1.05] group-hover:text-accent-text group-focus-visible:text-accent-text md:text-t-2xl">
+                      {s.title}
+                    </span>
                     <span className="max-w-[52ch] text-[0.95rem] text-ink-soft">{s.summary}</span>
                     <span className="sc-label sc-nums text-ink md:text-right">
                       {n ? (n === 1 ? "1 project" : `${n} projects`) : " "}

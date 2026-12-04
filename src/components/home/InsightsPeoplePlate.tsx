@@ -71,7 +71,7 @@ export function InsightsPeoplePlate() {
                 </div>
               </figure>
             ) : null}
-            <h2 id="people-title" className="mt-8 font-serif text-t-xl leading-[1.1] md:text-t-2xl">
+            <h2 id="people-title" className="mt-8 font-serif text-t-xl leading-[1.1] text-balance md:text-t-2xl">
               The people behind the work
             </h2>
             <p className="mt-4 max-w-[44ch] text-ink-soft">

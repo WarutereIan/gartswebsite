@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getProjects } from "@/lib/content";
 import { PageHero } from "@/components/ui/PageHero";
 import { FactList } from "@/components/ui/FactList";
@@ -9,13 +10,13 @@ import { WorkIndex } from "@/components/work/WorkIndex";
 import { buildFacets, getFeaturedOrdered, recordSummary, sortForIndex, toWorkItem, workCollectionJsonLd } from "@/components/work/data";
 
 const DESCRIPTION =
-  "Evaluations, baselines, third-party monitoring, assessments and digital systems by GARTS Africa in Kenya, Somalia, Ethiopia and beyond. Browse case studies and filter every project by sector, capability, country and type.";
+  "Evaluations, baselines, third-party monitoring, assessments and digital systems by GARTS Africa in Kenya, Somalia, Ethiopia and beyond, by sector and type.";
 
 export const metadata: Metadata = {
   title: "Our work: case studies and projects",
   description: DESCRIPTION,
   alternates: { canonical: "/work" },
-  openGraph: { title: "Our work | GARTS Africa", description: DESCRIPTION, url: "/work" },
+  openGraph: og({ title: "Our work | GARTS Africa", description: DESCRIPTION, url: "/work" }),
 };
 
 type Search = Promise<Record<string, string | string[] | undefined>>;

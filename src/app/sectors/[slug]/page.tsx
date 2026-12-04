@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, share } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { SECTOR_SLUGS, getSector, getSolutionsBySlugs, resolveImage } from "@/lib/content";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
@@ -30,14 +31,12 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const image = resolveImage(sector.image);
   return {
     title: sector.title,
-    description: sector.summary,
+    description: clip(sector.summary),
     alternates: { canonical: path },
-    openGraph: {
-      title: `${sector.title} | GARTS Africa`,
-      description: sector.summary,
-      url: path,
-      ...(image ? { images: [{ url: image.src, width: image.width, height: image.height, alt: image.alt }] } : {}),
-    },
+    ...share(
+      { title: `${sector.title} | GARTS Africa`, description: sector.summary, url: path },
+      image ? { url: image.src, width: image.width, height: image.height, alt: image.alt } : null,
+    ),
   };
 }
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import Link from "next/link";
 import { getTeam } from "@/lib/content";
 import { ENQUIRY_INTENTS } from "@/lib/site";
@@ -14,13 +15,13 @@ import { getDisciplines, getOrganisationRecord, projectImage } from "@/component
 const PATH = "/about/team";
 const TITLE = "Team and experts";
 const DESCRIPTION =
-  "The people and disciplines behind GARTS Africa's work: consultants, research assistants and systems developers across research and evaluation, data systems, GIS, digital systems and renewable energy.";
+  "The people behind GARTS Africa: consultants, research assistants and systems developers in research, evaluation, data systems, GIS, digital systems and energy.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: `${TITLE}: the people and disciplines behind GARTS Africa`, description: DESCRIPTION, url: PATH },
+  openGraph: og({ title: `${TITLE}: the people and disciplines behind GARTS Africa`, description: DESCRIPTION, url: PATH }),
 };
 
 const JOIN = ENQUIRY_INTENTS.find((i) => i.value === "careers")!;

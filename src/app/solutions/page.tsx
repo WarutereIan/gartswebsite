@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getSolutions } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
@@ -12,11 +13,11 @@ export const metadata: Metadata = {
   title: "Solutions: technology that makes complex work simpler",
   description,
   alternates: { canonical: "/solutions" },
-  openGraph: {
+  openGraph: og({
     title: "Solutions: technology that makes complex work simpler | GARTS Africa",
     description,
     url: "/solutions",
-  },
+  }),
 };
 
 export default function SolutionsPage() {

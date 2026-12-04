@@ -2,6 +2,7 @@ import Image from "next/image";
 import clsx from "clsx";
 import type { ResolvedImage } from "@/lib/content";
 import { isScreen } from "@/components/sectors/data";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 /**
  * An image in a fixed frame. Photographs fill the frame on a slow parallax
@@ -28,7 +29,7 @@ export function SectorFrame({
   frameClassName?: string;
   reveal?: boolean;
   parallax?: number;
-  priority?: boolean;
+  priority?: ImagePriority;
   caption?: React.ReactNode;
 }) {
   const contain = isScreen(image);
@@ -53,7 +54,7 @@ export function SectorFrame({
               alt={image.alt}
               fill
               sizes={sizes}
-              priority={priority}
+              {...imageLoading(priority)}
               className={contain ? "object-contain" : "object-cover"}
             />
           </div>

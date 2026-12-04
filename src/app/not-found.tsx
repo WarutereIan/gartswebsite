@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ContourField } from "@/components/ui/ContourField";
+
+export const metadata: Metadata = {
+  title: "Page not found",
+  description: "The page you were looking for could not be found. It may have moved when we rebuilt the site.",
+};
 
 export default function NotFound() {
   return (

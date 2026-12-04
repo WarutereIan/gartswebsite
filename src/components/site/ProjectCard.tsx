@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
 import { PROJECT_TYPE_LABEL, resolveImage, type Project } from "@/lib/content";
+import { isScreen } from "@/components/work/WorkFrame";
 
 /**
  * A project as an atlas entry: same label schema for every project
@@ -22,8 +23,9 @@ export function ProjectCard({ project, className, sizes = "(min-width: 1024px) 3
             sizes={sizes}
             className={clsx(
               "transition-transform duration-300 ease-out-expo group-hover:scale-[1.03]",
-              // Screens, flyers and maps carry text: show them whole rather than cropped.
-              img.kind && img.kind !== "photo" ? "object-contain p-3" : "object-cover",
+              // Screens, flyers and maps carry text: show them whole rather than cropped. Most
+              // project images have no kind, so the same file-name check as the case study applies.
+              isScreen(img) || (img.kind && img.kind !== "photo") ? "object-contain p-3" : "object-cover",
             )}
           />
         ) : (
@@ -38,7 +40,7 @@ export function ProjectCard({ project, className, sizes = "(min-width: 1024px) 3
         {project.year ? <span className="sc-nums">{project.year}</span> : null}
       </p>
       <H className="mt-2 text-t-lg font-semibold leading-snug text-balance">
-        <Link href={`/work/${project.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+        <Link href={`/work/${project.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
           {project.title}
         </Link>
       </H>

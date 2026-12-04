@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, og } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { CAPABILITY_SLUGS, getCapability, getSolutionsBySlugs, resolveImages } from "@/lib/content";
 import { CTA } from "@/lib/site";
@@ -33,9 +34,9 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const path = `/what-we-do/${capability.slug}`;
   return {
     title: capability.title,
-    description: capability.summary,
+    description: clip(capability.summary),
     alternates: { canonical: path },
-    openGraph: { title: `${capability.title} | GARTS Africa`, description: capability.summary, url: path },
+    openGraph: og({ title: `${capability.title} | GARTS Africa`, description: capability.summary, url: path }),
   };
 }
 

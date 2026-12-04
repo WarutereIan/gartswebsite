@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getSectors } from "@/lib/content";
 import { CTA } from "@/lib/site";
 import { PageHero } from "@/components/ui/PageHero";
@@ -11,13 +12,13 @@ import { numberWord, sectorIndexJsonLd } from "@/components/sectors/data";
 
 const TITLE = "Sectors";
 const DESCRIPTION =
-  "Browse GARTS Africa's work by sector: agriculture and food systems, climate and environment, health, nutrition and WASH, governance and humanitarian response, education and social development, and enterprise.";
+  "Our work by sector: agriculture and food systems, climate and environment, health, nutrition and WASH, governance and humanitarian, education and enterprise.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/sectors" },
-  openGraph: { title: `${TITLE}: where our research, data and technology work is applied`, description: DESCRIPTION, url: "/sectors" },
+  openGraph: og({ title: `${TITLE}: where our research, data and technology work is applied`, description: DESCRIPTION, url: "/sectors" }),
 };
 
 export default function SectorsPage() {

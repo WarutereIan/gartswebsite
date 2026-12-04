@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getCapabilities, getCountryFootprint, getFeaturedProjects, getProjects, getSectors, getSolutions } from "@/lib/content";
 import { CTA, SITE, absoluteUrl } from "@/lib/site";
 import { PageHero } from "@/components/ui/PageHero";
@@ -15,13 +16,13 @@ import { getClientLogos, getOrganisationRecord, projectImage } from "@/component
 const PATH = "/about";
 const TITLE = "Who we are";
 const DESCRIPTION =
-  "GARTS Africa (GeoAnalytics Research & Technology Solutions) is a Nairobi-based research, intelligence and technology organisation working across Eastern Africa and the Horn of Africa.";
+  "GARTS Africa (GeoAnalytics Research & Technology Solutions): a Nairobi-based research, intelligence and technology organisation in Eastern Africa and the Horn.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: `${TITLE}: GARTS Africa`, description: DESCRIPTION, url: PATH },
+  openGraph: og({ title: `${TITLE}: GARTS Africa`, description: DESCRIPTION, url: PATH }),
 };
 
 export default function AboutPage() {

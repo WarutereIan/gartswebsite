@@ -7,6 +7,7 @@ import { ScrollCraftRoot } from "@/components/motion/ScrollCraftRoot";
 import { JsonLd, organisationJsonLd } from "@/components/seo/JsonLd";
 import { getCapabilities, getSectors, getSolutions } from "@/lib/content";
 import { SITE } from "@/lib/site";
+import { TWITTER_SITE } from "@/lib/seo";
 
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
 const sans = Manrope({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     locale: SITE.locale,
     url: SITE.url,
   },
-  twitter: { card: "summary_large_image", site: "@gartsafrica" },
+  twitter: { card: "summary_large_image", site: TWITTER_SITE },
 };
 
 export const viewport: Viewport = {

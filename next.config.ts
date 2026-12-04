@@ -44,11 +44,18 @@ function legacyRedirects(): Redirect[] {
 }
 
 const nextConfig: NextConfig = {
+  poweredByHeader: false,
   async redirects() {
     return legacyRedirects();
   },
+  async headers() {
+    // Raw files in /public/images are otherwise served with max-age=0.
+    return [{ source: "/images/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }] }];
+  },
   images: {
     formats: ["image/avif", "image/webp"],
+    // Optimised images keep for 31 days instead of the 4-hour default.
+    minimumCacheTTL: 2678400,
   },
 };
 

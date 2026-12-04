@@ -4,7 +4,6 @@ import clsx from "clsx";
 import { getProjectsBySector, resolveImage, type Sector } from "@/lib/content";
 import { ContourField } from "@/components/ui/ContourField";
 import { isScreen, projectCountLabel } from "@/components/sectors/data";
-import styles from "./SectorIndex.module.css";
 
 /**
  * The six sectors as an editorial index: large serif titles, a one-line
@@ -27,11 +26,11 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
         <h2 id="sector-index-title" className="sr-only">
           Sector index
         </h2>
-        <div className={styles.index}>
-          <ul className={clsx(styles.list, "border-b border-hairline-strong")} data-sc-in data-sc-stagger="60">
+        <div className="sector-index">
+          <ul className="sector-index__list border-b border-hairline-strong" data-sc-in data-sc-stagger="60">
             {rows.map(({ sector, count, image }, i) => (
-              <li key={sector.slug} data-i={i} className={clsx(styles.row, "relative border-t border-hairline-strong")}>
-                <div className={clsx(styles.rowInner, "grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 py-7 sm:gap-x-8 md:py-9")}>
+              <li key={sector.slug} data-i={i} className="sector-index__row relative border-t border-hairline-strong">
+                <div className="sector-index__row-inner grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 py-7 sm:gap-x-8 md:py-9">
                   <div>
                     <h3 className="font-serif text-t-2xl leading-[1.02] text-balance md:text-[clamp(2.6rem,1.6rem+2.6vw,4.1rem)]">
                       <Link
@@ -44,7 +43,7 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
                     <p className="mt-3 max-w-[54ch] text-pretty text-ink-soft">{sector.summary}</p>
                     <p className="sc-label sc-nums mt-4 text-ink">
                       {count ? projectCountLabel(count) : "Explore the sector"}
-                      <span aria-hidden="true" className={clsx(styles.arrow, "ml-2")}>
+                      <span aria-hidden="true" className="sector-index__arrow ml-2">
                         &rarr;
                       </span>
                     </p>
@@ -52,7 +51,7 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
                   {image ? (
                     <div
                       className={clsx(
-                        styles.thumb,
+                        "sector-index__thumb",
                         "relative mt-1 aspect-[4/5] w-20 overflow-hidden rounded-sm sm:w-28",
                         isScreen(image) ? "border border-hairline bg-surface" : "bg-paper-2",
                       )}
@@ -71,9 +70,9 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
             ))}
           </ul>
 
-          <div className={styles.stage} aria-hidden="true">
+          <div className="sector-index__stage" aria-hidden="true">
             <div className="relative h-full w-full overflow-hidden rounded-md bg-paper-2 shadow-e2">
-              <div className={clsx(styles.plate, "absolute inset-0 text-[color:var(--data)]")}>
+              <div className="sector-index__plate absolute inset-0 text-[color:var(--data)]">
                 <ContourField seed={17} peaks={4} rings={11} className="absolute inset-0 h-full w-full opacity-40" />
                 <dl className="absolute inset-x-0 bottom-0 grid grid-cols-2 gap-x-6 border-t border-hairline-strong bg-paper-2 px-6 pb-6 pt-4 text-ink">
                   <div>
@@ -88,7 +87,7 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
               </div>
               {rows.map(({ sector, image }, i) =>
                 image ? (
-                  <div key={sector.slug} data-i={i} className={clsx(styles.layer, isScreen(image) && "bg-surface")}>
+                  <div key={sector.slug} data-i={i} className={clsx("sector-index__layer", isScreen(image) && "bg-surface")}>
                     <Image
                       src={image.src}
                       alt=""

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import Link from "next/link";
 import { getOrganisation } from "@/lib/content";
 import { SITE } from "@/lib/site";
@@ -7,7 +8,7 @@ import { PageHero } from "@/components/ui/PageHero";
 const PATH = "/privacy";
 const TITLE = "Privacy notice";
 const DESCRIPTION =
-  "How GARTS Africa handles the details you send through the enquiry form on this website: what is collected, why, who receives it, how long it is kept and how to contact us.";
+  "How GARTS Africa handles details sent through the enquiry form: what is collected, why, who receives it, how long it is kept and how to contact us.";
 
 /** The date this notice was last changed. Update it with every edit. */
 const UPDATED = "2026-12-04";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: `${TITLE}: GARTS Africa enquiry form`, description: DESCRIPTION, url: PATH },
+  openGraph: og({ title: `${TITLE}: GARTS Africa enquiry form`, description: DESCRIPTION, url: PATH }),
 };
 
 const fmtDate = (iso: string) =>

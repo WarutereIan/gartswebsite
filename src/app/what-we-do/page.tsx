@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { getCapabilities, getSolutions, getSolutionsBySlugs } from "@/lib/content";
 import { CTA } from "@/lib/site";
 import { PageHero } from "@/components/ui/PageHero";
@@ -13,13 +14,13 @@ import { capabilitiesItemListJsonLd, getWorkedExamples } from "@/components/capa
 
 const TITLE = "What we do";
 const DESCRIPTION =
-  "Five connected capabilities: research and advisory, data and information systems, GIS and climate intelligence, digital systems and renewable energy, delivered as consulting engagements or digital products.";
+  "Five connected capabilities: research and advisory, data systems, GIS and climate intelligence, digital systems and renewable energy, as consulting or products.";
 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
   alternates: { canonical: "/what-we-do" },
-  openGraph: { title: `${TITLE}: capabilities and connected delivery`, description: DESCRIPTION, url: "/what-we-do" },
+  openGraph: og({ title: `${TITLE}: capabilities and connected delivery`, description: DESCRIPTION, url: "/what-we-do" }),
 };
 
 /** Products named in the connected delivery diagram, in strategy order. */

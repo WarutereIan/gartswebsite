@@ -1,6 +1,7 @@
 import Image from "next/image";
 import clsx from "clsx";
 import type { ResolvedImage } from "@/lib/content";
+import { imageLoading, type ImagePriority } from "@/components/ui/imageLoading";
 
 /** Interface screenshots read better whole (contained) than cropped. */
 export const isScreen = (img: ResolvedImage) =>
@@ -32,7 +33,7 @@ export function MediaFrame({
   ratio?: number;
   reveal?: boolean;
   parallax?: number;
-  priority?: boolean;
+  priority?: ImagePriority;
   position?: "center" | "top";
   /** "contain" shows the whole image on a surface; defaults to contain for screenshots. */
   fit?: "cover" | "contain";
@@ -66,7 +67,7 @@ export function MediaFrame({
             alt={image.alt}
             fill
             sizes={sizes}
-            priority={priority}
+            {...imageLoading(priority)}
             className={clsx(contain ? "object-contain" : "object-cover", !contain && position === "top" ? "object-top" : "object-center")}
           />
         </div>

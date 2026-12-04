@@ -95,7 +95,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                   <div className="mt-6" data-sc-in>
                     <Meta project={p} />
                     <h3 className="mt-3 font-serif text-t-xl leading-[1.1] text-balance">
-                      <Link href={`/work/${p.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+                      <Link href={`/work/${p.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
                         {p.title}
                       </Link>
                     </h3>
@@ -122,7 +122,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                     <div className="min-w-0">
                       <Meta project={p} />
                       <h4 className="mt-2 text-t-lg font-semibold leading-snug text-balance">
-                        <Link href={`/work/${p.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
+                        <Link href={`/work/${p.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
                           {p.title}
                         </Link>
                       </h4>

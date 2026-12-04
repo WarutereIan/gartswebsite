@@ -42,7 +42,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="grid gap-10 py-12 md:grid-cols-3">
+        <div className="grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-3">
           <address className="not-italic">
             <p className="sc-label">Write</p>
             <a href={`mailto:${org.contact.email}`} className="link-line mt-2 inline-block text-t-lg">
@@ -79,7 +79,7 @@ export function SiteFooter() {
               </li>
             ))}
             <li>
-              <Link href="/privacy" className="link-line">
+              <Link href="/privacy" prefetch={false} className="link-line">
                 Privacy
               </Link>
             </li>
@@ -90,16 +90,17 @@ export function SiteFooter() {
   );
 }
 
+/** Footer links prefetch on hover only: on every page they enter the viewport, and viewport prefetch would fetch all of them. */
 function FooterCol({ title, href, items }: { title: string; href: string; items: { href: string; label: string }[] }) {
   return (
     <div>
-      <Link href={href} className="text-sm font-semibold hover:text-accent">
+      <Link href={href} prefetch={false} className="text-sm font-semibold hover:text-accent">
         {title}
       </Link>
       <ul className="mt-4 space-y-2.5 text-sm text-ink-soft">
         {items.map((i) => (
           <li key={i.href}>
-            <Link href={i.href} className="link-line hover:text-ink">
+            <Link href={i.href} prefetch={false} className="link-line hover:text-ink">
               {i.label}
             </Link>
           </li>

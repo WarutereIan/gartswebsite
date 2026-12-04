@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { og } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PLATES } from "@/components/home/plates";
 import { PlateLegend } from "@/components/home/PlateLegend";
@@ -12,17 +13,16 @@ import { ApproachPlate } from "@/components/home/ApproachPlate";
 import { InsightsPeoplePlate } from "@/components/home/InsightsPeoplePlate";
 import { EnquiryLegend } from "@/components/home/EnquiryLegend";
 import { absoluteUrl, SITE } from "@/lib/site";
-import "@/components/home/home.css";
 
 const TITLE = `${SITE.name}: turning knowledge into action`;
 const DESCRIPTION =
-  "Research, data intelligence and technology for organisations shaping a more sustainable, informed and resilient Africa. Evaluations, GIS, data systems and digital platforms across Eastern Africa and the Horn.";
+  "Research, data intelligence and technology for a more sustainable, informed and resilient Africa: evaluations, GIS, data systems and digital platforms.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESCRIPTION,
   alternates: { canonical: "/" },
-  openGraph: { title: TITLE, description: DESCRIPTION, url: "/", type: "website" },
+  openGraph: og({ title: TITLE, description: DESCRIPTION, url: "/", type: "website" }),
 };
 
 function websiteJsonLd() {

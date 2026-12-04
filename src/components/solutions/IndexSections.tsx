@@ -78,12 +78,12 @@ export function SolutionsHero() {
             ) : null}
             {mid ? (
               <div className="absolute left-0 top-[36%] w-[70%]" data-sc-parallax="0.3">
-                <BrowserFrame image={mid} sizes="(min-width: 1024px) 42vw, 80vw" priority className="shadow-e3" />
+                <BrowserFrame image={mid} sizes="(min-width: 1024px) 42vw, 80vw" priority="eager" className="shadow-e3" />
               </div>
             ) : null}
             {front ? (
               <div className="absolute bottom-[2%] right-[5%] w-[22%]" data-sc-parallax="1.1">
-                <PhoneFrame image={front} sizes="(min-width: 1024px) 13vw, 26vw" priority />
+                <PhoneFrame image={front} sizes="(min-width: 1024px) 13vw, 26vw" priority="eager" />
               </div>
             ) : null}
           </div>

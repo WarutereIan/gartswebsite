@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { clip, share } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getInsight, getInsights, getProjectsByUrls, resolveImages } from "@/lib/content";
 import { ENQUIRY_INTENTS } from "@/lib/site";
@@ -23,17 +24,19 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const path = `/insights/${insight.slug}`;
   const [image] = resolveImages(insight.images);
   return {
-    title: metaTitle(insight.title, KIND_LABEL[insight.kind].toLowerCase()),
-    description: insight.summary,
+    title: metaTitle(insight.metaTitle ?? insight.title, KIND_LABEL[insight.kind].toLowerCase()),
+    description: insight.metaDescription ?? clip(insight.summary),
     alternates: { canonical: path },
-    openGraph: {
-      type: "article",
-      title: `${insight.title} | GARTS Africa`,
-      description: insight.summary,
-      url: path,
-      ...(insight.date ? { publishedTime: insight.date } : {}),
-      ...(image ? { images: [{ url: image.src, width: image.width, height: image.height, alt: image.alt }] } : {}),
-    },
+    ...share(
+      {
+        type: "article",
+        title: `${insight.title} | GARTS Africa`,
+        description: insight.summary,
+        url: path,
+        ...(insight.date ? { publishedTime: insight.date } : {}),
+      },
+      image ? { url: image.src, width: image.width, height: image.height, alt: image.alt } : null,
+    ),
   };
 }
 
