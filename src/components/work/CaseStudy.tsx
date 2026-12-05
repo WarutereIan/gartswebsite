@@ -11,6 +11,7 @@ import {
 } from "@/lib/content";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { ContourField } from "@/components/ui/ContourField";
+import { siteContentWidth, titleSize } from "@/components/ui/titleSize";
 import { FactList } from "@/components/ui/FactList";
 import { ProjectCard } from "@/components/site/ProjectCard";
 import { SolutionCard } from "@/components/site/SolutionCard";
@@ -21,11 +22,10 @@ import { slugSeed } from "@/components/work/data";
 
 const plural = (n: number, one: string, many: string) => (n === 1 ? one : many);
 
-/** Hero headline size by title length, so long project titles stay at two lines on desktop. */
-function titleSize(title: string) {
-  if (title.length <= 56) return "max-w-[22ch] text-t-2xl md:text-t-3xl";
-  if (title.length <= 92) return "text-t-2xl md:text-[clamp(2.4rem,1.5rem+2.3vw,3.6rem)]";
-  return "text-[clamp(1.9rem,1.5rem+1.6vw,2.4rem)] md:text-[clamp(2.2rem,1.4rem+1.9vw,3.1rem)]";
+/** Hero headline size: the largest step that keeps the title to two lines across the hero's full width (22ch at the large step). */
+function caseTitle(title: string) {
+  const t = titleSize(title, { width: siteContentWidth, steps: ["lg", "md", "sm"], capCh: { lg: 22 } });
+  return clsx(t.className, t.step === "lg" && "max-w-[22ch]");
 }
 
 function isUrl(value: string) {
@@ -40,7 +40,7 @@ function InlineLinks({ items }: { items: { href: string; label: string }[] }) {
   return (
     <span className="flex flex-col gap-1">
       {items.map((i) => (
-        <Link key={i.href} href={i.href} className="link-line w-fit hover:text-accent-text">
+        <Link key={i.href} href={i.href} prefetch={false} className="link-line w-fit hover:text-accent-text">
           {i.label}
         </Link>
       ))}
@@ -92,9 +92,9 @@ export function CaseHero({ project, thin }: { project: Project; thin: boolean })
           <span aria-hidden="true"> / </span>
           {PROJECT_TYPE_LABEL[project.type]}
         </p>
-        <h1 className={clsx("sc-display mt-5 leading-[1.02]", titleSize(project.title))}>{project.title}</h1>
+        <h1 className={clsx("sc-display mt-5 leading-[1.02]", caseTitle(project.title))}>{project.title}</h1>
         <div className="mt-10 grid gap-10 md:mt-14 lg:grid-cols-12 lg:gap-x-12">
-          <p className="sc-lede max-w-[44ch] text-ink-soft lg:col-span-5">{project.summary}</p>
+          <p className="sc-lede max-w-measure-caption text-ink-soft lg:col-span-5">{project.summary}</p>
           <div className="lg:col-span-7 lg:col-start-6 xl:col-span-6 xl:col-start-7">
             <h2 className="sr-only">Project details</h2>
             <FactList items={legend} columns={2} className="grid-cols-2 gap-x-5 sm:gap-x-8" />
@@ -148,9 +148,9 @@ function Prose({ paragraphs, lead = false }: { paragraphs: string[]; lead?: bool
         <p
           key={i}
           className={clsx(
-            "max-w-[65ch] text-pretty",
+            "max-w-measure text-pretty",
             i > 0 && "mt-5",
-            lead && i === 0 ? "font-serif text-t-lg leading-[1.35] md:text-[1.6rem]" : "text-t-base leading-[1.7]",
+            lead && i === 0 ? "type-lead" : "text-t-base leading-[1.7]",
           )}
         >
           {p}
@@ -165,7 +165,18 @@ function Prose({ paragraphs, lead = false }: { paragraphs: string[]; lead?: bool
  * with a sticky contents rail; thin records get the same text under plainer
  * headings and no rail. Headings render only where the record has text.
  */
-export function CaseNarrative({ project, images, thin }: { project: Project; images: ResolvedImage[]; thin: boolean }) {
+export function CaseNarrative({
+  project,
+  images,
+  thin,
+  afterFigure = false,
+}: {
+  project: Project;
+  images: ResolvedImage[];
+  thin: boolean;
+  /** The lead figure sits directly above: open with a full chapter break so its caption is not read as the brief's. */
+  afterFigure?: boolean;
+}) {
   const [a, b, ...rest] = images;
   const chapters: Chapter[] = (
     thin
@@ -197,11 +208,11 @@ export function CaseNarrative({ project, images, thin }: { project: Project; ima
 
   return (
     <section className="ground-paper" aria-label={thin ? "About this project" : "Case study"}>
-      <div className={clsx("mx-auto max-w-site px-gutter pb-section", thin ? "pt-4" : "pt-8 md:pt-12")}>
+      <div className={clsx("mx-auto max-w-site px-gutter pb-section", afterFigure ? "pt-16 md:pt-24" : thin ? "pt-4" : "pt-8 md:pt-12")}>
         <div className="grid gap-10 lg:grid-cols-[12rem_minmax(0,1fr)] lg:gap-x-16 xl:grid-cols-[14rem_minmax(0,1fr)] xl:gap-x-24">
           {thin ? (
             <aside aria-label="About this record">
-              <p className="max-w-[60ch] border-l border-hairline-strong pl-5 text-sm leading-relaxed text-ink-soft lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:mt-3">
+              <p className="max-w-measure-caption border-l border-hairline-strong pl-5 type-body-sm leading-relaxed text-ink-soft lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:mt-3">
                 A short project record: the published detail here is limited, so this page sets out only what is on file. Ask us if you need more on its scope or methods.
               </p>
             </aside>
@@ -212,7 +223,7 @@ export function CaseNarrative({ project, images, thin }: { project: Project; ima
                 <ol className="mt-4 border-l border-hairline">
                   {contents.map((c) => (
                     <li key={c.id}>
-                      <a href={`#${c.id}`} className="block py-1.5 pl-4 text-sm text-ink-soft hover:text-ink focus-visible:text-ink">
+                      <a href={`#${c.id}`} className="block py-1.5 pl-4 text-t-sm text-ink-soft hover:text-ink focus-visible:text-ink">
                         {c.title}
                       </a>
                     </li>
@@ -415,7 +426,7 @@ export function CaseRelated({ projects, sameGround = false }: { projects: Projec
           <h2 id="related" className="sc-display scroll-mt-[calc(var(--header-h)+2rem)] text-t-2xl md:text-t-3xl" data-sc-in>
             Related work
           </h2>
-          <Link href="/work#index" className="link-line inline-flex min-h-11 items-center text-[0.95rem] font-semibold text-accent-text">
+          <Link href="/work#index" className="link-line inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
             Browse every project<span aria-hidden="true">&nbsp;&rarr;</span>
           </Link>
         </div>

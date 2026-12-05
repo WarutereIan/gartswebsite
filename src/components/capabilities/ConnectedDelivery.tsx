@@ -1,7 +1,6 @@
 import Link from "next/link";
 import type { Capability, Solution } from "@/lib/content";
 import { ContourField } from "@/components/ui/ContourField";
-import { darkHairlines } from "@/components/capabilities/darkHairlines";
 
 /**
  * The connected delivery architecture, drawn as real markup: an ordered list
@@ -70,14 +69,14 @@ function Port({ side }: { side: "left" | "right" }) {
 
 export function ConnectedDelivery({ capabilities, products }: { capabilities: Capability[]; products: Solution[] }) {
   return (
-    <section className="ground-midnight relative isolate overflow-hidden" style={darkHairlines} aria-labelledby="connected-delivery-title">
+    <section className="ground-midnight relative isolate overflow-hidden" aria-labelledby="connected-delivery-title">
       <ContourField seed={21} className="absolute -left-[20%] bottom-0 -z-10 h-[70%] w-[80%] text-[color:var(--data)] opacity-[0.12]" />
       <div className="mx-auto max-w-site px-gutter py-section">
         <div data-sc-in>
           <h2 id="connected-delivery-title" className="sc-display max-w-[20ch] text-t-2xl md:text-t-3xl">
             Five capabilities, two ways in, <em>one result.</em>
           </h2>
-          <p className="sc-body mt-6 max-w-[58ch] text-t-base">
+          <p className="sc-body mt-6 max-w-measure text-t-base">
             Each capability can be commissioned on its own, and they are built to work together. Whether you engage us
             for a consulting assignment or through one of our digital products, the work is held to the same outcome.
           </p>
@@ -124,17 +123,17 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
                   <li className="relative flex flex-col justify-center rounded-md border border-hairline-strong bg-surface p-6 shadow-e1">
                     <Port side="left" />
                     <Port side="right" />
-                    <p className="font-serif text-t-xl leading-tight">Consulting engagements</p>
-                    <p className="mt-2 text-sm text-ink-soft">Projects, research, implementation and advisory.</p>
+                    <p className="type-card-title leading-tight">Consulting engagements</p>
+                    <p className="mt-2 type-body-sm text-ink-soft">Projects, research, implementation and advisory.</p>
                   </li>
                   <li className="relative flex flex-col justify-center rounded-md border border-hairline-strong bg-surface p-6 shadow-e1">
                     <Port side="left" />
                     <Port side="right" />
-                    <p className="font-serif text-t-xl leading-tight">Digital products</p>
-                    <p className="mt-2 text-sm text-ink-soft">
+                    <p className="type-card-title leading-tight">Digital products</p>
+                    <p className="mt-2 type-body-sm text-ink-soft">
                       {products.map((p, i) => (
                         <span key={p.slug}>
-                          <Link href={`/solutions/${p.slug}`} className="link-line text-ink hover:text-accent-text">
+                          <Link href={`/solutions/${p.slug}`} className="link-inline text-ink hover:text-accent-text">
                             {p.name}
                           </Link>
                           {i < products.length - 1 ? ", " : " "}
@@ -142,7 +141,7 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
                       ))}
                       <span className="whitespace-nowrap">
                         and{" "}
-                        <Link href="/solutions" className="link-line text-ink hover:text-accent-text">
+                        <Link href="/solutions" className="link-inline text-ink hover:text-accent-text">
                           more
                         </Link>
                         .

@@ -40,7 +40,7 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
                         {sector.title}
                       </Link>
                     </h3>
-                    <p className="mt-3 max-w-[54ch] text-pretty text-ink-soft">{sector.summary}</p>
+                    <p className="mt-3 max-w-measure text-pretty text-ink-soft">{sector.summary}</p>
                     <p className="sc-label sc-nums mt-4 text-ink">
                       {count ? projectCountLabel(count) : "Explore the sector"}
                       <span aria-hidden="true" className="sector-index__arrow ml-2">

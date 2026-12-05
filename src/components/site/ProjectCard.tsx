@@ -2,7 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
 import { PROJECT_TYPE_LABEL, resolveImage, type Project } from "@/lib/content";
+import { ContourField } from "@/components/ui/ContourField";
 import { isScreen } from "@/components/work/WorkFrame";
+import { slugSeed } from "@/components/work/data";
 
 /**
  * A project as an atlas entry: same label schema for every project
@@ -29,9 +31,8 @@ export function ProjectCard({ project, className, sizes = "(min-width: 1024px) 3
             )}
           />
         ) : (
-          <div className="absolute inset-0 grid place-items-center text-ink-soft">
-            <span className="sc-label">{PROJECT_TYPE_LABEL[project.type]}</span>
-          </div>
+          // No image on record: the project's own seeded contour plate, as on /work and the featured strip.
+          <ContourField seed={slugSeed(project.slug)} peaks={2} rings={7} className="absolute inset-0 h-full w-full text-[color:var(--data)] opacity-40" />
         )}
       </div>
       <p className="sc-label mt-4 flex flex-wrap gap-x-3">
@@ -39,12 +40,12 @@ export function ProjectCard({ project, className, sizes = "(min-width: 1024px) 3
         {place ? <span>{place}</span> : null}
         {project.year ? <span className="sc-nums">{project.year}</span> : null}
       </p>
-      <H className="mt-2 text-t-lg font-semibold leading-snug text-balance">
+      <H className="mt-2 type-list-title">
         <Link href={`/work/${project.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
           {project.title}
         </Link>
       </H>
-      <p className="mt-2 text-sm text-ink-soft">{project.summary}</p>
+      <p className="mt-2 max-w-measure type-body-sm text-ink-soft">{project.summary}</p>
     </article>
   );
 }

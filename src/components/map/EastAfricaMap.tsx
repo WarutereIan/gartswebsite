@@ -88,7 +88,7 @@ export function EastAfricaMap({
           return (
             <span key={c.id} className="atlas-map__label" style={{ left: pct(x, VW), top: pct(y, VH) }}>
               <span className="font-semibold">{c.name}</span>
-              <span className="sc-nums ml-1.5 font-mono text-[0.92em]">{counts.get(c.name)}</span>
+              <span className="sc-nums ml-1.5 font-mono">{counts.get(c.name)}</span>
             </span>
           );
         })}

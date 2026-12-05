@@ -15,7 +15,7 @@ export function SectorsPlate() {
           <h2 id="sectors-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl">
             The sectors we work in
           </h2>
-          <p className="max-w-[40ch] text-ink-soft">The same capabilities, applied to the problems of each sector. Counts are recorded projects.</p>
+          <p className="max-w-measure-caption text-ink-soft">The same capabilities, applied to the problems of each sector. Counts are recorded projects.</p>
         </div>
 
         <ul className="mt-12 border-b border-hairline-strong md:mt-16">
@@ -35,7 +35,7 @@ export function SectorsPlate() {
                     <span className="font-serif text-t-xl leading-[1.05] group-hover:text-accent-text group-focus-visible:text-accent-text md:text-t-2xl">
                       {s.title}
                     </span>
-                    <span className="max-w-[52ch] text-[0.95rem] text-ink-soft">{s.summary}</span>
+                    <span className="max-w-measure type-body-sm text-ink-soft">{s.summary}</span>
                     <span className="sc-label sc-nums text-ink md:text-right">
                       {n ? (n === 1 ? "1 project" : `${n} projects`) : " "}
                       <span aria-hidden="true" className="ml-2 inline-block transition-transform duration-200 group-hover:translate-x-1">

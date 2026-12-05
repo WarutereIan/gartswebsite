@@ -62,7 +62,7 @@ export function EnquiryLegend() {
           <h2 id="enquiry-title" className="sc-display mt-5 max-w-[13ch] text-t-2xl md:text-t-3xl">
             Where would you like to start?
           </h2>
-          <p className="mt-6 max-w-[40ch] text-ink-soft">
+          <p className="mt-6 max-w-measure-caption text-ink-soft">
             Pick a route. It travels with you into the enquiry form, so the right people read it first.
           </p>
         </div>
@@ -74,7 +74,7 @@ export function EnquiryLegend() {
                 <KeySymbol intent={r.intent} />
                 <span>
                   <span className="block text-t-lg font-semibold leading-tight group-hover:text-accent">{r.label}</span>
-                  <span className="mt-1.5 block max-w-[52ch] text-[0.95rem] text-ink-soft">{hints.get(r.intent)}</span>
+                  <span className="mt-1.5 block max-w-measure type-body-sm text-ink-soft">{hints.get(r.intent)}</span>
                 </span>
                 <span aria-hidden="true" className="text-t-lg text-accent transition-transform duration-200 group-hover:translate-x-1">
                   &rarr;

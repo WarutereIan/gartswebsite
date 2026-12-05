@@ -4,7 +4,6 @@ import clsx from "clsx";
 import { PROJECT_TYPE_LABEL, getCapabilities, resolveImage, type Capability, type Insight, type Project, type ResolvedImage, type Solution } from "@/lib/content";
 import { MediaFrame, isScreen } from "@/components/capabilities/MediaFrame";
 import { ContourField } from "@/components/ui/ContourField";
-import { darkHairlines } from "@/components/capabilities/darkHairlines";
 import { ProjectCard } from "@/components/site/ProjectCard";
 import { SolutionCard } from "@/components/site/SolutionCard";
 
@@ -46,7 +45,7 @@ export function CapabilityOverview({ capability, images }: { capability: Capabil
           <h2 id="overview-title" className="sc-label">
             What {capability.title} covers
           </h2>
-          <p className="mt-5 font-serif text-t-lg leading-[1.28] text-pretty md:text-[1.7rem]">{first}</p>
+          <p className="type-lead mt-5">{first}</p>
           {rest.map((p) => (
             <p key={p.slice(0, 32)} className="sc-body mt-5">
               {p}
@@ -146,7 +145,7 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
                   data-sc-in
                 >
                   <dt className="font-serif text-t-xl leading-[1.08] text-balance">{s.title}</dt>
-                  <dd className="max-w-[58ch] text-pretty text-ink-soft md:pt-1.5">{s.body}</dd>
+                  <dd className="max-w-measure text-pretty text-ink-soft md:pt-1.5">{s.body}</dd>
                 </div>
               ))}
             </dl>
@@ -155,7 +154,6 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
           {capability.deliverables.length ? (
             <aside
               aria-labelledby="deliverables-title"
-              style={darkHairlines}
               className="ground-forest relative isolate self-start overflow-hidden rounded-lg p-8 shadow-e2 md:p-10 lg:sticky lg:top-[calc(var(--header-h)+2rem)]"
               data-sc-in
             >
@@ -163,14 +161,14 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
               <h3 id="deliverables-title" className="font-serif text-t-xl leading-tight">
                 Deliverables
               </h3>
-              <p className="mt-2 text-sm text-ink-soft">What you hold at the end of the work.</p>
+              <p className="mt-2 type-body-sm text-ink-soft">What you hold at the end of the work.</p>
               <ul className="mt-6 space-y-3.5">
                 {capability.deliverables.map((d) => (
                   <li key={d} className="flex gap-3 leading-snug">
                     <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" className="mt-1 size-4 shrink-0 text-accent">
                       <path d="M2.5 8.5 6.5 12 13.5 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
-                    <span>{d}</span>
+                    <span className="min-w-0">{d}</span>
                   </li>
                 ))}
               </ul>
@@ -192,7 +190,7 @@ export function CapabilityMethods({ capability }: { capability: Capability }) {
   const short = methods.reduce((n, m) => n + m.length, 0) / methods.length < 20;
   const cols = clsx(short && methods.length >= 10 && "columns-2", methods.length >= 12 ? "sm:columns-2 lg:columns-3" : "sm:columns-2");
   return (
-    <section className="ground-midnight relative isolate overflow-hidden" style={darkHairlines} aria-labelledby="methods-title">
+    <section className="ground-midnight relative isolate overflow-hidden" aria-labelledby="methods-title">
       <ContourField seed={capability.slug.length * 13} className="absolute -right-[15%] top-0 -z-10 h-full w-[70%] text-[color:var(--data)] opacity-[0.1]" />
       <div className="mx-auto max-w-site px-gutter py-section">
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 border-b border-hairline-strong pb-6" data-sc-in>
@@ -200,7 +198,7 @@ export function CapabilityMethods({ capability }: { capability: Capability }) {
             <h2 id="methods-title" className="sc-display text-t-2xl md:text-t-3xl">
               Methods and tools
             </h2>
-            <p className="sc-body mt-4 max-w-[52ch]">The methods, standards and technology this work draws on, set out as a legend.</p>
+            <p className="sc-body mt-4 max-w-measure">The methods, standards and technology this work draws on, set out as a legend.</p>
           </div>
           <p className="sc-label sc-nums">
             Legend · {methods.length} {methods.length === 1 ? "entry" : "entries"}
@@ -208,9 +206,9 @@ export function CapabilityMethods({ capability }: { capability: Capability }) {
         </div>
         <ul className={clsx("mt-2 gap-x-12", cols)} data-sc-in data-sc-stagger="30">
           {methods.map((m) => (
-            <li key={m} className="flex break-inside-avoid items-start gap-3 border-b border-hairline py-3.5 text-[0.95rem] leading-snug">
+            <li key={m} className="flex break-inside-avoid items-start gap-3 border-b border-hairline py-3.5 text-t-sm leading-snug">
               <span aria-hidden="true" className="mt-[0.45em] h-[2px] w-4 shrink-0 bg-[color:var(--data)]" />
-              <span>{m}</span>
+              <span className="min-w-0">{m}</span>
             </li>
           ))}
         </ul>
@@ -236,7 +234,7 @@ export function CapabilitySolutions({ solutions }: { solutions: Solution[] }) {
           <h2 id="solutions-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl">
             Related solutions
           </h2>
-          <p className="sc-body mt-5 max-w-[56ch]">GARTS platforms where this capability is put into practice, each with its own page.</p>
+          <p className="sc-body mt-5 max-w-measure">GARTS platforms where this capability is put into practice, each with its own page.</p>
         </div>
         {n === 1 ? (
           <div className="mt-12 max-w-2xl md:mt-16" data-sc-in>
@@ -328,7 +326,7 @@ export function CapabilityProjects({ capability, projects }: { capability: Capab
                           </Link>
                         </h4>
                       </div>
-                      <p className="max-w-[60ch] text-sm text-ink-soft md:pt-6">{p.summary}</p>
+                      <p className="max-w-measure type-body-sm text-ink-soft md:pt-6">{p.summary}</p>
                     </article>
                   </li>
                 );
@@ -353,7 +351,7 @@ export function CapabilityInsights({ capability, insights }: { capability: Capab
             <h2 id="insights-title" className="sc-display max-w-[18ch] text-t-2xl md:text-t-3xl">
               Maps and dashboards
             </h2>
-            <p className="sc-body mt-5 max-w-[56ch]">Published outputs from {capability.title} work, each with its own page.</p>
+            <p className="sc-body mt-5 max-w-measure">Published outputs from {capability.title} work, each with its own page.</p>
           </div>
           <Link
             href="/insights"
@@ -368,7 +366,7 @@ export function CapabilityInsights({ capability, insights }: { capability: Capab
             const year = i.date?.slice(0, 4);
             return (
               <li key={i.slug} className="border-t border-hairline">
-                <article className="group relative grid grid-cols-[6.5rem_minmax(0,1fr)] gap-5 py-6 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-7">
+                <article className="group relative grid grid-cols-[min(6.5rem,40%)_minmax(0,1fr)] gap-5 py-6 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-7">
                   <div className="relative aspect-[4/3] overflow-hidden rounded-sm border border-hairline bg-surface">
                     {img ? (
                       <Image
@@ -392,7 +390,7 @@ export function CapabilityInsights({ capability, insights }: { capability: Capab
                         {i.title}
                       </Link>
                     </h3>
-                    <p className="mt-2 line-clamp-3 text-sm text-ink-soft">{i.summary}</p>
+                    <p className="mt-2 line-clamp-3 type-body-sm text-ink-soft">{i.summary}</p>
                   </div>
                 </article>
               </li>

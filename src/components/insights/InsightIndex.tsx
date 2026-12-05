@@ -108,12 +108,12 @@ function KindButton({ pressed, onClick, label, count }: { pressed: boolean; onCl
       aria-pressed={pressed}
       onClick={onClick}
       className={clsx(
-        "pressable inline-flex min-h-11 items-center gap-2 rounded-sm border px-4 text-[0.95rem] font-semibold",
+        "pressable inline-flex min-h-11 items-center gap-2 rounded-sm border px-4 text-t-sm font-semibold",
         pressed ? "border-forest bg-forest text-paper" : "border-hairline-strong text-ink hover:border-ink",
       )}
     >
       {label}
-      <span className={clsx("sc-nums text-sm font-medium", pressed ? "text-paper/75" : "text-ink-soft")}>{count}</span>
+      <span className={clsx("sc-nums text-t-sm font-medium", pressed ? "text-paper/75" : "text-ink-soft")}>{count}</span>
     </button>
   );
 }
@@ -152,8 +152,8 @@ function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
             {item.title}
           </Link>
         </h3>
-        <p className="mt-5 max-w-[52ch] text-t-base leading-relaxed text-ink-soft text-pretty">{item.summary}</p>
-        <p className="mt-6 text-[0.95rem] font-semibold text-accent-text" aria-hidden="true">
+        <p className="mt-5 max-w-measure text-t-base leading-relaxed text-ink-soft text-pretty">{item.summary}</p>
+        <p className="mt-6 text-t-sm font-semibold text-accent-text" aria-hidden="true">
           {item.interactive
             ? `Open the interactive ${item.kindLabel.toLowerCase()}`
             : item.image && (item.kind === "map" || item.kind === "dashboard")
@@ -183,12 +183,12 @@ function ArchiveRow({ item, first }: { item: InsightItem; first: boolean }) {
           {item.date ? <time dateTime={item.date}>{item.dateShort}</time> : null}
           {item.interactive ? <span className="text-[color:var(--data)]">Interactive</span> : null}
         </p>
-        <h4 className="mt-2.5 font-serif text-[1.55rem] leading-[1.1] text-balance md:text-[1.85rem]">
+        <h4 className="mt-2.5 type-list-title">
           <Link href={`/insights/${item.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
             {item.title}
           </Link>
         </h4>
-        <p className="mt-3 max-w-[60ch] text-[0.98rem] leading-relaxed text-ink-soft text-pretty">{item.summary}</p>
+        <p className="mt-3 max-w-measure type-body-sm leading-relaxed text-ink-soft text-pretty">{item.summary}</p>
       </div>
       <div className="relative aspect-square self-start overflow-hidden rounded-sm border border-hairline bg-surface sm:aspect-[4/3]">
         {item.image ? (

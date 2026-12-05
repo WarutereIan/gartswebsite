@@ -62,7 +62,7 @@ export default async function CaseStudyPage({ params }: { params: Params }) {
       <article>
         <CaseHero project={project} thin={thin} />
         {lead ? <CaseLeadImage image={lead} /> : null}
-        <CaseNarrative project={project} images={narrativeImages} thin={thin} />
+        <CaseNarrative project={project} images={narrativeImages} thin={thin} afterFigure={Boolean(lead)} />
         {facts.length ? <CaseFigures facts={facts} compact={thin} /> : null}
         <CaseMethods project={project} sameGround={!figuresSunken} />
       </article>

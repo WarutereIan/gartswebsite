@@ -1,4 +1,3 @@
-import type { CSSProperties } from "react";
 import {
   getProjects,
   getProjectsBySector,
@@ -71,15 +70,6 @@ export function numberWord(n: number, capitalise = false) {
 export function projectCountLabel(n: number) {
   return n === 1 ? "1 project" : `${n} projects`;
 }
-
-/**
- * Hairline tokens are computed on :root from the paper ink; on a dark ground
- * they need restating so lines are keyed to that ground's ink.
- */
-export const darkHairlines = {
-  "--sc-hairline": "color-mix(in oklab, var(--sc-ink) 14%, transparent)",
-  "--sc-hairline-strong": "color-mix(in oklab, var(--sc-ink) 26%, transparent)",
-} as CSSProperties;
 
 /* JSON-LD -------------------------------------------------------------------- */
 

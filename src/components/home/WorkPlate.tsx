@@ -23,7 +23,7 @@ function Teaser({ p, compact = false }: { p: Project; compact?: boolean }) {
       {rows.map((r) => (
         <div key={r.label} className="grid gap-x-6 gap-y-1 sm:grid-cols-[6.5rem_minmax(0,1fr)]">
           <dt className="sc-label pt-[0.2em]">{r.label}</dt>
-          <dd className={clsx("max-w-[54ch] text-ink-soft", compact && "text-[0.95rem]")}>{r.text}</dd>
+          <dd className={clsx("max-w-measure text-ink-soft", compact && "type-body-sm")}>{r.text}</dd>
         </div>
       ))}
     </dl>
@@ -48,7 +48,7 @@ export function WorkPlate() {
           <h2 id="work-title" className="sc-display text-t-2xl md:text-t-3xl">
             Selected work
           </h2>
-          <Link href="/work" className="link-line inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+          <Link href="/work" className="link-line inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
             All projects<span aria-hidden="true">&nbsp;&rarr;</span>
           </Link>
         </div>
@@ -62,7 +62,7 @@ export function WorkPlate() {
                   <Image src={leadImg.src} alt={leadImg.alt} fill sizes="(min-width: 1024px) 44vw, 100vw" className="object-cover" />
                 </div>
               </div>
-              <figcaption className="mt-3 text-sm text-ink-soft">{leadImg.alt}.</figcaption>
+              <figcaption className="mt-3 type-body-sm text-ink-soft">{leadImg.alt}.</figcaption>
             </figure>
           ) : null}
           <div className="lg:pt-10" data-sc-in>
@@ -76,7 +76,7 @@ export function WorkPlate() {
                 {lead.title}
               </Link>
             </h3>
-            {lead.client ? <p className="mt-3 text-sm text-ink-soft">For {lead.client}</p> : null}
+            {lead.client ? <p className="mt-3 type-body-sm text-ink-soft">For {lead.client}</p> : null}
             <Teaser p={lead} />
             <Link href={`/work/${lead.slug}`} className="link-line mt-8 inline-flex min-h-11 items-center font-semibold text-accent-text">
               Read the case study<span aria-hidden="true">&nbsp;&rarr;</span>
@@ -96,7 +96,7 @@ export function WorkPlate() {
                   <div className="overflow-hidden rounded-md border border-hairline bg-surface" data-sc-reveal="up" data-sc-reveal-at="0.3 0.5">
                     <Image src={secondImg.src} alt={secondImg.alt} width={secondImg.width} height={secondImg.height} sizes="(min-width: 1024px) 36vw, 100vw" className="h-auto w-full" />
                   </div>
-                  <figcaption className="mt-3 text-sm text-ink-soft">{secondImg.alt}.</figcaption>
+                  <figcaption className="mt-3 type-body-sm text-ink-soft">{secondImg.alt}.</figcaption>
                 </figure>
               ) : null}
             </div>
@@ -106,12 +106,12 @@ export function WorkPlate() {
                   <span key={m}>{m}</span>
                 ))}
               </p>
-              <h3 id={`work-${second.slug}`} className="mt-3 max-w-[26ch] font-serif text-t-xl leading-[1.1]">
+              <h3 id={`work-${second.slug}`} className="mt-3 max-w-[26ch] type-card-title">
                 <Link href={`/work/${second.slug}`} className="link-line hover:text-accent-text">
                   {second.title}
                 </Link>
               </h3>
-              {second.client ? <p className="mt-3 text-sm text-ink-soft">For {second.client}</p> : null}
+              {second.client ? <p className="mt-3 type-body-sm text-ink-soft">For {second.client}</p> : null}
               <Teaser p={second} compact />
               <Link href={`/work/${second.slug}`} className="link-line mt-7 inline-flex min-h-11 items-center font-semibold text-accent-text">
                 Read the case study<span aria-hidden="true">&nbsp;&rarr;</span>
@@ -132,7 +132,7 @@ export function WorkPlate() {
                         <span key={m}>{m}</span>
                       ))}
                     </span>
-                    <span className="mt-1.5 block max-w-[46ch] font-semibold leading-snug text-balance group-hover:text-accent-text">{p.title}</span>
+                    <span className="mt-1.5 block max-w-measure-caption font-semibold leading-snug text-balance group-hover:text-accent-text">{p.title}</span>
                   </Link>
                 </li>
               ))}

@@ -5,7 +5,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { EnquiryBand } from "@/components/ui/EnquiryBand";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { InsightIndex } from "@/components/insights/InsightIndex";
-import { INSIGHT_STRANDS, SUNKEN_ACCENT, buildKindOptions, insightsCollectionJsonLd, toInsightItem } from "@/components/insights/data";
+import { INSIGHT_STRANDS, buildKindOptions, insightsCollectionJsonLd, toInsightItem } from "@/components/insights/data";
 
 const DESCRIPTION =
   "Maps, dashboards and updates from GARTS Africa: GIS analysis of health facilities, WASH areas and nutrition coverage, data dashboards and open opportunities.";
@@ -34,7 +34,7 @@ export default function InsightsPage() {
             <p className="sc-label text-ink">What this section is for</p>
             <ul className="mt-3 grid border-b border-hairline sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-1">
               {INSIGHT_STRANDS.map((s) => (
-                <li key={s} className="border-t border-hairline py-2.5 text-[0.95rem] font-medium">
+                <li key={s} className="border-t border-hairline py-2.5 text-t-sm font-medium">
                   {s}
                 </li>
               ))}
@@ -44,12 +44,12 @@ export default function InsightsPage() {
       />
 
       <section aria-labelledby="insights-index-title" className="ground-sunken">
-        <div className={`mx-auto max-w-site px-gutter pb-section pt-[clamp(4rem,7vw,7rem)] ${SUNKEN_ACCENT}`}>
+        <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(4rem,7vw,7rem)]">
           <div className="grid gap-x-10 gap-y-4 pb-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:items-end" data-sc-in>
             <h2 id="insights-index-title" className="sc-display text-t-2xl md:text-t-3xl">
               Published so far
             </h2>
-            <p className="max-w-[54ch] text-ink-soft text-pretty md:justify-self-end">
+            <p className="max-w-measure text-ink-soft text-pretty md:justify-self-end">
               Newest first. Each entry sets out what it shows and why it was made, with a link to the project behind it where there is
               one.
             </p>

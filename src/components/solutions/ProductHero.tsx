@@ -57,7 +57,7 @@ export function ProductHero({ solution }: { solution: Solution }) {
             <h1 id="product-title" className="sc-display mt-4 text-t-3xl md:text-t-4xl">
               {solution.name}
             </h1>
-            <p className="mt-5 max-w-[34ch] font-serif text-t-xl leading-[1.15] text-balance text-ink-soft">{solution.tagline}</p>
+            <p className="mt-5 max-w-measure-display font-serif text-t-xl leading-[1.15] text-balance text-ink-soft">{solution.tagline}</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ActionButton action={primary} tone="hue" />
               {secondary ? <ActionButton action={secondary} tone="outline" /> : null}
@@ -76,7 +76,7 @@ export function ProductHero({ solution }: { solution: Solution }) {
             <figure className="mt-14 lg:col-span-6 lg:mt-24" data-sc-parallax="0.6">
               <PhotoFrame image={photo} sizes="(min-width: 1024px) 44vw, 100vw" priority ratio={4 / 3} className="shadow-e2" />
               {/* A photograph stands in only where there is no product screen: say so. */}
-              <figcaption className="mt-2 text-xs text-ink-soft">Illustrative image</figcaption>
+              <figcaption className="mt-2 type-label text-ink-soft">Illustrative image</figcaption>
             </figure>
           ) : null}
         </div>

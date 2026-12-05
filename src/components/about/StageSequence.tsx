@@ -39,7 +39,7 @@ export function StageSequence() {
           <h2 id="stages-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl" data-sc-in>
             Five stages, four kinds of work
           </h2>
-          <p className="max-w-[56ch] text-ink-soft" data-sc-in>
+          <p className="max-w-measure text-ink-soft" data-sc-in>
             The stages stay the same whether the result is an evaluation report, a data system, a map or a digital product. What changes is
             the work inside each one.
           </p>
@@ -53,7 +53,7 @@ export function StageSequence() {
               <div className="grid gap-x-[clamp(2rem,6vw,7rem)] gap-y-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
                 <div className="lg:sticky lg:top-[calc(var(--header-h)+2.5rem)] lg:self-start" data-sc-in>
                   <h3 className="sc-display text-t-2xl leading-none md:text-t-3xl">{s.title}</h3>
-                  <p className="sc-lede mt-4 max-w-[30ch] text-pretty">{s.body}</p>
+                  <p className="sc-lede mt-4 max-w-measure-display text-pretty">{s.body}</p>
                 </div>
                 <dl className="grid gap-x-10 border-b border-hairline sm:grid-cols-2" data-sc-in data-sc-stagger="60">
                   {STRANDS.map((t) => (
@@ -63,7 +63,7 @@ export function StageSequence() {
                           {t.label}
                         </Link>
                       </dt>
-                      <dd className="mt-1 max-w-[46ch] text-pretty text-[0.97rem] leading-relaxed text-ink-soft">{s.strands[t.key]}</dd>
+                      <dd className="mt-1 max-w-measure-caption text-pretty type-body-sm leading-relaxed text-ink-soft">{s.strands[t.key]}</dd>
                     </div>
                   ))}
                 </dl>

@@ -67,13 +67,13 @@ export default function ApproachPage() {
                   </p>
                 ))}
               </blockquote>
-              <p className="mt-6 text-sm text-ink-soft">From the GARTS organisation profile.</p>
+              <p className="mt-6 type-body-sm text-ink-soft">From the GARTS organisation profile.</p>
               {practices.length ? (
                 <ul className="mt-12 border-b border-hairline" aria-label="Quality assurance in research and fieldwork">
                   {practices.map((q) => (
                     <li key={q.title} className="grid gap-x-8 gap-y-2 border-t border-hairline py-6 md:grid-cols-[minmax(0,12rem)_minmax(0,1fr)]">
                       <h3 className="text-t-lg font-semibold leading-snug">{q.title}</h3>
-                      <p className="max-w-[60ch] text-pretty text-[0.97rem] leading-relaxed text-ink-soft">{q.body}</p>
+                      <p className="max-w-measure text-pretty type-body-sm leading-relaxed text-ink-soft">{q.body}</p>
                     </li>
                   ))}
                 </ul>

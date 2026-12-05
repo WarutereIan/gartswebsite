@@ -39,7 +39,7 @@ export function EnquiryBand({
                 <Link href={`/contact?${params}`} className="group flex items-baseline justify-between gap-6 py-5">
                   <span>
                     <span className="block text-t-lg font-semibold group-hover:text-accent">{r.label}</span>
-                    <span className="mt-1 block text-sm text-ink-soft">{r.hint}</span>
+                    <span className="mt-1 block type-body-sm text-ink-soft">{r.hint}</span>
                   </span>
                   <span aria-hidden="true" className="text-accent transition-transform duration-200 group-hover:translate-x-1">
                     &rarr;

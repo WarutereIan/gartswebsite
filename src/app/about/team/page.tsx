@@ -76,7 +76,7 @@ export default function TeamPage() {
               Who does the work
             </h2>
             {org.careersHowToApply?.summary ? (
-              <p className="mt-6 max-w-[52ch] text-pretty" data-sc-in>
+              <p className="mt-6 max-w-measure text-pretty" data-sc-in>
                 {org.careersHowToApply.summary}
               </p>
             ) : null}
@@ -89,7 +89,7 @@ export default function TeamPage() {
                 ))}
               </ul>
             ) : null}
-            <p className="mt-8 max-w-[52ch] text-ink-soft">
+            <p className="mt-8 max-w-measure text-ink-soft">
               Want to work with us? Read about the roles and how to apply on{" "}
               <Link href="/careers" className="link-line font-semibold text-accent-text">
                 careers and opportunities

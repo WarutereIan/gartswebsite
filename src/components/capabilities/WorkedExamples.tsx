@@ -15,7 +15,7 @@ export function WorkedExamples({ examples }: { examples: WorkedExample[] }) {
           <h2 id="worked-examples-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl">
             How the pieces fit together
           </h2>
-          <p className="sc-body mt-6 max-w-[40ch]">
+          <p className="sc-body mt-6 max-w-measure-caption">
             Worked examples of capabilities and products combining on a single problem. Each one links to the pages
             behind it.
           </p>
@@ -28,10 +28,10 @@ export function WorkedExamples({ examples }: { examples: WorkedExample[] }) {
                 aria-labelledby={`example-${e.id}`}
                 className="grid gap-x-10 md:grid-cols-[minmax(0,1fr)_minmax(0,15rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,17rem)]"
               >
-                <h3 id={`example-${e.id}`} className="font-serif text-t-xl leading-tight text-balance md:col-start-1">
+                <h3 id={`example-${e.id}`} className="type-card-title leading-tight md:col-start-1">
                   {e.title}
                 </h3>
-                <p className="mt-4 max-w-[62ch] text-pretty text-ink-soft md:col-start-1">{e.body}</p>
+                <p className="mt-4 max-w-measure text-pretty text-ink-soft md:col-start-1">{e.body}</p>
                 {e.image ? (
                   <MediaFrame
                     image={e.image}
@@ -43,7 +43,7 @@ export function WorkedExamples({ examples }: { examples: WorkedExample[] }) {
                     frameClassName="shadow-e1"
                   />
                 ) : null}
-                <dl className="mt-6 grid gap-x-8 gap-y-1 text-sm sm:grid-cols-[auto_1fr] sm:gap-y-0 md:col-start-1">
+                <dl className="mt-6 grid gap-x-8 gap-y-1 text-t-sm sm:grid-cols-[auto_1fr] sm:gap-y-0 md:col-start-1">
                   <dt className="sc-label mt-3 sm:mt-0 sm:pt-[0.8rem]">Capabilities</dt>
                   <dd className="flex flex-wrap gap-x-5">
                     {e.capabilities.map((c) => (

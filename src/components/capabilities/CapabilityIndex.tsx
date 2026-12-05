@@ -30,8 +30,8 @@ export function CapabilityIndex({ capabilities }: { capabilities: Capability[] }
                   </Link>
                 </h3>
                 <div>
-                  <p className="max-w-[56ch] text-pretty">{c.summary}</p>
-                  <ul className="mt-5 grid gap-x-6 gap-y-2 text-sm text-ink-soft sm:grid-cols-2" aria-label={`${c.title} services`}>
+                  <p className="max-w-measure text-pretty">{c.summary}</p>
+                  <ul className="mt-5 grid gap-x-6 gap-y-2 text-t-sm text-ink-soft sm:grid-cols-2" aria-label={`${c.title} services`}>
                     {shown.map((s) => (
                       <li key={s.title} className="flex items-baseline gap-2">
                         <span aria-hidden="true" className="h-px w-3 shrink-0 -translate-y-[0.3em] bg-[color:var(--data)]" />

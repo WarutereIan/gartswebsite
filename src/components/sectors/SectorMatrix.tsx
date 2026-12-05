@@ -19,7 +19,7 @@ export function SectorMatrix({ sectors }: { sectors: Sector[] }) {
           <h2 id="matrix-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl">
             Where sectors and capabilities meet
           </h2>
-          <p className="sc-body max-w-[52ch] lg:pb-2">
+          <p className="sc-body max-w-measure lg:pb-2">
             A sector is a way into the work, not a separate service. Each one draws on a different mix of the same{" "}
             {numberWord(capabilities.length)} capabilities, set out below.
           </p>
@@ -35,7 +35,7 @@ export function SectorMatrix({ sectors }: { sectors: Sector[] }) {
                   <span className="sc-label">Sector</span>
                 </th>
                 {capabilities.map((c) => (
-                  <th key={c.slug} scope="col" className="px-2 pb-4 text-center align-bottom text-sm font-semibold leading-snug">
+                  <th key={c.slug} scope="col" className="px-2 pb-4 text-center align-bottom text-t-sm font-semibold leading-snug">
                     <Link href={`/what-we-do/${c.slug}`} className="link-line inline-block py-1.5 hover:text-accent-text">
                       {c.shortTitle}
                     </Link>
@@ -73,7 +73,7 @@ export function SectorMatrix({ sectors }: { sectors: Sector[] }) {
               <Link href={`/sectors/${s.slug}`} className="-my-2 inline-block py-2 font-serif text-t-lg leading-tight hover:text-accent-text">
                 {s.title}
               </Link>
-              <p className="mt-2 text-sm text-ink-soft">{s.capabilities.map((c) => capabilityTitle(c)).join(" · ")}</p>
+              <p className="mt-2 type-body-sm text-ink-soft">{s.capabilities.map((c) => capabilityTitle(c)).join(" · ")}</p>
             </li>
           ))}
         </ul>

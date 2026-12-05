@@ -15,7 +15,7 @@ export function DisciplineIndex({ disciplines }: { disciplines: Discipline[] }) 
           <h2 id="expertise-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl" data-sc-in>
             The expertise behind the work
           </h2>
-          <p className="max-w-[56ch] text-ink-soft" data-sc-in>
+          <p className="max-w-measure text-ink-soft" data-sc-in>
             Each discipline below lists the methods and tools named in its capability record and the kinds of project documented for it on this
             site.
           </p>
@@ -34,11 +34,11 @@ export function DisciplineIndex({ disciplines }: { disciplines: Discipline[] }) 
                     {d.title}
                   </Link>
                 </h3>
-                <p className="mt-3 max-w-[44ch] text-pretty text-[0.97rem] text-ink-soft">{d.summary}</p>
+                <p className="mt-3 max-w-measure-caption text-pretty type-body-sm text-ink-soft">{d.summary}</p>
               </div>
               <div>
                 <h4 className="sc-label">Methods and tools</h4>
-                <ul className="mt-3 flex flex-wrap gap-x-1.5 gap-y-1 text-[0.95rem] leading-relaxed">
+                <ul className="mt-3 flex flex-wrap gap-x-1.5 gap-y-1 text-t-sm leading-relaxed">
                   {d.methods.map((m, i) => (
                     <li key={m}>
                       {m}
@@ -54,7 +54,7 @@ export function DisciplineIndex({ disciplines }: { disciplines: Discipline[] }) 
               {d.types.length ? (
                 <div className="md:col-start-2 lg:col-start-auto">
                   <h4 className="sc-label">On record</h4>
-                  <dl className="mt-3 text-[0.95rem]">
+                  <dl className="mt-3 text-t-sm">
                     {d.types.map((t) => (
                       <div key={t.label} className="flex items-baseline justify-between gap-4 border-t border-hairline py-1.5 first:border-t-0">
                         <dt>{t.label}</dt>
@@ -64,7 +64,7 @@ export function DisciplineIndex({ disciplines }: { disciplines: Discipline[] }) 
                   </dl>
                   <Link
                     href={`/work?${new URLSearchParams({ capability: d.slug })}`}
-                    className="link-line mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text"
+                    className="link-line mt-2 inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text"
                   >
                     {sentence(plural(d.projectCount, "project"))} in the work index<span aria-hidden="true">&nbsp;&rarr;</span>
                   </Link>

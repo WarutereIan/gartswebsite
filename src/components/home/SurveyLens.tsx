@@ -398,17 +398,34 @@ export function SurveyLens({
     // Reads the pixels of the optimised copy next/image already loaded (same
     // origin, so the canvas is not tainted) rather than fetching the original
     // again, and only once the figure is near the viewport and the main thread
-    // is idle.
-    const compute = (img: HTMLImageElement) => {
+    // is idle. The per-pixel pass is sliced into rows across idle periods (a few
+    // milliseconds each), so a tap or key press is never stuck behind it.
+    const whenIdle = (cb: (deadline?: IdleDeadline) => void) =>
+      typeof window.requestIdleCallback === "function" ? window.requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 1);
+    /** Time one slice may use: what the idle period offers, kept between 4 and 12 ms. */
+    const budget = (deadline?: IdleDeadline) => Math.min(12, Math.max(4, deadline && !deadline.didTimeout ? deadline.timeRemaining() - 1 : 8));
+
+    const compute = async (img: HTMLImageElement) => {
       if (disposed) return;
       vw = Math.min(WORK_W, img.naturalWidth);
       vh = Math.round((img.naturalHeight / img.naturalWidth) * vw);
+      // Decode and downscale off the main thread where the browser can: the
+      // bytes come from the HTTP cache (the same URL the <img> just loaded), and
+      // createImageBitmap on a Blob decodes in the background. Drawing the full
+      // <img> onto the CPU-backed work canvas was the single longest step.
+      const offThread = async () => {
+        const blob = await fetch(img.currentSrc || img.src, { cache: "force-cache" }).then((r) => (r.ok ? r.blob() : Promise.reject()));
+        return createImageBitmap(blob, { resizeWidth: vw, resizeHeight: vh, resizeQuality: "low" });
+      };
+      const source: CanvasImageSource = typeof window.createImageBitmap === "function" ? await offThread().catch(() => img) : img;
+      if (disposed) return;
       const work = document.createElement("canvas");
       work.width = vw;
       work.height = vh;
       const wctx = work.getContext("2d", { willReadFrequently: true });
       if (!wctx) return;
-      wctx.drawImage(img, 0, 0, vw, vh);
+      wctx.drawImage(source, 0, 0, vw, vh);
+      if (source instanceof ImageBitmap) source.close();
       let data: ImageData;
       try {
         data = wctx.getImageData(0, 0, vw, vh);
@@ -421,44 +438,59 @@ export function SurveyLens({
       const classified = wctx.createImageData(vw, vh);
       const cd = classified.data;
       let sum = 0;
-      for (let i = 0, j = 0; i < out.length; i++, j += 4) {
-        const r = px[j] / 255;
-        const g = px[j + 1] / 255;
-        const b = px[j + 2] / 255;
-        const den = g + r - b;
-        let v = Math.abs(den) < 1e-3 ? 0 : (g - r) / den;
-        if (v > 1) v = 1;
-        else if (v < -1) v = -1;
-        out[i] = v;
-        sum += v;
-        let band = 0;
-        while (band < VARI_STOPS.length && v >= VARI_STOPS[band]) band++;
-        const c = rgb[band];
-        cd[j] = c[0];
-        cd[j + 1] = c[1];
-        cd[j + 2] = c[2];
-        cd[j + 3] = 255;
-      }
-      indexCanvas.width = vw;
-      indexCanvas.height = vh;
-      indexCanvas.getContext("2d")?.putImageData(classified, 0, 0);
-      vari = out;
-      meanVari = sum / out.length;
-      monoFont = `500 12px ${getComputedStyle(readout).fontFamily}`;
+      let row = 0;
 
-      setMode(reduce ? "split" : "lens");
-      resize();
-      if (!reduce) {
-        frame.addEventListener("pointermove", onFrameMove);
-        frame.addEventListener("pointerdown", onFrameDown);
-        frame.addEventListener("pointerup", onFrameUp);
-        handle.addEventListener("pointerdown", onHandleDown);
-        fig.addEventListener("keydown", onKey);
-      }
+      const finish = () => {
+        if (disposed) return;
+        indexCanvas.width = vw;
+        indexCanvas.height = vh;
+        indexCanvas.getContext("2d")?.putImageData(classified, 0, 0);
+        vari = out;
+        meanVari = sum / out.length;
+        monoFont = `500 12px ${getComputedStyle(readout).fontFamily}`;
+
+        setMode(reduce ? "split" : "lens");
+        resize();
+        if (!reduce) {
+          frame.addEventListener("pointermove", onFrameMove);
+          frame.addEventListener("pointerdown", onFrameDown);
+          frame.addEventListener("pointerup", onFrameUp);
+          handle.addEventListener("pointerdown", onHandleDown);
+          fig.addEventListener("keydown", onKey);
+        }
+      };
+
+      const slice = (deadline?: IdleDeadline) => {
+        if (disposed) return;
+        const stop = performance.now() + budget(deadline);
+        do {
+          const end = (row + 1) * vw;
+          for (let i = row * vw, j = i * 4; i < end; i++, j += 4) {
+            const r = px[j] / 255;
+            const g = px[j + 1] / 255;
+            const b = px[j + 2] / 255;
+            const den = g + r - b;
+            let v = Math.abs(den) < 1e-3 ? 0 : (g - r) / den;
+            if (v > 1) v = 1;
+            else if (v < -1) v = -1;
+            out[i] = v;
+            sum += v;
+            let band = 0;
+            while (band < VARI_STOPS.length && v >= VARI_STOPS[band]) band++;
+            const c = rgb[band];
+            cd[j] = c[0];
+            cd[j + 1] = c[1];
+            cd[j + 2] = c[2];
+            cd[j + 3] = 255;
+          }
+          row++;
+        } while (row < vh && performance.now() < stop);
+        whenIdle(row < vh ? slice : finish);
+      };
+
+      whenIdle(slice);
     };
 
-    const whenIdle = (cb: () => void) =>
-      typeof window.requestIdleCallback === "function" ? window.requestIdleCallback(cb, { timeout: 2000 }) : setTimeout(cb, 1);
     const start = () => {
       const img = frame.querySelector("img");
       if (!img) return;
@@ -466,7 +498,7 @@ export function SurveyLens({
         .decode()
         .catch(() => undefined)
         .then(() => {
-          if (!disposed && img.naturalWidth) whenIdle(() => compute(img));
+          if (!disposed && img.naturalWidth) whenIdle(() => void compute(img));
         });
     };
     const io = new IntersectionObserver(
@@ -532,10 +564,17 @@ export function SurveyLens({
       <div className="atlas-lens__live mt-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
         {/* Written imperatively by the effect. React renders no children here, so a
             re-render (the mode change) never clears the live readout. */}
-        <p ref={readoutRef} aria-hidden="true" className="sc-label sc-nums min-h-[1.2em] normal-case tracking-[0.02em] text-ink" />
+        <div className="grid max-w-full">
+          {/* Reserves the readout's final size before it fills, so the hero never shifts: an
+              invisible copy of the longest line it can show shares its grid cell. */}
+          <span aria-hidden="true" className="sc-label sc-nums invisible col-start-1 row-start-1 normal-case tracking-[0.02em]">
+            {readoutSizer(width, height)}
+          </span>
+          <p ref={readoutRef} aria-hidden="true" className="sc-label sc-nums col-start-1 row-start-1 min-h-[1.2em] normal-case tracking-[0.02em] text-ink" />
+        </div>
         <VariKey />
       </div>
-      <figcaption className="mt-3 max-w-[60ch] text-sm leading-snug text-ink-soft">
+      <figcaption className="mt-3 max-w-measure-caption type-body-sm leading-snug text-ink-soft">
         <span className="atlas-lens__live font-semibold text-ink">VARI vegetation index, computed live in your browser from this photograph&rsquo;s pixels.</span>{" "}
         {caption}
       </figcaption>
@@ -549,23 +588,30 @@ export function SurveyLens({
   );
 }
 
+/** The longest line the live readout can show (widest coordinates, a signed index, the longest reading). */
+function readoutSizer(width: number, height: number) {
+  const reading = [-1, 0, 0.1, 1].map(variReading).reduce((a, b) => (b.length > a.length ? b : a));
+  const digits = (n: number) => "0".repeat(String(n).length);
+  return `Lens x ${digits(width)} y ${digits(height)} px · VARI ${formatVari(-0.99)} · ${reading}`;
+}
+
 /** The stepped colour key, set like a printed map legend. */
 export function VariKey({ className }: { className?: string }) {
   return (
     <div className={clsx("flex items-end gap-3", className)} aria-hidden="true">
-      <span className="sc-label pb-0.5 text-[0.68rem]">Less green</span>
+      <span className="sc-label pb-0.5">Less green</span>
       <span className="relative flex">
         {VARI_COLOURS.map((c, i) => (
           <span key={c} className="relative block h-2.5 w-4 sm:w-5" style={{ background: c }}>
             {i > 0 && (i === 2 || i === 5 || i === 8) ? (
-              <span className="sc-nums absolute -top-4 left-0 -translate-x-1/2 font-mono text-[0.62rem] text-ink-soft">
+              <span className="sc-nums absolute -top-4 left-0 -translate-x-1/2 font-mono text-t-xs text-ink-soft">
                 {VARI_STOPS[i - 1].toFixed(2).replace("-", "−")}
               </span>
             ) : null}
           </span>
         ))}
       </span>
-      <span className="sc-label pb-0.5 text-[0.68rem]">More green</span>
+      <span className="sc-label pb-0.5">More green</span>
     </div>
   );
 }

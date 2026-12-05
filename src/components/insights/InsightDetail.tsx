@@ -15,7 +15,7 @@ import { ContourField } from "@/components/ui/ContourField";
 import { FactList } from "@/components/ui/FactList";
 import { MapFigure } from "@/components/insights/MapFigure";
 import { EmbedFrame } from "@/components/insights/EmbedFrame";
-import { KIND_LABEL, SUNKEN_ACCENT, fmtDate, liveEmbedUrl, slugSeed, titleSize } from "@/components/insights/data";
+import { KIND_LABEL, fmtDate, insightTitleSize, liveEmbedUrl, slugSeed } from "@/components/insights/data";
 
 /* helpers -------------------------------------------------------------------- */
 
@@ -88,8 +88,8 @@ export function InsightHero({ insight }: { insight: Insight }) {
         <Breadcrumbs items={[{ name: "Insights", path: "/insights" }, { name: insight.title, path: `/insights/${insight.slug}` }]} />
         <div className="mt-10 grid gap-x-[clamp(2.5rem,6vw,6rem)] gap-y-10 lg:grid-cols-[minmax(0,1.7fr)_minmax(15rem,1fr)] lg:items-end">
           <div>
-            <h1 className={clsx("sc-display max-w-[24ch] text-balance", titleSize(insight.title))}>{insight.title}</h1>
-            <p className="sc-lede mt-7 max-w-[54ch] text-ink-soft text-pretty">{insight.summary}</p>
+            <h1 className={clsx("sc-display text-balance", insightTitleSize(insight.title))}>{insight.title}</h1>
+            <p className="sc-lede mt-7 max-w-measure text-ink-soft text-pretty">{insight.summary}</p>
           </div>
           <aside aria-label={`About this ${kind.toLowerCase()}`} className="lg:pb-1.5">
             <FactList items={legend} className="grid-cols-2 lg:grid-cols-1" />
@@ -166,12 +166,12 @@ export function InsightEmbed({ insight, ground = "sunken" }: { insight: Insight;
   const poster = resolveImage(insight.images[0]);
   return (
     <section id="interactive" aria-labelledby="insight-embed-title" className={`ground-${ground}`}>
-      <div className={`mx-auto max-w-site px-gutter py-section ${SUNKEN_ACCENT}`}>
+      <div className="mx-auto max-w-site px-gutter py-section">
         <div className="grid gap-x-10 gap-y-4 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-end" data-sc-in>
           <h2 id="insight-embed-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl">
             Explore the live {noun}
           </h2>
-          <p className="max-w-[48ch] text-ink-soft text-pretty md:justify-self-end">
+          <p className="max-w-measure-caption text-ink-soft text-pretty md:justify-self-end">
             Pan and zoom the {noun} here. If it does not load, open it in a new tab with the link above the frame.
           </p>
         </div>
@@ -190,7 +190,7 @@ export function InsightProjects({ projects, ground = "paper" }: { projects: Proj
   const single = projects.length === 1;
   return (
     <section aria-labelledby="insight-projects-title" className={`ground-${ground}`}>
-      <div className={`mx-auto max-w-site px-gutter py-section ${SUNKEN_ACCENT}`}>
+      <div className="mx-auto max-w-site px-gutter py-section">
         <h2 id="insight-projects-title" className="sc-display text-t-2xl md:text-t-3xl" data-sc-in>
           {single ? "The project behind it" : "The projects behind it"}
         </h2>
@@ -228,8 +228,8 @@ export function InsightProjects({ projects, ground = "paper" }: { projects: Proj
                       {p.title}
                     </Link>
                   </h3>
-                  <p className="mt-4 max-w-[58ch] text-ink-soft text-pretty">{p.summary}</p>
-                  <p aria-hidden="true" className="mt-5 text-[0.95rem] font-semibold text-accent-text">
+                  <p className="mt-4 max-w-measure text-ink-soft text-pretty">{p.summary}</p>
+                  <p aria-hidden="true" className="mt-5 text-t-sm font-semibold text-accent-text">
                     Read about the project
                     <span className="ml-1.5 inline-block transition-transform duration-200 group-hover:translate-x-1">&rarr;</span>
                   </p>
@@ -249,12 +249,12 @@ export function MoreInsights({ insights, ground = "sunken" }: { insights: Insigh
   if (!insights.length) return null;
   return (
     <section aria-labelledby="more-insights-title" className={`ground-${ground}`}>
-      <div className={`mx-auto max-w-site px-gutter py-[clamp(4rem,7vw,7rem)] ${SUNKEN_ACCENT}`}>
+      <div className="mx-auto max-w-site px-gutter py-[clamp(4rem,7vw,7rem)]">
         <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
           <h2 id="more-insights-title" className="sc-display text-t-xl md:text-t-2xl">
             More insights
           </h2>
-          <Link href="/insights" className="link-line inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+          <Link href="/insights" className="link-line inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
             All insights<span aria-hidden="true">&nbsp;&rarr;</span>
           </Link>
         </div>
@@ -273,12 +273,12 @@ export function MoreInsights({ insights, ground = "sunken" }: { insights: Insigh
                 <span>{KIND_LABEL[i.kind]}</span>
                 {i.date ? <time dateTime={i.date}>{fmtDate(i.date, "short")}</time> : null}
               </p>
-              <h3 className="mt-2.5 font-serif text-[1.45rem] leading-[1.12] text-balance">
+              <h3 className="mt-2.5 type-list-title">
                 <Link href={`/insights/${i.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
                   {i.title}
                 </Link>
               </h3>
-              {n === 0 ? <p className="mt-3 max-w-[48ch] text-sm leading-relaxed text-ink-soft">{i.summary}</p> : null}
+              {n === 0 ? <p className="mt-3 max-w-measure-caption type-body-sm leading-relaxed text-ink-soft">{i.summary}</p> : null}
             </li>
           ))}
         </ul>

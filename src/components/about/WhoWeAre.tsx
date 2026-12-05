@@ -7,7 +7,7 @@ type Inline = { href: string; label: string };
 
 function InlineLinks({ items, label }: { items: Inline[]; label: string }) {
   return (
-    <ul aria-label={label} className="flex flex-wrap gap-x-5 gap-y-0 text-[0.95rem]">
+    <ul aria-label={label} className="flex flex-wrap gap-x-5 gap-y-0 text-t-sm">
       {items.map((l) => (
         <li key={l.href}>
           <Link href={l.href} className="link-line inline-flex min-h-11 items-center font-semibold text-accent-text">
@@ -70,7 +70,7 @@ export function Disciplines({
             One organisation, four disciplines
           </h2>
           {intro ? (
-            <p className="mt-6 max-w-[50ch] text-pretty text-ink-soft" data-sc-in>
+            <p className="mt-6 max-w-measure text-pretty text-ink-soft" data-sc-in>
               {intro}
             </p>
           ) : null}
@@ -82,7 +82,7 @@ export function Disciplines({
             <li key={d.term} className="grid gap-x-8 gap-y-3 border-t border-hairline py-9 md:grid-cols-[minmax(0,11rem)_minmax(0,1fr)] md:py-11">
               <h3 className="sc-display text-t-2xl leading-none">{d.term}</h3>
               <div>
-                <p className="max-w-[58ch] text-pretty">{d.body}</p>
+                <p className="max-w-measure text-pretty">{d.body}</p>
                 <div className="mt-3">
                   <InlineLinks items={d.links} label={`${d.term}: related pages`} />
                 </div>
@@ -174,11 +174,11 @@ export function ThreeThings({
             >
               <div>
                 <h3 className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl">{r.statement}</h3>
-                <p className="mt-5 max-w-[48ch] text-pretty text-ink-soft">{r.body}</p>
+                <p className="mt-5 max-w-measure-caption text-pretty text-ink-soft">{r.body}</p>
               </div>
               <div>
                 <p className="sc-label">{r.evidenceLabel}</p>
-                <ul className="mt-3 border-b border-hairline text-[0.95rem]">
+                <ul className="mt-3 border-b border-hairline text-t-sm">
                   {r.links.map((l) => (
                     <li key={l.href} className="border-t border-hairline first:border-t-0">
                       <Link href={l.href} className="group flex min-h-11 items-center justify-between gap-6 py-2.5">

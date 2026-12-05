@@ -25,7 +25,7 @@ function commissionedBy(project: Project) {
 
 function ReadMore() {
   return (
-    <span aria-hidden="true" className="mt-6 inline-flex items-center gap-2 text-[0.95rem] font-semibold text-accent-text">
+    <span aria-hidden="true" className="mt-6 inline-flex items-center gap-2 text-t-sm font-semibold text-accent-text">
       Read the case study
       <span className="transition-transform duration-200 ease-out-expo group-hover:translate-x-1">&rarr;</span>
     </span>
@@ -72,8 +72,8 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                 {lead.title}
               </Link>
             </h3>
-            <p className="mt-5 max-w-[52ch] text-t-base leading-relaxed text-ink-soft">{lead.summary}</p>
-            {commissionedBy(lead) ? <p className="mt-4 max-w-[52ch] text-sm font-medium">{commissionedBy(lead)}</p> : null}
+            <p className="mt-5 max-w-measure text-t-base leading-relaxed text-ink-soft">{lead.summary}</p>
+            {commissionedBy(lead) ? <p className="mt-4 max-w-measure type-body-sm font-medium">{commissionedBy(lead)}</p> : null}
             <ReadMore />
           </div>
         </article>
@@ -91,15 +91,21 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                     i === 0 ? "md:col-span-5" : "md:col-span-6 md:col-start-7 md:mt-32",
                   )}
                 >
-                  <WorkFrame image={img} sizes="(min-width: 768px) 45vw, 100vw" ratio={i === 0 ? 4 / 5 : 3 / 2} parallax={0.4} />
+                  <WorkFrame
+                    image={img}
+                    // 5 and 6 of 12 columns: about 35vw and 43vw, fixed once the site width caps at 88rem.
+                    sizes={i === 0 ? "(min-width: 1408px) 32rem, (min-width: 768px) 36vw, 100vw" : "(min-width: 1408px) 39rem, (min-width: 768px) 43vw, 100vw"}
+                    ratio={i === 0 ? 4 / 5 : 3 / 2}
+                    parallax={0.4}
+                  />
                   <div className="mt-6" data-sc-in>
                     <Meta project={p} />
-                    <h3 className="mt-3 font-serif text-t-xl leading-[1.1] text-balance">
+                    <h3 className="mt-3 type-card-title">
                       <Link href={`/work/${p.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
                         {p.title}
                       </Link>
                     </h3>
-                    <p className="mt-4 max-w-[52ch] leading-relaxed text-ink-soft">{p.summary}</p>
+                    <p className="mt-4 max-w-measure leading-relaxed text-ink-soft">{p.summary}</p>
                     <ReadMore />
                   </div>
                 </article>
@@ -126,7 +132,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                           {p.title}
                         </Link>
                       </h4>
-                      <p className="mt-2 hidden max-w-[60ch] text-sm leading-relaxed text-ink-soft sm:block">{p.summary}</p>
+                      <p className="mt-2 hidden max-w-measure type-body-sm leading-relaxed text-ink-soft sm:block">{p.summary}</p>
                     </div>
                     <div className="relative aspect-square overflow-hidden rounded-sm bg-paper-2 sm:aspect-[4/3]">
                       {img ? (

@@ -9,7 +9,7 @@ import type { ProductAction } from "@/components/solutions/identity";
  */
 export function ActionButton({ action, tone = "hue", className }: { action: ProductAction; tone?: "hue" | "outline"; className?: string }) {
   const cls = clsx(
-    "pressable inline-flex min-h-12 items-center justify-center gap-2 whitespace-nowrap rounded-sm px-5 py-3 text-[0.95rem] font-semibold",
+    "pressable inline-flex min-h-12 items-center justify-center gap-2 max-w-full text-center sm:whitespace-nowrap rounded-sm px-5 py-3 text-t-sm font-semibold",
     tone === "hue"
       ? "bg-[var(--hue)] text-[color:var(--hue-ink)] hover:brightness-110"
       : "border border-[color-mix(in_oklab,var(--sc-ink)_45%,transparent)] text-ink hover:border-[color:var(--hue)] hover:text-[color:var(--hue)]",

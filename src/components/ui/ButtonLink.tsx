@@ -29,7 +29,7 @@ export function ButtonLink({
   arrow?: boolean;
 }) {
   const cls = clsx(
-    "pressable inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-sm px-5 py-3 text-[0.95rem] font-semibold",
+    "pressable inline-flex items-center justify-center gap-2 max-w-full text-center sm:whitespace-nowrap rounded-sm px-5 py-3 text-t-sm font-semibold",
     styles[variant],
     className,
   );

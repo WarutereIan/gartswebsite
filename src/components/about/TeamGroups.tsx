@@ -40,13 +40,13 @@ function Profile({ m, lead }: { m: TeamMember; lead: boolean }) {
             ))}
           </ul>
         ) : null}
-        {lead && m.bio ? <p className="mt-4 max-w-[56ch] text-pretty text-[0.97rem]">{m.bio}</p> : null}
+        {lead && m.bio ? <p className="mt-4 max-w-measure text-pretty type-body-sm">{m.bio}</p> : null}
         {m.linkedin ? (
           <a
             href={m.linkedin}
             target="_blank"
             rel="noopener"
-            className="link-line mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text"
+            className="link-line mt-2 inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text"
           >
             {m.name} on LinkedIn<span aria-hidden="true">&nbsp;&#8599;</span>
             <span className="sr-only"> (opens in a new tab)</span>

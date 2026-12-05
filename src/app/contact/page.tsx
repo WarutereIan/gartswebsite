@@ -81,7 +81,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
         {status ? (
           <StatusNotice status={status} contact={direct} />
         ) : (
-          <p className="mt-8 text-[0.95rem] text-ink-soft">
+          <p className="mt-8 type-body-sm text-ink-soft">
             Prefer to write directly?{" "}
             <a href={`mailto:${direct.email}`} className="font-semibold text-ink underline decoration-1 underline-offset-[0.25em] hover:decoration-2">
               {direct.email}

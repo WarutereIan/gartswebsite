@@ -73,7 +73,7 @@ export default function CareersPage() {
               <h2 id="roles-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl" data-sc-in>
                 Ways to work with us
               </h2>
-              <p className="max-w-[56ch] text-ink-soft" data-sc-in>
+              <p className="max-w-measure text-ink-soft" data-sc-in>
                 {sentence(plural(org.careers.length, "role"))}, each engaged on a project basis. Choose the one closest to your experience and tell us your sector.
               </p>
             </div>
@@ -86,7 +86,7 @@ export default function CareersPage() {
                 >
                   <h3 className="sc-display text-t-2xl leading-none">{r.title}</h3>
                   <div>
-                    <p className="max-w-[58ch] text-pretty">{r.body}</p>
+                    <p className="max-w-measure text-pretty">{r.body}</p>
                     <Link
                       href={joinHref(r.title)}
                       className="link-line mt-3 inline-flex min-h-11 items-center font-semibold text-accent-text"
@@ -123,7 +123,7 @@ export default function CareersPage() {
               <span aria-hidden="true" className="sc-label sc-nums pt-1.5">1</span>
               <div>
                 <h3 className="text-t-lg font-semibold">Tell us about yourself</h3>
-                <p className="mt-2 max-w-[56ch] text-pretty text-ink-soft">
+                <p className="mt-2 max-w-measure text-pretty text-ink-soft">
                   Use the enquiry form with &ldquo;{JOIN.label}&rdquo; selected. Name the role and your sector in the message, and say where you are based.
                 </p>
                 <ButtonLink href={joinHref()} variant="accent" className="mt-5">
@@ -136,7 +136,7 @@ export default function CareersPage() {
                 <span aria-hidden="true" className="sc-label sc-nums pt-1.5">2</span>
                 <div>
                   <h3 className="text-t-lg font-semibold">Send your CV</h3>
-                  <p className="mt-2 max-w-[56ch] text-pretty text-ink-soft">{withMailto(how.instructions, email)}</p>
+                  <p className="mt-2 max-w-measure text-pretty text-ink-soft">{withMailto(how.instructions, email)}</p>
                 </div>
               </li>
             ) : null}
@@ -145,7 +145,7 @@ export default function CareersPage() {
                 <span aria-hidden="true" className="sc-label sc-nums pt-1.5">{how.instructions ? 3 : 2}</span>
                 <div>
                   <h3 className="text-t-lg font-semibold">Hear back from us</h3>
-                  <p className="mt-2 max-w-[56ch] text-pretty text-ink-soft">{how.responsePromise}</p>
+                  <p className="mt-2 max-w-measure text-pretty text-ink-soft">{how.responsePromise}</p>
                 </div>
               </li>
             ) : null}
@@ -170,7 +170,7 @@ export default function CareersPage() {
                         </span>
                       ) : null}
                       <span className="mt-2 block font-serif text-t-xl leading-[1.1] group-hover:text-accent-text md:text-t-2xl">{o.title}</span>
-                      <span className="mt-2 block max-w-[58ch] text-ink-soft">{o.summary}</span>
+                      <span className="mt-2 block max-w-measure text-ink-soft">{o.summary}</span>
                     </Link>
                   </li>
                 ))}

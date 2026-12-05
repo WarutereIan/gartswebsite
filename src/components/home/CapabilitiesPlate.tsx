@@ -18,8 +18,8 @@ export function CapabilitiesPlate() {
               <h2 id="capabilities-title" className="sc-display max-w-[12ch] text-t-2xl md:text-t-3xl lg:text-t-2xl xl:text-t-3xl">
                 {count} capabilities, used together
               </h2>
-              <p className="mt-6 max-w-[34ch] text-ink-soft">Most engagements draw on more than one. Each links to its services, platforms and project record.</p>
-              <Link href="/what-we-do" className="link-line mt-7 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+              <p className="mt-6 max-w-measure-display text-ink-soft">Most engagements draw on more than one. Each links to its services, platforms and project record.</p>
+              <Link href="/what-we-do" className="link-line mt-7 inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
                 All capabilities<span aria-hidden="true">&nbsp;&rarr;</span>
               </Link>
             </div>
@@ -37,9 +37,9 @@ export function CapabilitiesPlate() {
                     </Link>
                   </h3>
                   <div>
-                    <p className="max-w-[56ch] text-ink-soft">{c.summary}</p>
+                    <p className="max-w-measure text-ink-soft">{c.summary}</p>
                     {solutions.length || projects ? (
-                      <dl className="mt-4 flex flex-wrap gap-x-8 gap-y-2 text-sm">
+                      <dl className="mt-4 flex flex-wrap gap-x-8 gap-y-2 text-t-sm">
                         {solutions.length ? (
                           <div className="flex flex-wrap items-baseline gap-x-2">
                             <dt className="sc-label">Platforms</dt>

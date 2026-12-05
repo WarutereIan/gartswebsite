@@ -50,7 +50,7 @@ const inputCls = (invalid: boolean) =>
   clsx(
     "mt-2 block min-h-12 w-full rounded-sm border bg-surface px-4 py-3 text-ink placeholder:text-ink-soft",
     "hover:border-ink/70 focus-visible:border-ink",
-    invalid ? "border-[#a3261b]" : "border-ink/40",
+    invalid ? "border-status-error" : "border-ink/55",
   );
 
 export function EnquiryForm({
@@ -237,7 +237,7 @@ export function EnquiryForm({
             <h2 ref={thanksRef} tabIndex={-1} className="sc-display text-t-2xl outline-none md:text-t-3xl">
               Thank you{sentTo.name ? `, ${sentTo.name.split(/\s+/)[0]}` : ""}. Your enquiry has been sent.
             </h2>
-            <p className="mt-5 max-w-[52ch] text-t-lg text-ink-soft">
+            <p className="mt-5 max-w-measure text-t-lg text-ink-soft">
               We will reply to <span className="break-all font-semibold text-ink">{sentTo.email}</span>. If anything changes in the meantime, write to{" "}
               <a className="text-accent-text underline underline-offset-[0.2em]" href={`mailto:${contact.email}`}>
                 {contact.email}
@@ -274,16 +274,18 @@ export function EnquiryForm({
         <legend className="p-0">
           <h2 className="sc-display text-t-2xl">Choose a route</h2>
         </legend>
-        <p className="mt-3 max-w-[54ch] text-ink-soft">The route travels with your message, so the people who do that work read it first.</p>
+        <p className="mt-3 max-w-measure text-ink-soft">The route travels with your message, so the people who do that work read it first.</p>
         <div className="mt-8 grid border-t border-hairline md:grid-cols-2 md:gap-x-4">
           {ENQUIRY_INTENTS.map((r) => (
             <label
               key={r.value}
               className={clsx(
-                "group relative -mx-3 flex cursor-pointer items-start gap-4 rounded-md border-b border-hairline px-3 py-4 md:mx-0",
+                "route-card group relative -mx-3 flex cursor-pointer items-start gap-4 rounded-md border-b border-hairline px-3 py-4 md:mx-0",
                 "hover:bg-surface/70",
                 "has-checked:border-transparent has-checked:bg-surface has-checked:shadow-e1",
-                "has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent",
+                // Non-colour cue for the chosen route: an inset bar on the card's leading edge.
+                "before:pointer-events-none before:absolute before:inset-y-4 before:left-0 before:w-[3px] before:rounded-full before:bg-forest before:opacity-0 before:content-[''] has-checked:before:opacity-100",
+                "has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent-text",
               )}
             >
               <input
@@ -304,7 +306,7 @@ export function EnquiryForm({
               </span>
               <span className="min-w-0 pt-0.5">
                 <span className="block font-semibold leading-snug">{r.label}</span>
-                <span className="mt-1 block text-sm leading-snug text-ink-soft">{r.hint}</span>
+                <span className="mt-1 block type-body-sm leading-snug text-ink-soft">{r.hint}</span>
               </span>
             </label>
           ))}
@@ -445,7 +447,7 @@ export function EnquiryForm({
               aria-describedby={describedBy("consent")}
               className="mt-0.5 size-6 shrink-0 cursor-pointer rounded-sm accent-forest"
             />
-            <label htmlFor="enq-consent" className="max-w-[60ch] cursor-pointer text-[0.95rem] leading-snug">
+            <label htmlFor="enq-consent" className="max-w-measure cursor-pointer type-body-sm leading-snug">
               GARTS Africa may use these details to reply to my enquiry. Read the{" "}
               <Link href="/privacy" className="text-accent-text underline underline-offset-[0.2em]">
                 privacy notice
@@ -463,7 +465,7 @@ export function EnquiryForm({
           <h3 className="text-t-lg font-semibold">
             {phase === "unavailable" ? "Online sending is unavailable right now" : "Your enquiry could not be sent"}
           </h3>
-          <p className="mt-3 max-w-[58ch] text-ink-soft">
+          <p className="mt-3 max-w-measure text-ink-soft">
             {phase === "unavailable"
               ? "Your message has not been sent. Everything you typed is still in the form, so you can send it to us directly instead."
               : "Something went wrong on the way and your message has not been sent. Everything you typed is still in the form: try again, or send it to us directly."}
@@ -474,7 +476,7 @@ export function EnquiryForm({
               <a href={mailto} className="link-line mt-1 inline-block break-all text-t-lg font-semibold">
                 {contact.email}
               </a>
-              <span className="block text-sm text-ink-soft">Opens your email with the message filled in</span>
+              <span className="block text-t-sm text-ink-soft">Opens your email with the message filled in</span>
             </li>
             <li>
               <span className="sc-label block">Phone</span>
@@ -482,17 +484,17 @@ export function EnquiryForm({
                 {contact.phone}
               </a>
               {whatsappHref ? (
-                <a href={whatsappHref} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center text-sm text-accent-text underline underline-offset-[0.2em]">
+                <a href={whatsappHref} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center text-t-sm text-accent-text underline underline-offset-[0.2em]">
                   Send it on WhatsApp<span className="sr-only"> (opens in a new tab)</span>
                 </a>
               ) : null}
             </li>
           </ul>
           <div className="mt-6 flex flex-wrap items-center gap-4">
-            <button type="button" onClick={copyMessage} className="pressable inline-flex min-h-11 items-center rounded-sm border border-ink/40 px-4 text-sm font-semibold hover:border-ink">
+            <button type="button" onClick={copyMessage} className="pressable inline-flex min-h-11 items-center rounded-sm border border-ink/40 px-4 text-t-sm font-semibold hover:border-ink">
               Copy your message
             </button>
-            <span aria-live="polite" className="text-sm text-ink-soft">
+            <span aria-live="polite" className="text-t-sm text-ink-soft">
               {copied ? "Copied. Paste it into an email or message." : ""}
             </span>
           </div>
@@ -504,7 +506,7 @@ export function EnquiryForm({
         <button
           type="submit"
           disabled={pending}
-          className="pressable inline-flex min-h-12 items-center justify-center gap-3 whitespace-nowrap rounded-sm bg-forest px-7 font-semibold text-paper hover:bg-forest-2 disabled:cursor-progress disabled:opacity-80"
+          className="pressable inline-flex min-h-12 items-center justify-center gap-3 max-w-full text-center sm:whitespace-nowrap rounded-sm bg-forest px-7 font-semibold text-paper hover:bg-forest-2 disabled:cursor-progress disabled:opacity-80"
         >
           {pending ? (
             <>
@@ -517,7 +519,7 @@ export function EnquiryForm({
             "Send enquiry"
           )}
         </button>
-        <p aria-live="polite" className={clsx("text-sm", errorCount ? "font-semibold text-[#a3261b]" : "text-ink-soft")}>
+        <p aria-live="polite" className={clsx("text-t-sm", errorCount ? "font-semibold text-status-error" : "text-ink-soft")}>
           {pending
             ? "Sending your enquiry."
             : errorCount
@@ -532,9 +534,9 @@ export function EnquiryForm({
 function Field({ id, label, optional, error, children }: { id: string; label: string; optional?: boolean; error?: string; children: React.ReactNode }) {
   return (
     <div className="min-w-0">
-      <label htmlFor={id} className="flex items-baseline gap-2 text-[0.95rem] font-semibold">
+      <label htmlFor={id} className="flex items-baseline gap-2 text-t-sm font-semibold">
         {label}
-        {optional ? <span className="text-sm font-normal text-ink-soft">(optional)</span> : null}
+        {optional ? <span className="text-t-sm font-normal text-ink-soft">(optional)</span> : null}
       </label>
       {children}
       {error ? <FieldError id={`${id}-error`}>{error}</FieldError> : null}
@@ -544,11 +546,11 @@ function Field({ id, label, optional, error, children }: { id: string; label: st
 
 function FieldError({ id, children }: { id: string; children: React.ReactNode }) {
   return (
-    <p id={id} className="mt-2 flex items-start gap-2 text-sm font-semibold text-[#a3261b]">
+    <p id={id} className="mt-2 flex items-start gap-2 text-t-sm font-semibold text-status-error">
       <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" className="mt-0.5 shrink-0">
         <circle cx="8" cy="8" r="7" fill="currentColor" />
-        <path d="M8 4.2v4.6" stroke="#fff" strokeWidth="1.7" strokeLinecap="round" />
-        <circle cx="8" cy="11.4" r="1" fill="#fff" />
+        <path d="M8 4.2v4.6" stroke="var(--sc-canvas)" strokeWidth="1.7" strokeLinecap="round" />
+        <circle cx="8" cy="11.4" r="1" fill="var(--sc-canvas)" />
       </svg>
       <span>{children}</span>
     </p>
@@ -557,7 +559,7 @@ function FieldError({ id, children }: { id: string; children: React.ReactNode })
 
 function ContextChip({ label, value, removable, onRemove }: { label: string; value: string; removable: boolean; onRemove: () => void }) {
   return (
-    <span className="inline-flex min-h-11 max-w-full items-center rounded-sm border border-ink/30 bg-surface pl-3 text-sm">
+    <span className="inline-flex min-h-11 max-w-full items-center rounded-sm border border-ink/30 bg-surface pl-3 text-t-sm">
       <span className="min-w-0 truncate py-2 pr-3">
         <span className="text-ink-soft">{label}: </span>
         <span className="font-semibold">{value}</span>

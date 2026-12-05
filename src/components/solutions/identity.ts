@@ -1,5 +1,6 @@
 import { CTA } from "@/lib/site";
 import { absoluteUrl } from "@/lib/site";
+import { assertGroundHexMatchesCss } from "@/components/solutions/groundCheck";
 import { getSolutionsBySlugs, resolveImage, resolveImages, type ContentImage, type ResolvedImage, type Solution } from "@/lib/content";
 
 /* families ------------------------------------------------------------------ */
@@ -27,6 +28,7 @@ export function familySolutions(id: FamilyId): Solution[] {
 
 export type Ground = "forest" | "midnight" | "paper";
 
+/** Ground canvases for the contrast maths. Must equal --g-paper, --g-paper-2, --g-forest and --g-midnight in globals.css (checked by groundCheck.ts). */
 export const GROUND_HEX: Record<Ground | "sunken", string> = {
   forest: "#123628",
   midnight: "#0d1c2e",
@@ -35,6 +37,9 @@ export const GROUND_HEX: Record<Ground | "sunken", string> = {
 };
 
 const INK = "#13201a";
+
+// Fails dev and `next build` if these copies drift from the palette in globals.css.
+assertGroundHexMatchesCss({ ...GROUND_HEX, ink: INK });
 
 function rgb(hex: string): [number, number, number] {
   const h = hex.replace("#", "");
@@ -108,6 +113,21 @@ export function heroImage(s: Solution): ResolvedImage | null {
 export function supportingPhotos(s: Solution): ResolvedImage[] {
   const hero = heroImage(s);
   return resolveImages(s.images.filter((i) => i.kind === "marketing" && !isLogo(i))).filter((i) => i.file !== hero?.file);
+}
+
+/** Logos, product graphics, flyers: designed artwork rather than a photograph. */
+const isGraphic = (i: ContentImage) => isLogo(i) || /\b(graphic|flyer|poster|banner)\b/i.test(i.alt);
+
+/**
+ * A stand-in photograph (stock or staged), not a product screen or the product's own artwork.
+ * Site rule: a photograph stands in only where there is no product screen, and it says so.
+ * Wherever one renders beside real screens, caption it 'Illustrative image', or use a neutral
+ * tile where the thumbnail is too small for a caption.
+ */
+export function isIllustrative(img: ContentImage | null | undefined): boolean {
+  if (!img) return false;
+  if (img.kind === "screenshot" || img.kind === "mobile" || img.kind === "map" || img.kind === "logo") return false;
+  return !isGraphic(img);
 }
 
 export const isPhone = (img: ResolvedImage) => img.kind === "mobile" || img.height > img.width * 1.3;

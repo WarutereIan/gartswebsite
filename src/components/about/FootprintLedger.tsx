@@ -23,7 +23,7 @@ export function FootprintLedger({
           <h2 id="footprint-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl" data-sc-in>
             Based in Nairobi, working across the region
           </h2>
-          <p className="mt-6 max-w-[46ch] text-ink-soft" data-sc-in>
+          <p className="mt-6 max-w-measure-caption text-ink-soft" data-sc-in>
             The office is in Nairobi. The {plural(projectTotal, "project")} documented on this site took place in{" "}
             {plural(footprint.length, "country", "countries")}, mostly in Eastern Africa and the Horn.
           </p>
@@ -31,14 +31,14 @@ export function FootprintLedger({
             <dl className="mt-12 grid max-w-[26rem] grid-cols-2 gap-x-8" data-sc-in data-sc-stagger="70">
               {stats.map((s) => (
                 <div key={s.label} className="flex flex-col-reverse justify-end border-t border-hairline-strong pt-4">
-                  <dt className="mt-1 text-sm font-medium text-ink-soft">{s.label}</dt>
+                  <dt className="mt-1 text-t-sm font-medium text-ink-soft">{s.label}</dt>
                   <dd className="sc-display sc-nums text-t-2xl md:text-t-3xl">{s.value}</dd>
                 </div>
               ))}
             </dl>
           ) : null}
           {stats.length ? (
-            <p className="mt-5 max-w-[44ch] text-xs leading-relaxed text-ink-soft">
+            <p className="mt-5 max-w-measure-caption type-label leading-relaxed text-ink-soft">
               {stats.map((s) => s.label).join(" and ")} are GARTS&rsquo;s published figures. The ledger counts only the projects documented
               on this site.
             </p>
@@ -70,7 +70,7 @@ export function FootprintLedger({
               </li>
             ))}
           </ol>
-          <p className="mt-5 text-sm text-ink-soft">Select a country to see its projects in the work index.</p>
+          <p className="mt-5 type-body-sm text-ink-soft">Select a country to see its projects in the work index.</p>
         </figure>
       </div>
     </section>

@@ -44,10 +44,10 @@ export function SolutionsPlate() {
               <h2 id="solutions-title" className="sc-display mt-5 text-t-2xl md:text-t-3xl">
                 Software we build, deploy and support
               </h2>
-              <p className="mt-6 max-w-[34ch] text-ink-soft">
+              <p className="mt-6 max-w-measure-display text-ink-soft">
                 Alongside the consulting work, GARTS runs its own platforms: from monitoring and evaluation to marketplaces, logistics and maps.
               </p>
-              <Link href="/solutions" className="link-line mt-7 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+              <Link href="/solutions" className="link-line mt-7 inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
                 All solutions<span aria-hidden="true">&nbsp;&rarr;</span>
               </Link>
             </div>
@@ -87,11 +87,11 @@ export function SolutionsPlate() {
                 </Link>
                 <p className="sr-only">{shot!.imgs.map((i) => i.alt).join(" ")}</p>
                 <p className="sc-label mt-6">{s.category}</p>
-                <h3 id={`sol-${s.slug}`} className="mt-1.5 font-serif text-t-xl leading-tight">
+                <h3 id={`sol-${s.slug}`} className="mt-1.5 type-card-title leading-tight">
                   {s.name}
                 </h3>
-                <p className="mt-2 max-w-[38ch] text-[0.95rem] leading-snug text-ink-soft">{s.tagline}</p>
-                <Link href={`/solutions/${s.slug}`} className="link-line mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+                <p className="mt-2 max-w-measure-caption type-body-sm leading-snug text-ink-soft">{s.tagline}</p>
+                <Link href={`/solutions/${s.slug}`} className="link-line mt-4 inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
                   Explore {s.name}
                   <span aria-hidden="true">&nbsp;&rarr;</span>
                 </Link>
@@ -107,14 +107,14 @@ export function SolutionsPlate() {
                       <li key={s.slug}>
                         <Link href={`/solutions/${s.slug}`} className="group block py-4">
                           <span className="block font-serif text-t-lg leading-tight group-hover:text-accent-text">{s.name}</span>
-                          <span className="mt-1 block text-sm text-ink-soft">{s.tagline}</span>
+                          <span className="mt-1 block type-body-sm text-ink-soft">{s.tagline}</span>
                         </Link>
                       </li>
                     ))}
                   </ul>
                 </>
               ) : null}
-              <p className="mt-8 max-w-[30ch] text-ink-soft">See a platform working on your own use case.</p>
+              <p className="mt-8 max-w-measure-display text-ink-soft">See a platform working on your own use case.</p>
               <div className="mt-5">
                 <ButtonLink href={CTA.demo.href} variant="accent">
                   {CTA.demo.label}

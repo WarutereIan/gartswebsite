@@ -73,7 +73,7 @@ export default async function WorkPage({ searchParams }: { searchParams: Search 
             <h2 id="index-title" className="sc-display max-w-[20ch] text-t-2xl md:text-t-3xl">
               Every project in the record
             </h2>
-            <p className="mt-5 max-w-[56ch] text-t-base text-ink-soft">
+            <p className="mt-5 max-w-measure text-t-base text-ink-soft">
               The full project index, newest first. Narrow it by sector, capability, country or type of work, or switch to the table to scan.
             </p>
           </div>

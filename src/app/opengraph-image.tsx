@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { contourPaths } from "@/components/ui/ContourField";
+import { contourPaths } from "@/components/ui/contours";
 import { SITE } from "@/lib/site";
 
 export const alt = "GARTS Africa: turning knowledge into action";

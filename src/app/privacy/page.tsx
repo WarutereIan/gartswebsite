@@ -58,7 +58,7 @@ export default function PrivacyPage() {
               Last updated <time dateTime={UPDATED}>{fmtDate(UPDATED)}</time>
             </p>
             <nav aria-label="On this page" className="mt-6 hidden lg:block">
-              <ol className="border-b border-hairline text-[0.95rem]">
+              <ol className="border-b border-hairline text-t-sm">
                 {SECTIONS.map((s) => (
                   <li key={s.id} className="border-t border-hairline">
                     <a href={`#${s.id}`} className="flex min-h-11 items-center py-1 hover:text-accent-text">

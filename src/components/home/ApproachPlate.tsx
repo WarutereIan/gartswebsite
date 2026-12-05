@@ -31,10 +31,10 @@ export function ApproachPlate() {
             <h2 id="approach-title" className="sc-display text-t-2xl md:text-t-3xl">
               How an engagement runs
             </h2>
-            <p className="mt-5 max-w-[52ch] text-ink-soft">
+            <p className="mt-5 max-w-measure text-ink-soft">
               Research, data systems, maps and software follow the same five stages, from the first question to what is learned afterwards.
             </p>
-            <Link href="/about/approach" className="link-line mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+            <Link href="/about/approach" className="link-line mt-3 inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
               Our approach in detail<span aria-hidden="true">&nbsp;&rarr;</span>
             </Link>
           </div>
@@ -50,7 +50,7 @@ export function ApproachPlate() {
                 <li key={s.title} className="atlas-approach__stage-item" style={{ "--at": (i / (STAGES.length - 1)).toFixed(3) } as React.CSSProperties}>
                   <span aria-hidden="true" className="atlas-approach__node" />
                   <h3 className="font-serif text-t-xl leading-[1.05]">{s.title}</h3>
-                  <p className="mt-3 max-w-[26ch] text-[0.95rem] leading-snug text-ink-soft">{s.body}</p>
+                  <p className="mt-3 max-w-[26ch] type-body-sm leading-snug text-ink-soft">{s.body}</p>
                 </li>
               ))}
             </ol>

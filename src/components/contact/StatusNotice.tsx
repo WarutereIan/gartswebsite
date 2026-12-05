@@ -41,7 +41,7 @@ export function StatusNotice({ status, contact }: { status: EnquiryStatus; conta
       <p className="flex items-start gap-3 text-t-lg font-semibold leading-snug">
         <span
           aria-hidden="true"
-          className={ok ? "mt-1.5 size-3 shrink-0 rounded-full bg-accent ring-2 ring-forest/70" : "mt-1.5 size-3 shrink-0 rotate-45 bg-[#a3261b]"}
+          className={ok ? "mt-1.5 size-3 shrink-0 rounded-full bg-accent ring-2 ring-forest/70" : "mt-1.5 size-3 shrink-0 rotate-45 bg-status-error"}
         />
         {c.title}
       </p>

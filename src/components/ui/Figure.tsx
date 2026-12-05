@@ -36,7 +36,7 @@ export function Figure({
           className={clsx("h-auto w-full", imgClassName)}
         />
       )}
-      {caption ? <figcaption className="mt-3 text-sm text-ink-soft">{caption}</figcaption> : null}
+      {caption ? <figcaption className="mt-3 type-body-sm text-ink-soft">{caption}</figcaption> : null}
     </figure>
   );
 }

@@ -19,9 +19,9 @@ export function SiteFooter() {
       <div className="mx-auto max-w-site px-gutter pb-10 pt-20">
         <div className="grid gap-12 border-b border-hairline pb-14 lg:grid-cols-[1.1fr_2fr]">
           <div>
-            <Wordmark inverse />
-            <p className="mt-6 max-w-[34ch] font-serif text-t-xl leading-[1.15]">{SITE.tagline}</p>
-            <p className="mt-4 max-w-[46ch] text-sm text-ink-soft">{SITE.expansion}. Research, data intelligence and technology from Nairobi, across Eastern Africa and the Horn.</p>
+            <Wordmark inverse className="wordmark-fit" />
+            <p className="mt-6 max-w-measure-display font-serif text-t-xl leading-[1.15]">{SITE.tagline}</p>
+            <p className="mt-4 max-w-measure-caption type-body-sm text-ink-soft">{SITE.expansion}. Research, data intelligence and technology from Nairobi, across Eastern Africa and the Horn.</p>
             <Link
               href={CTA.conversation.href}
               className="pressable mt-8 inline-flex rounded-sm bg-accent px-5 py-3 font-semibold text-accent-ink hover:brightness-105"
@@ -45,7 +45,7 @@ export function SiteFooter() {
         <div className="grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-3">
           <address className="not-italic">
             <p className="sc-label">Write</p>
-            <a href={`mailto:${org.contact.email}`} className="link-line mt-2 inline-block text-t-lg">
+            <a href={`mailto:${org.contact.email}`} className="link-line mt-2 inline-block max-w-full text-t-lg">
               {org.contact.email}
             </a>
           </address>
@@ -55,7 +55,7 @@ export function SiteFooter() {
               {org.contact.phone}
             </a>
             {org.contact.whatsapp ? (
-              <a href={org.contact.whatsapp} className="link-line ml-4 text-sm text-ink-soft" rel="noopener">
+              <a href={org.contact.whatsapp} className="link-line ml-4 text-t-sm text-ink-soft" rel="noopener">
                 WhatsApp
               </a>
             ) : null}
@@ -66,7 +66,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-4 border-t border-hairline pt-8 text-sm text-ink-soft md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-4 border-t border-hairline pt-8 text-t-sm text-ink-soft md:flex-row md:items-center md:justify-between">
           <p>
             &copy; {new Date().getFullYear()} {org.name}. All rights reserved.
           </p>
@@ -94,10 +94,10 @@ export function SiteFooter() {
 function FooterCol({ title, href, items }: { title: string; href: string; items: { href: string; label: string }[] }) {
   return (
     <div>
-      <Link href={href} prefetch={false} className="text-sm font-semibold hover:text-accent">
+      <Link href={href} prefetch={false} className="text-t-sm font-semibold hover:text-accent">
         {title}
       </Link>
-      <ul className="mt-4 space-y-2.5 text-sm text-ink-soft">
+      <ul className="mt-4 space-y-2.5 text-t-sm text-ink-soft">
         {items.map((i) => (
           <li key={i.href}>
             <Link href={i.href} prefetch={false} className="link-line hover:text-ink">

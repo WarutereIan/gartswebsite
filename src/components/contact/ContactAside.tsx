@@ -78,7 +78,7 @@ export function ContactAside({ details }: { details: ContactDetails }) {
               <span className="sc-label sc-nums pt-1" aria-hidden="true">
                 {i + 1}
               </span>
-              <p className="max-w-[44ch] text-[0.95rem] leading-relaxed">{step}</p>
+              <p className="max-w-measure-caption type-body-sm leading-relaxed">{step}</p>
             </li>
           ))}
         </ol>

@@ -7,11 +7,18 @@ import clsx from "clsx";
  * The plate legend: the homepage's margin navigation (desktop only).
  * Titles only, the current plate marked, every entry a link. The current
  * plate is whichever one crosses the middle of the viewport, found with an
- * IntersectionObserver on a one-line root margin. Over dark plates the legend
- * re-inks itself from the plate's data-ground.
+ * IntersectionObserver on a one-line root margin. The legend takes that
+ * plate's ground class and sits on its own near-opaque backing of the same
+ * ground, so where it overlaps a ground change (it is about 20rem tall) the
+ * ink still reads against what is actually behind it. On a matching ground the
+ * backing is invisible.
  */
+type LegendGround = "paper" | "sunken" | "forest" | "midnight";
+const GROUNDS: readonly string[] = ["paper", "sunken", "forest", "midnight"];
+const toGround = (g: string | undefined): LegendGround => (g && GROUNDS.includes(g) ? (g as LegendGround) : "paper");
+
 export function PlateLegend({ plates }: { plates: { id: string; title: string }[] }) {
-  const [current, setCurrent] = useState<{ id: string; dark: boolean } | null>(null);
+  const [current, setCurrent] = useState<{ id: string; ground: LegendGround } | null>(null);
 
   useEffect(() => {
     const els = plates
@@ -27,7 +34,7 @@ export function PlateLegend({ plates }: { plates: { id: string; title: string }[
         }
         // Document order decides if two plates touch the line at once.
         const hit = els.find((el) => crossing.has(el));
-        setCurrent(hit ? { id: hit.id, dark: hit.dataset.ground === "midnight" || hit.dataset.ground === "forest" } : null);
+        setCurrent(hit ? { id: hit.id, ground: toGround(hit.dataset.ground) } : null);
       },
       { rootMargin: "-50% 0px -49.5% 0px", threshold: 0 },
     );
@@ -38,10 +45,9 @@ export function PlateLegend({ plates }: { plates: { id: string; title: string }[
   return (
     <nav
       aria-label="Plates on this page"
-      data-tone={current?.dark ? "dark" : "light"}
-      className={clsx("atlas-legend", current ? "atlas-legend--on" : "atlas-legend--off")}
+      className={clsx("atlas-legend", `ground-${current?.ground ?? "paper"}`, current ? "atlas-legend--on" : "atlas-legend--off")}
     >
-      <p className="sc-label mb-3 text-[0.68rem]">Plates</p>
+      <p className="sc-label mb-3">Plates</p>
       <ol>
         {plates.map((p) => {
           const on = current?.id === p.id;

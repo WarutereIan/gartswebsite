@@ -16,6 +16,7 @@ import {
   hostOf,
   hueVars,
   identityOf,
+  isIllustrative,
   productActions,
   productScreens,
   supportingPhotos,
@@ -31,13 +32,13 @@ export function ProductOverview({ solution }: { solution: Solution }) {
       <div className={clsx(wrap, "pb-section pt-[clamp(4rem,8vw,7.5rem)]")}>
         <div data-sc-in>
           <span aria-hidden="true" className="block h-[3px] w-14 bg-[var(--hue)]" />
-          <p className="sc-display mt-7 max-w-[36ch] text-t-xl text-balance md:text-t-2xl">{solution.positioning}</p>
+          <p className="sc-display mt-7 max-w-measure-display text-t-xl text-balance md:text-t-2xl">{solution.positioning}</p>
         </div>
         <div className="mt-[clamp(4rem,9vw,8rem)] grid gap-6 lg:grid-cols-12 lg:gap-10" data-sc-in>
           <h2 id="problem-title" className="sc-display text-t-xl md:text-t-2xl lg:col-span-4">
             The problem
           </h2>
-          <p className="sc-lede max-w-[58ch] text-pretty lg:col-span-7 lg:col-start-6">{solution.problem}</p>
+          <p className="sc-lede max-w-measure text-pretty lg:col-span-7 lg:col-start-6">{solution.problem}</p>
         </div>
       </div>
     </section>
@@ -67,7 +68,7 @@ export function ProductFeatures({ solution }: { solution: Solution }) {
                   <span aria-hidden="true" className="size-2 shrink-0 -translate-y-[0.2em] rounded-[1px] bg-[var(--hue)]" />
                   {f.title}
                 </dt>
-                <dd className="mt-2 max-w-[52ch] pl-5 text-ink-soft">{f.body}</dd>
+                <dd className="mt-2 max-w-measure pl-5 text-ink-soft">{f.body}</dd>
               </div>
             ))}
           </dl>
@@ -108,7 +109,7 @@ export function ProductDetail({ solution }: { solution: Solution }) {
 
 function DescriptionBody({ paragraphs, className }: { paragraphs: string[]; className?: string }) {
   return (
-    <div className={clsx("max-w-[62ch] space-y-5 text-pretty leading-[1.68]", className)} data-sc-in data-sc-stagger="60">
+    <div className={clsx("max-w-measure space-y-5 text-pretty leading-[1.68]", className)} data-sc-in data-sc-stagger="60">
       {paragraphs.map((p, i) => (
         <p key={i} className={i === 0 ? "text-t-lg leading-[1.5]" : "text-ink-soft"}>
           {p}
@@ -197,7 +198,7 @@ export function DimesSuite({ current }: { current: Solution }) {
           <h2 id="suite-title" className="sc-display text-t-2xl">
             The DIMES suite
           </h2>
-          <p className="mt-5 max-w-[60ch] text-ink-soft">
+          <p className="mt-5 max-w-measure text-ink-soft">
             DIMES Collect gathers data in the field, offline if needed, and syncs it to DIMES IDMS, where programmes are planned, tracked and reported. DIMES BI turns data from existing collection systems into KPI, budget and map dashboards.
           </p>
         </div>
@@ -213,7 +214,7 @@ export function DimesSuite({ current }: { current: Solution }) {
                   </div>
                 ) : null}
                 <p className="sc-label mt-5">{s.category}</p>
-                <h3 className="mt-1 font-serif text-t-xl leading-tight">
+                <h3 className="mt-1 type-card-title leading-tight">
                   {here ? (
                     <span aria-current="page">{s.name}</span>
                   ) : (
@@ -222,7 +223,7 @@ export function DimesSuite({ current }: { current: Solution }) {
                     </Link>
                   )}
                 </h3>
-                <p className="mt-2 max-w-[40ch] text-sm text-ink-soft">{here ? "You are on this page." : s.tagline}</p>
+                <p className="mt-2 max-w-measure-caption type-body-sm text-ink-soft">{here ? "You are on this page." : s.tagline}</p>
               </li>
             );
           })}
@@ -283,7 +284,7 @@ export function ProductAvailability({ solution }: { solution: Solution }) {
           <h2 id="availability-title" className="sc-display max-w-[14ch] text-t-2xl text-balance md:text-t-3xl">
             See {solution.name} for yourself
           </h2>
-          <p className="sc-lede mt-6 max-w-[42ch] text-ink-soft">{lede}</p>
+          <p className="sc-lede mt-6 max-w-measure-caption text-ink-soft">{lede}</p>
           <div className="mt-9 flex flex-wrap gap-3">
             <ActionButton action={primary} tone="hue" />
             {secondary ? <ActionButton action={secondary} tone="outline" /> : null}
@@ -324,7 +325,9 @@ export function OtherSolutions({ current }: { current: Solution }) {
         </div>
         <ul className="mt-12 grid gap-x-12 border-b border-hairline sm:grid-cols-2" data-sc-in data-sc-stagger="40">
           {others.map((s) => {
-            const thumb = heroImage(s);
+            // Too small for a caption: a stock stand-in photo becomes the neutral hue tile instead.
+            const hero = heroImage(s);
+            const thumb = isIllustrative(hero) ? null : hero;
             return (
               <li key={s.slug} className="group relative flex items-center gap-5 border-t border-hairline py-5" style={hueVars(s, "paper")}>
                 <div className="hidden w-24 shrink-0 overflow-hidden rounded-sm border border-hairline bg-surface sm:block" aria-hidden="true">
@@ -341,7 +344,7 @@ export function OtherSolutions({ current }: { current: Solution }) {
                       {s.name}
                     </Link>
                   </h3>
-                  <p className="mt-1 text-sm text-ink-soft">{s.tagline}</p>
+                  <p className="mt-1 type-body-sm text-ink-soft">{s.tagline}</p>
                 </div>
               </li>
             );

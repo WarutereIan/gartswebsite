@@ -49,7 +49,7 @@ export function SolutionsHero() {
         </h1>
         <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:mt-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
-            <p className="sc-lede max-w-[40ch] text-ink-soft">
+            <p className="sc-lede max-w-measure-caption text-ink-soft">
               The {n} platforms GARTS has built for monitoring and evaluation, digital marketplaces, operations, mapping and learning.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -59,7 +59,7 @@ export function SolutionsHero() {
               <ul className="border-b border-hairline">
                 {FAMILIES.map((f) => (
                   <li key={f.id}>
-                    <a href={`#${f.id}`} className="group flex min-h-11 items-center justify-between gap-4 border-t border-hairline py-2.5 text-sm font-semibold">
+                    <a href={`#${f.id}`} className="group flex min-h-11 items-center justify-between gap-4 border-t border-hairline py-2.5 text-t-sm font-semibold">
                       <span className="group-hover:text-accent-text">{f.title}</span>
                       <span className="sc-label sc-nums">{f.slugs.length}</span>
                     </a>
@@ -107,8 +107,8 @@ function Entry({ s, ground, className, body = false, size = "lg" }: { s: Solutio
           {s.name}
         </Link>
       </h3>
-      <p className="mt-3 max-w-[40ch] text-t-lg leading-snug text-balance">{s.tagline}</p>
-      {body ? <p className="mt-4 max-w-[48ch] text-ink-soft">{s.positioning}</p> : null}
+      <p className="mt-3 max-w-measure-caption text-t-lg leading-snug text-balance">{s.tagline}</p>
+      {body ? <p className="mt-4 max-w-measure-caption text-ink-soft">{s.positioning}</p> : null}
       <p className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
         <Link href={`/solutions/${s.slug}`} className="inline-flex min-h-11 items-center gap-2 font-semibold text-[color:var(--hue)]">
           <span className="link-line">Explore {s.name}</span>
@@ -135,7 +135,7 @@ function FamilyHead({ id, title, intro }: { id: FamilyId; title: string; intro: 
       <h2 id={`${id}-title`} className="sc-display text-t-3xl">
         {title}
       </h2>
-      <p className="sc-lede mt-5 max-w-[54ch] text-ink-soft">{intro}</p>
+      <p className="sc-lede mt-5 max-w-measure text-ink-soft">{intro}</p>
     </div>
   );
 }
@@ -234,7 +234,7 @@ export function OperationsFamily() {
             {photo ? (
               <figure>
                 <PhotoFrame image={photo} sizes="(min-width: 1024px) 26vw, 100vw" ratio={4 / 3} />
-                <figcaption className="mt-2 text-xs text-ink-soft">Illustrative image</figcaption>
+                <figcaption className="mt-2 type-label text-ink-soft">Illustrative image</figcaption>
               </figure>
             ) : null}
             <Entry s={idmis} ground="sunken" body size="md" className="mt-8" />
@@ -281,7 +281,7 @@ export function SpatialFamily() {
           {laptop ? (
             <figure className="lg:col-span-6 lg:col-start-7">
               <PhotoFrame image={laptop} sizes="(min-width: 1024px) 46vw, 100vw" ratio={16 / 9} />
-              <figcaption className="mt-2 text-xs text-ink-soft">Illustrative image</figcaption>
+              <figcaption className="mt-2 type-label text-ink-soft">Illustrative image</figcaption>
             </figure>
           ) : null}
         </div>

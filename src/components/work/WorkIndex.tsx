@@ -168,7 +168,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
                       value={value}
                       onChange={(e) => setFilter(f.key, e.target.value)}
                       className={clsx(
-                        "pressable block min-h-11 w-full appearance-none truncate rounded-sm border bg-surface py-2 pl-3 pr-9 text-[0.95rem]",
+                        "pressable block min-h-11 w-full appearance-none truncate rounded-sm border bg-surface py-2 pl-3 pr-9 text-t-sm",
                         value ? "border-ink font-semibold" : "border-hairline-strong hover:border-ink",
                       )}
                     >
@@ -197,7 +197,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
               {/* Only needed without JS: with JS a choice applies as soon as it is made. */}
               <button
                 type="submit"
-                className="pressable min-h-11 rounded-sm bg-forest px-5 text-[0.95rem] font-semibold text-paper hover:bg-forest-2 [html.js_&]:hidden"
+                className="pressable min-h-11 rounded-sm bg-forest px-5 text-t-sm font-semibold text-paper hover:bg-forest-2 [html.js_&]:hidden"
               >
                 Apply filters
               </button>
@@ -208,7 +208,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
                     e.preventDefault();
                     clearFilters();
                   }}
-                  className="pressable inline-flex min-h-11 items-center px-1 text-[0.95rem] font-semibold text-ink underline decoration-accent decoration-2 underline-offset-[0.3em] hover:decoration-ink"
+                  className="pressable inline-flex min-h-11 items-center px-1 text-t-sm font-semibold text-ink underline decoration-accent decoration-2 underline-offset-[0.3em] hover:decoration-ink"
                 >
                   Clear filters
                 </a>
@@ -216,7 +216,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
                 <button
                   type="button"
                   disabled
-                  className="pressable min-h-11 px-1 text-[0.95rem] font-semibold text-ink-soft [html:not(.js)_&]:hidden"
+                  className="pressable min-h-11 px-1 text-t-sm font-semibold text-ink-soft [html:not(.js)_&]:hidden"
                 >
                   Clear filters
                 </button>
@@ -230,7 +230,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
         <p role="status" aria-live="polite" aria-atomic="true" className="sc-label sc-nums text-ink">
           {statusText}
         </p>
-        <nav aria-label="Display projects as" className="flex rounded-sm border border-hairline-strong p-0.5">
+        <nav aria-label="Display projects as" className="flex max-w-full flex-wrap rounded-sm border border-hairline-strong p-0.5">
           {(["list", "table"] as const).map((v) => (
             <a
               key={v}
@@ -241,7 +241,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
                 if (view !== v) setView(v);
               }}
               className={clsx(
-                "pressable inline-flex min-h-10 min-w-20 items-center justify-center rounded-[3px] px-4 text-sm font-semibold",
+                "pressable inline-flex min-h-11 min-w-20 items-center justify-center rounded-[3px] px-4 text-t-sm font-semibold",
                 SCROLL_CLEAR,
                 view === v ? "bg-forest text-paper" : "text-ink-soft hover:text-ink",
               )}
@@ -255,14 +255,14 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
       {visible.length === 0 ? (
         <div className="border-t border-hairline py-16">
           <p className="font-serif text-t-xl">No projects match all of these filters.</p>
-          <p className="mt-3 max-w-[52ch] text-ink-soft">Try removing one of them, or clear the filters to see the full record.</p>
+          <p className="mt-3 max-w-measure text-ink-soft">Try removing one of them, or clear the filters to see the full record.</p>
           <a
             href={clearHref}
             onClick={(e) => {
               e.preventDefault();
               clearFilters();
             }}
-            className="pressable mt-6 inline-flex min-h-11 items-center rounded-sm bg-forest px-5 text-[0.95rem] font-semibold text-paper hover:bg-forest-2"
+            className="pressable mt-6 inline-flex min-h-11 items-center rounded-sm bg-forest px-5 text-t-sm font-semibold text-paper hover:bg-forest-2"
           >
             Clear filters
           </a>
@@ -288,12 +288,12 @@ function WorkList({ items }: { items: WorkItem[] }) {
         <li key={item.slug} className="group relative grid grid-cols-[minmax(0,1fr)_4.5rem] gap-x-4 gap-y-2 border-t border-hairline py-6 sm:grid-cols-[minmax(0,1fr)_7rem] md:grid-cols-[5.5rem_minmax(0,1fr)_10rem] md:gap-x-8 md:py-8 lg:grid-cols-[7rem_minmax(0,1fr)_13rem]">
           <p className="sc-label sc-nums col-span-2 text-ink md:col-span-1 md:pt-1.5">{item.year ?? <span className="sr-only">Year not stated</span>}</p>
           <div className="min-w-0">
-            <h3 className="font-serif text-[1.4rem] leading-[1.12] text-balance md:text-[1.75rem]">
+            <h3 className="type-list-title">
               <Link href={`/work/${item.slug}`} prefetch={false} className={clsx("after:absolute after:inset-0 group-hover:text-accent-text", SCROLL_CLEAR)}>
                 {item.title}
               </Link>
             </h3>
-            <p className="mt-3 max-w-[62ch] text-[0.95rem] leading-relaxed text-ink-soft md:text-[0.98rem]">{item.summary}</p>
+            <p className="mt-3 max-w-measure type-body-sm leading-relaxed text-ink-soft">{item.summary}</p>
             <p className="sc-label mt-4 flex flex-wrap gap-x-4 gap-y-1">
               <span>{item.typeLabel}</span>
               {item.countries.length ? <span>{item.countries.join(", ")}</span> : null}
@@ -336,7 +336,7 @@ function WorkTable({ items }: { items: WorkItem[] }) {
       tabIndex={0}
       className={clsx("-mx-gutter overflow-x-auto px-gutter focus-visible:outline-offset-[-2px] sm:-mx-1.5 sm:px-1.5", SCROLL_CLEAR)}
     >
-      <table className="w-full min-w-[46rem] border-collapse text-left text-[0.95rem]">
+      <table className="w-full min-w-[46rem] border-collapse text-left text-t-sm">
         <caption className="sr-only">Projects in the GARTS record, with type, country, year and sector</caption>
         <thead>
           <tr className="border-b border-hairline-strong">

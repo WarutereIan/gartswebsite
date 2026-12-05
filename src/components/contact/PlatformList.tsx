@@ -18,7 +18,7 @@ export function PlatformList({ solutions }: { solutions: Solution[] }) {
           <h2 id="platforms-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl">
             Want to see a platform first?
           </h2>
-          <p className="mt-6 max-w-[40ch] text-ink-soft">
+          <p className="mt-6 max-w-measure-caption text-ink-soft">
             Each platform has its own page with screens, features and who it is for. Read up first, or ask for a walkthrough with your own use in mind.
           </p>
           <p className="mt-8">
@@ -32,16 +32,16 @@ export function PlatformList({ solutions }: { solutions: Solution[] }) {
           {solutions.map((s) => (
             <li key={s.slug} className="grid gap-x-8 gap-y-1 border-b border-ink/25 py-5 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)_auto] sm:items-baseline">
               <div className="min-w-0">
-                <Link href={`/solutions/${s.slug}`} className="font-serif text-t-xl leading-tight underline decoration-transparent decoration-1 underline-offset-[0.2em] hover:decoration-current">
+                <Link href={`/solutions/${s.slug}`} className="type-card-title leading-tight underline decoration-transparent decoration-1 underline-offset-[0.2em] hover:decoration-current">
                   {s.name}
                 </Link>
                 <p className="sc-label mt-1">{s.category}</p>
               </div>
-              <p className="max-w-[48ch] text-[0.95rem] text-ink-soft">{s.tagline}</p>
+              <p className="max-w-measure-caption type-body-sm text-ink-soft">{s.tagline}</p>
               {s.primaryCta.kind === "demo" ? (
                 <Link
                   href={`/contact?intent=demo&solution=${encodeURIComponent(s.slug)}#enquiry-form`}
-                  className="mt-2 inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap text-sm font-semibold text-ink underline decoration-accent decoration-2 underline-offset-[0.3em] hover:decoration-ink sm:mt-0"
+                  className="mt-2 inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap text-t-sm font-semibold text-ink underline decoration-accent decoration-2 underline-offset-[0.3em] hover:decoration-ink sm:mt-0"
                 >
                   {CTA.demo.label}
                   <span className="sr-only"> of {s.name}</span>

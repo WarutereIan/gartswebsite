@@ -18,7 +18,8 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ContourField } from "@/components/ui/ContourField";
 import { SolutionCard } from "@/components/site/SolutionCard";
 import { SectorFrame } from "@/components/sectors/SectorFrame";
-import { darkHairlines, isScreen, projectCountLabel } from "@/components/sectors/data";
+import { isScreen, projectCountLabel } from "@/components/sectors/data";
+import { hueVars, isIllustrative } from "@/components/solutions/identity";
 
 /* Hero ------------------------------------------------------------------------ */
 
@@ -50,7 +51,7 @@ export function SectorHero({
         <div className="mt-10 grid gap-12 lg:grid-cols-12 lg:items-end lg:gap-x-10">
           <div className={image ? "lg:col-span-7" : "lg:col-span-9"}>
             <h1 className="sc-display max-w-[17ch] text-t-2xl sm:text-t-3xl">{sector.title}</h1>
-            <p className="sc-lede mt-7 max-w-[48ch] text-ink-soft">{sector.summary}</p>
+            <p className="sc-lede mt-7 max-w-measure text-ink-soft">{sector.summary}</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink href={topic("project")}>{CTA.project.label}</ButtonLink>
               <ButtonLink href={topic("proposal")} variant="secondary">
@@ -71,7 +72,7 @@ export function SectorHero({
                 imageSource ? (
                   <>
                     <span className="sc-label">From the record</span>{" "}
-                    <Link href={`/work/${imageSource.slug}`} className="link-line hover:text-ink">
+                    <Link href={`/work/${imageSource.slug}`} className="link-inline hover:text-ink">
                       {imageSource.title}
                     </Link>
                   </>
@@ -106,7 +107,7 @@ export function SectorIntro({
           <h2 id="intro-title" className="sr-only">
             About this sector
           </h2>
-          {first ? <p className="font-serif text-t-lg leading-[1.3] text-pretty md:text-[1.85rem]">{first}</p> : null}
+          {first ? <p className="type-lead">{first}</p> : null}
           {rest.map((p) => (
             <p key={p.slice(0, 40)} className="sc-body mt-6">
               {p}
@@ -121,11 +122,11 @@ export function SectorIntro({
             </h3>
             <dl className="mt-4 border-t border-hairline-strong">
               <div className="flex items-baseline justify-between gap-4 border-b border-hairline py-3">
-                <dt className="text-sm text-ink-soft">Recorded projects</dt>
+                <dt className="text-t-sm text-ink-soft">Recorded projects</dt>
                 <dd className="sc-nums font-semibold">{projectCount}</dd>
               </div>
               <div className="flex items-baseline justify-between gap-4 border-b border-hairline py-3">
-                <dt className="text-sm text-ink-soft">Capabilities applied</dt>
+                <dt className="text-t-sm text-ink-soft">Capabilities applied</dt>
                 <dd className="sc-nums font-semibold">{sector.capabilities.length}</dd>
               </div>
             </dl>
@@ -134,7 +135,7 @@ export function SectorIntro({
                 <h3 className="sc-label mt-8">Countries, by project</h3>
                 <ul className="mt-3 space-y-2.5">
                   {countries.map((c) => (
-                    <li key={c.country} className="grid grid-cols-[minmax(0,8rem)_minmax(0,1fr)_2ch] items-center gap-3 text-sm">
+                    <li key={c.country} className="grid grid-cols-[minmax(0,8rem)_minmax(0,1fr)_2ch] items-center gap-3 text-t-sm">
                       <span className="truncate">{c.country}</span>
                       <span aria-hidden="true" className="h-1.5 rounded-full bg-[color:color-mix(in_oklab,var(--data)_14%,transparent)]">
                         <span
@@ -194,7 +195,7 @@ export function SectorCapabilities({ sector }: { sector: Sector }) {
           <h2 id="capabilities-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl lg:col-span-7">
             The capabilities behind the work
           </h2>
-          <p className="sc-body max-w-[44ch] lg:col-span-5 lg:pb-2">
+          <p className="sc-body max-w-measure-caption lg:col-span-5 lg:pb-2">
             Each links to the full capability: what it covers, the services and deliverables, and the methods we use.
           </p>
         </div>
@@ -210,7 +211,7 @@ export function SectorCapabilities({ sector }: { sector: Sector }) {
                     {c.title}
                   </Link>
                 </h3>
-                <p className="max-w-[58ch] text-pretty text-ink-soft md:col-span-6 md:pt-2">{c.summary}</p>
+                <p className="max-w-measure text-pretty text-ink-soft md:col-span-6 md:pt-2">{c.summary}</p>
                 <span
                   aria-hidden="true"
                   className="hidden text-t-lg text-accent-text transition-transform duration-200 group-hover:translate-x-1 md:col-span-1 md:block md:pt-1 md:text-right"
@@ -270,7 +271,7 @@ export function SectorProjects({ sector, projects }: { sector: Sector; projects:
                 </Link>
               </h3>
               <p className="sc-body mt-5">{lead.summary}</p>
-              <p className="mt-6 text-[0.95rem] font-semibold text-accent-text">
+              <p className="mt-6 text-t-sm font-semibold text-accent-text">
                 <span className="underline decoration-1 underline-offset-[0.25em] group-hover:decoration-2">
                   {lead.caseStudyStrength === "full" ? "Read the case study" : "View the project"}
                 </span>
@@ -346,7 +347,7 @@ function SectorProjectCard({ project, className, sizes }: { project: Project; cl
           {project.title}
         </Link>
       </h3>
-      <p className="mt-2 max-w-[60ch] text-sm text-ink-soft">{project.summary}</p>
+      <p className="mt-2 max-w-measure type-body-sm text-ink-soft">{project.summary}</p>
     </article>
   );
 }
@@ -367,14 +368,14 @@ export function SectorSolutions({ solutions }: { solutions: Solution[] }) {
   if (!solutions.length) return null;
   const [lead, ...others] = solutions;
   return (
-    <section className="ground-midnight relative isolate overflow-hidden" style={darkHairlines} aria-labelledby="solutions-title">
+    <section className="ground-midnight relative isolate overflow-hidden" aria-labelledby="solutions-title">
       <ContourField seed={41} className="absolute -right-[12%] top-0 -z-10 h-full w-[65%] text-[color:var(--data)] opacity-[0.12]" />
       <div className="mx-auto max-w-site px-gutter py-section">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-x-10" data-sc-in>
           <h2 id="solutions-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl lg:col-span-7">
             Platforms that apply here
           </h2>
-          <p className="sc-body max-w-[44ch] lg:col-span-5 lg:pb-2">
+          <p className="sc-body max-w-measure-caption lg:col-span-5 lg:pb-2">
             GARTS products used in this sector, each with its own page, features and ways to get started.
           </p>
         </div>
@@ -395,18 +396,26 @@ export function SectorSolutions({ solutions }: { solutions: Solution[] }) {
 
 function SolutionRow({ solution }: { solution: Solution }) {
   const img = resolveImage(solution.images.find((i) => i.kind === "screenshot") ?? solution.images[0]);
+  // A stock stand-in photo would read as a product screen at this size: show a neutral hue tile instead.
+  const illustrative = isIllustrative(img);
   return (
     <li className="group relative grid grid-cols-[minmax(0,1fr)_auto] items-center gap-5 border-t border-hairline py-5">
       <div>
         <p className="sc-label">{solution.category}</p>
-        <h3 className="mt-1 font-serif text-t-xl leading-tight">
+        <h3 className="mt-1 type-card-title leading-tight">
           <Link href={`/solutions/${solution.slug}`} className="after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text">
             {solution.name}
           </Link>
         </h3>
-        <p className="mt-1.5 text-sm text-ink-soft">{solution.tagline}</p>
+        <p className="mt-1.5 type-body-sm text-ink-soft">{solution.tagline}</p>
       </div>
-      {img ? (
+      {img && illustrative ? (
+        <div
+          aria-hidden="true"
+          className="aspect-[4/3] w-24 rounded-sm border border-hairline bg-[color-mix(in_oklab,var(--hue)_22%,var(--sc-surface))] sm:w-32"
+          style={hueVars(solution, "midnight")}
+        />
+      ) : img ? (
         <div className="relative aspect-[4/3] w-24 overflow-hidden rounded-sm border border-hairline bg-surface sm:w-32">
           <Image src={img.src} alt="" fill sizes="8rem" className="object-cover object-top" />
         </div>

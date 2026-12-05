@@ -1,3 +1,4 @@
+import clsx from "clsx";
 import {
   capabilityTitle,
   getInsights,
@@ -8,6 +9,7 @@ import {
   type InsightKind,
 } from "@/lib/content";
 import { SITE, absoluteUrl } from "@/lib/site";
+import { siteContentWidth, titleSize } from "@/components/ui/titleSize";
 
 /* labels -------------------------------------------------------------------- */
 
@@ -29,13 +31,6 @@ export const KIND_PLURAL: Record<InsightKind, string> = {
 
 /** Order of the kind filter. Only kinds that occur in the record are shown. */
 export const KIND_ORDER: InsightKind[] = ["map", "dashboard", "report", "news", "opportunity"];
-
-/**
- * The shared amber text colour measures 4.46:1 on sunken paper, just under AA.
- * Sections that may sit on the sunken ground darken it slightly on an inner
- * wrapper (the ground class would win on the same element).
- */
-export const SUNKEN_ACCENT = "[--accent-text:#915400]";
 
 /**
  * Live embeds that no longer load. The salary dashboard's embed URL returned
@@ -80,11 +75,20 @@ export function slugSeed(slug: string) {
   return (h % 89) + 1;
 }
 
-/** Hero headline size by title length, so long titles stay at two lines on desktop. */
-export function titleSize(title: string) {
-  if (title.length <= 34) return "text-t-3xl md:text-t-4xl";
-  if (title.length <= 52) return "text-t-2xl md:text-t-3xl";
-  return "text-t-2xl md:text-[clamp(2.4rem,1.4rem+2.2vw,3.6rem)]";
+/**
+ * Hero headline size: the largest step that keeps the title to two lines in the hero's first
+ * column (1.7fr of the lg grid, beside the facts; the full width below lg). The two large steps
+ * are also capped at 24ch, which only binds between md and lg; long titles use the whole column.
+ */
+export function insightTitleSize(title: string) {
+  const column = (vw: number) => {
+    const content = siteContentWidth(vw);
+    if (vw < 1024) return content;
+    const gap = Math.min(Math.max(2.5 * 16, 0.06 * vw), 6 * 16);
+    return ((content - gap) * 1.7) / 2.7;
+  };
+  const t = titleSize(title, { width: column, steps: ["xl", "lg", "md", "sm"], capCh: { xl: 24, lg: 24 } });
+  return clsx(t.className, (t.step === "xl" || t.step === "lg") && "max-w-[24ch]");
 }
 
 /* index items (plain, serialisable props for the client index) -------------- */

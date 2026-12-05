@@ -75,7 +75,7 @@ export function ScreenGallery({ images, name, className }: { images: Img[]; name
       <dialog
         ref={dialog}
         aria-label={`${name} screenshots`}
-        className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none place-items-center [--accent-text:var(--g-amber)] overscroll-contain bg-[rgb(8_18_13/0.96)] p-0 text-[#f1efe6] open:grid backdrop:bg-transparent"
+        className="ground-forest fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none place-items-center overscroll-contain bg-[color-mix(in_oklab,var(--g-forest-ink)_96%,transparent)] p-0 open:grid backdrop:bg-transparent"
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}
@@ -87,14 +87,14 @@ export function ScreenGallery({ images, name, className }: { images: Img[]; name
         {current ? (
           <figure className="flex w-[min(94vw,88rem)] flex-col items-center gap-4 p-2">
             <div className="flex w-full items-center justify-between gap-4">
-              <p className="sc-label text-[#c9d3cc]" aria-live="polite">
+              <p className="sc-label text-ink-soft" aria-live="polite">
                 {name} <span className="sc-nums">{(index ?? 0) + 1} / {images.length}</span>
               </p>
               <button
                 type="button"
                 onClick={close}
                 autoFocus
-                className="pressable inline-flex min-h-11 items-center gap-2 rounded-sm border border-[#f1efe6]/30 px-4 text-sm font-semibold hover:border-[#f1efe6]/70"
+                className="pressable inline-flex min-h-11 items-center gap-2 rounded-sm border border-ink/30 px-4 text-t-sm font-semibold hover:border-ink/70"
               >
                 Close <span aria-hidden="true">&times;</span>
               </button>
@@ -106,15 +106,15 @@ export function ScreenGallery({ images, name, className }: { images: Img[]; name
               width={current.width}
               height={current.height}
               sizes="94vw"
-              className={clsx("h-auto max-h-[76dvh] w-auto max-w-full rounded-md bg-[#f5f3ec] object-contain", current.kind === "mobile" && "rounded-[1.2rem]")}
+              className={clsx("h-auto max-h-[76dvh] w-auto max-w-full rounded-md bg-paper object-contain", current.kind === "mobile" && "rounded-[1.2rem]")}
             />
-            <figcaption className="max-w-[70ch] text-center text-sm text-[#c9d3cc]">{current.alt}</figcaption>
+            <figcaption className="max-w-measure-caption text-center type-body-sm text-ink-soft">{current.alt}</figcaption>
             {images.length > 1 ? (
               <div className="flex gap-3">
-                <button type="button" onClick={() => step(-1)} className="pressable inline-flex min-h-11 items-center rounded-sm border border-[#f1efe6]/30 px-4 text-sm font-semibold hover:border-[#f1efe6]/70">
+                <button type="button" onClick={() => step(-1)} className="pressable inline-flex min-h-11 items-center rounded-sm border border-ink/30 px-4 text-t-sm font-semibold hover:border-ink/70">
                   <span aria-hidden="true">&larr;&nbsp;</span>Previous screenshot
                 </button>
-                <button type="button" onClick={() => step(1)} className="pressable inline-flex min-h-11 items-center rounded-sm border border-[#f1efe6]/30 px-4 text-sm font-semibold hover:border-[#f1efe6]/70">
+                <button type="button" onClick={() => step(1)} className="pressable inline-flex min-h-11 items-center rounded-sm border border-ink/30 px-4 text-t-sm font-semibold hover:border-ink/70">
                   Next screenshot<span aria-hidden="true">&nbsp;&rarr;</span>
                 </button>
               </div>

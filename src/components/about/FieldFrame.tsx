@@ -41,12 +41,12 @@ export function FieldFrame({
         </div>
       </div>
       {caption || project ? (
-        <figcaption className="mt-3 max-w-[60ch] text-sm text-ink-soft">
+        <figcaption className="mt-3 max-w-measure-caption type-body-sm text-ink-soft">
           {caption}
           {project ? (
             <>
               {caption ? " " : null}From{" "}
-              <Link href={`/work/${project.slug}`} className="link-line text-ink hover:text-accent-text">
+              <Link href={`/work/${project.slug}`} className="link-inline text-ink hover:text-accent-text">
                 {project.title}
               </Link>
               .

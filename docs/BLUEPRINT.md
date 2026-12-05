@@ -71,17 +71,49 @@ record something, the field is empty and the page omits it gracefully.
 | amber-deep | `#9a5a00` | accent text on paper (AA) |
 | GARTS blue | `#085196` / `#5aa2e6` on dark | data colour only: maps, charts, contour line work |
 | ink | `#13201a` | text on paper |
+| status-error | `#a3261b` / `#ff9b8c` on dark | form errors only (`--status-error`, set per ground) |
 
 Grounds are classes: `.ground-paper`, `.ground-sunken`, `.ground-forest`,
 `.ground-midnight`. Each restates `color`. Changes between grounds are hard
 cuts, never gradients.
+
+- **Light-only.** The dark chapters are grounds, not a theme, so the site
+  declares `color-scheme: only light` (viewport export in `layout.tsx` and
+  `:root` in `globals.css`) to opt out of browser force-dark modes.
+- **Focus and accent text use `--accent-text`**, the ground-relative tone
+  (deep amber on paper and sunken, amber on forest and midnight). Never use
+  `outline-accent` / `ring-accent` for an indicator: amber is about 1.9:1 on paper.
+- **State is never colour alone.** Inline links in running text keep a
+  resting underline (`.link-inline`; `.link-line` is for standalone links);
+  the current header section is underlined; the chosen contact route has an
+  inset bar. A `forced-colors` block in `globals.css` maps pressed, current
+  and checked states to `Highlight` / `HighlightText`.
+- **Stand-in photos say so.** `isIllustrative()` in `solutions/identity.ts`
+  marks stock photographs; label them 'Illustrative image' or use a neutral
+  tile where a thumbnail is too small for a caption.
+- `GROUND_HEX` in `solutions/identity.ts` copies the ground canvases for the
+  contrast maths; `groundCheck.ts` fails dev and `next build` if it drifts
+  from `globals.css`.
 
 ### Type
 - Display: **Instrument Serif** (400, italic for emphasis inside a headline).
 - Text and UI: **Manrope**.
 - Data only (coordinates, indices, figures, labels): **IBM Plex Mono** via `.sc-label`.
 - Scale: scroll-craft fluid ramp `--sc-t-xs … --sc-t-4xl` (Tailwind `text-t-*`).
-- Headlines max two lines in heroes, `text-wrap: balance`. Body 45 to 75ch.
+  No hand-rolled sizes below the display tier; nothing under `--sc-t-xs` (12px).
+- Roles (`globals.css`, `@utility`): `type-lead` (serif opening paragraph, leading 1.3),
+  `type-body-sm` (summaries, captions, notes: `--sc-t-sm`), `type-label` (plain small
+  label or source note: `--sc-t-xs`), `type-list-title` (every project or insight
+  title in a list or card grid, serif), `type-card-title` (featured card title,
+  serif `--sc-t-xl`). Controls use `text-t-sm`. The mono label is `.sc-label`.
+- Measures: `max-w-measure` (body, `--sc-measure` 52ch, which Manrope sets at 68 to 73
+  characters), `max-w-measure-caption` (44ch: captions, asides, short supporting
+  copy) and `max-w-measure-display` (36ch: serif statements and short ledes).
+  Headlines keep their own `ch` caps.
+- Headlines max two lines in heroes, `text-wrap: balance`. Hero h1 size comes from
+  `titleSize()` (`components/ui/titleSize.ts`): the largest step that wraps to two
+  lines at 1024, 1280 and 1440 and three on a phone, in the hero's real width.
+  Body 45 to 75 characters a line; `p`, `li`, `dd` and `figcaption` wrap `pretty`.
 
 ### Space, radius, depth
 4px-based scale (`--sc-1 … --sc-11`), fluid section padding (`py-section`),

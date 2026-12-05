@@ -33,7 +33,7 @@ export function InsightsPeoplePlate() {
               <h2 id="insights-title" className="sc-display text-t-2xl md:text-t-3xl">
                 Latest from the field
               </h2>
-              <Link href="/insights" className="link-line inline-flex min-h-11 items-center text-sm font-semibold text-accent-text">
+              <Link href="/insights" className="link-line inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text">
                 All insights<span aria-hidden="true">&nbsp;&rarr;</span>
               </Link>
             </div>
@@ -48,8 +48,8 @@ export function InsightsPeoplePlate() {
                           <span>{KIND_LABEL[ins.kind]}</span>
                           {ins.date ? <time dateTime={ins.date}>{fmtDate(ins.date)}</time> : null}
                         </span>
-                        <span className="mt-2 block font-serif text-t-xl leading-[1.1] group-hover:text-accent-text">{ins.title}</span>
-                        <span className="mt-2 block max-w-[58ch] text-[0.95rem] text-ink-soft">{ins.summary}</span>
+                        <span className="mt-2 block type-card-title group-hover:text-accent-text">{ins.title}</span>
+                        <span className="mt-2 block max-w-measure type-body-sm text-ink-soft">{ins.summary}</span>
                       </span>
                       {img ? (
                         <span className="relative hidden aspect-[4/3] overflow-hidden rounded-sm border border-hairline bg-paper-2 sm:block">
@@ -74,7 +74,7 @@ export function InsightsPeoplePlate() {
             <h2 id="people-title" className="mt-8 font-serif text-t-xl leading-[1.1] text-balance md:text-t-2xl">
               The people behind the work
             </h2>
-            <p className="mt-4 max-w-[44ch] text-ink-soft">
+            <p className="mt-4 max-w-measure-caption text-ink-soft">
               Every evaluation, map and platform on this page is made by consultants, research assistants and systems developers working
               together, in the office and in the field.
             </p>

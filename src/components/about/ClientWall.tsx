@@ -22,7 +22,7 @@ function Plate({ logo }: { logo: ClientLogo }) {
     >
       {img}
       <span className="sr-only">: {logo.project.title}</span>
-      <span aria-hidden="true" className="absolute right-2 top-1 text-sm text-amber-deep">
+      <span aria-hidden="true" className="absolute right-2 top-1 text-t-sm text-amber-deep">
         &#8599;
       </span>
     </Link>
@@ -58,7 +58,7 @@ export function ClientWall({ logos }: { logos: ClientLogo[] }) {
           <h2 id="clients-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl" data-sc-in>
             Clients and partners
           </h2>
-          <p className="max-w-[56ch] text-ink-soft" data-sc-in>
+          <p className="max-w-measure text-ink-soft" data-sc-in>
             Organisations GARTS has worked for and alongside, as clients, funders and implementing partners. Where a project on this site names one, its logo links to that project.
           </p>
         </div>

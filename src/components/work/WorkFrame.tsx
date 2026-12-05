@@ -73,7 +73,7 @@ export function WorkFrame({
           <Image src={image.src} alt={alt} fill sizes={sizes} {...imageLoading(priority)} className={contain ? "object-contain" : keep ? "object-cover object-top" : "object-cover"} />
         </div>
       </div>
-      {caption ? <figcaption className="mt-3 max-w-[60ch] text-sm leading-snug text-ink-soft">{caption}</figcaption> : null}
+      {caption ? <figcaption className="mt-3 max-w-measure-caption type-body-sm leading-snug text-ink-soft">{caption}</figcaption> : null}
     </figure>
   );
 }

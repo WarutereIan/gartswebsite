@@ -23,9 +23,6 @@
   /* palette ------------------------------------------------------------- */
   --g-paper: #f5f3ec;        /* warm white canvas */
   --g-paper-2: #ebe8dd;      /* sunken paper */
-  --g-sand: #dcd3bd;
-  --g-sage: #a9b8a3;
-  --g-slate: #4c5a63;
   --g-forest: #123628;       /* primary */
   --g-forest-2: #1b4a37;
   --g-forest-ink: #0c241b;
@@ -37,6 +34,8 @@
   --g-blue-bright: #5aa2e6;  /* data colour on dark grounds */
   --g-ink: #13201a;          /* near-black, forest tinted */
   --g-ink-soft: #4b5750;
+  --g-error: #a3261b;         /* status: error text, borders and marks on light grounds */
+  --g-error-light: #ff9b8c;   /* status: error on forest and midnight */
 
   /* scrollcraft roles (paper ground by default) -------------------------- */
   --sc-canvas: var(--g-paper);
@@ -57,15 +56,25 @@
   --sc-r-lg: 14px;
 
   --header-h: 4.5rem;
+
+  /* Reading measures. Three only: body (running text), caption (figure captions, notes, asides and
+     short supporting copy) and display (serif statements and short ledes). Headlines keep their own
+     ch caps, which are tuned per line. The vendored 62ch assumes a narrower face: Manrope's "0" is
+     about 1.4 times its average character, so 62ch set 86-90 characters a line. 52ch sets 68-73
+     (BLUEPRINT §3: 45 to 75). ch follows the element's own size, so one value serves every body size. */
+  --sc-measure: 52ch;
+  --measure-caption: 44ch;
+  --measure-display: 36ch;
+
+  /* Light-only by design: the dark chapters are grounds, not a theme. Opting out stops browser
+     force-dark modes (Chromium, Samsung Internet) repainting the grounds and product hues. */
+  color-scheme: only light;
 }
 
 /* Tailwind theme bridge --------------------------------------------------- */
 @theme inline {
   --color-paper: var(--g-paper);
   --color-paper-2: var(--g-paper-2);
-  --color-sand: var(--g-sand);
-  --color-sage: var(--g-sage);
-  --color-slate: var(--g-slate);
   --color-forest: var(--g-forest);
   --color-forest-2: var(--g-forest-2);
   --color-midnight: var(--g-midnight);
@@ -81,6 +90,7 @@
   --color-accent-ink: var(--sc-accent-ink);
   --color-accent-text: var(--accent-text);
   --color-data: var(--data);
+  --color-status-error: var(--status-error);
   --color-hairline: var(--sc-hairline);
   --color-hairline-strong: var(--sc-hairline-strong);
 
@@ -102,6 +112,8 @@
   --spacing-header: var(--header-h);
   --max-width-site: var(--sc-maxw);
   --max-width-measure: var(--sc-measure);
+  --max-width-measure-caption: var(--measure-caption);
+  --max-width-measure-display: var(--measure-display);
 
   --radius-sm: var(--sc-r-sm);
   --radius-md: var(--sc-r-md);
@@ -114,22 +126,82 @@
   --ease-out-expo: var(--sc-ease-out);
 }
 
+/* Paragraphs, list items, definitions and captions avoid a lone last word (base layer, so a text-balance or
+   nowrap utility still wins). Progressive: browsers without it keep the default wrap. */
+@layer base {
+  :where(p, li, dd, figcaption) { text-wrap: pretty; }
+}
+
+/* Type roles ---------------------------------------------------------------
+   Repeated roles below the display headings, set once on the --sc-t-* ramp so retuning the ramp
+   reaches them. Line height reads --tw-leading first, so a leading-* utility still adjusts it.
+   The mono label role is the vendored .sc-label (--sc-t-xs, never below 12px). */
+
+/* Lead paragraph: the serif opening sentence of a capability, sector or case study. Between t-lg
+   and t-xl: t-lg's floor on phones, 1.75rem from about 1130px. */
+@utility type-lead {
+  font-family: var(--sc-font-display);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: clamp(1.2rem, 0.9rem + 1.2vw, 1.75rem);
+  line-height: var(--tw-leading, 1.3);
+  text-wrap: pretty;
+}
+/* Secondary running text: summaries, captions, notes and descriptions under a title. */
+@utility type-body-sm {
+  font-size: var(--sc-t-sm);
+  line-height: var(--tw-leading, 1.55);
+}
+/* Small plain-text label or source note (not mono): image status, map and chart notes. */
+@utility type-label {
+  font-size: var(--sc-t-xs);
+  line-height: var(--tw-leading, 1.45);
+}
+/* A project or insight title in a list or card grid: the serif voice of every project title. */
+@utility type-list-title {
+  font-family: var(--sc-font-display);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: 1.4rem;
+  line-height: var(--tw-leading, 1.12);
+  text-wrap: balance;
+  @media (width >= 48rem) { font-size: 1.75rem; }
+}
+/* The title of a featured card (a solution, a case study beside the lead). */
+@utility type-card-title {
+  font-family: var(--sc-font-display);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: var(--sc-t-xl);
+  line-height: var(--tw-leading, 1.1);
+  text-wrap: balance;
+}
+
 @layer components {
 /* Ground families. Restate `color` with the token (taste.md: inherited colour
    is computed on body, so redefining the token alone does not re-ink text). */
-.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfaf6; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber-deep); --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #46524b; --accent-text: #915400; --data: var(--g-blue); background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-forest { --sc-canvas: var(--g-forest); --sc-surface: var(--g-forest-2); --sc-ink: #f1efe6; --sc-ink-soft: #b9c7bc; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --sc-shadow-color: 150 45% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-midnight { --sc-canvas: var(--g-midnight); --sc-surface: var(--g-midnight-2); --sc-ink: #eef1f4; --sc-ink-soft: #a9b6c4; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-midnight); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --sc-shadow-color: 215 50% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfaf6; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber-deep); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #46524b; --accent-text: #915400; --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-forest { --sc-canvas: var(--g-forest); --sc-surface: var(--g-forest-2); --sc-ink: #f1efe6; --sc-ink-soft: #b9c7bc; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 150 45% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-midnight { --sc-canvas: var(--g-midnight); --sc-surface: var(--g-midnight-2); --sc-ink: #eef1f4; --sc-ink-soft: #a9b6c4; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-midnight); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 215 50% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
 
-:root { --accent-text: var(--g-amber-deep); --data: var(--g-blue); }
+:root { --accent-text: var(--g-amber-deep); --data: var(--g-blue); --status-error: var(--g-error); }
   /* Hairlines are mixed from the ground's own ink, so restate them wherever a ground changes --sc-ink. */
   :is(.ground-paper, .ground-sunken) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 12%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 22%, transparent); }
   :is(.ground-forest, .ground-midnight) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 14%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 26%, transparent); }
 
 /* Base ----------------------------------------------------------------- */
 html { scroll-padding-top: calc(var(--header-h) + 1rem); }
-body { background: var(--sc-canvas); color: var(--sc-ink); }
+body { background: var(--sc-canvas); color: var(--sc-ink); overflow-wrap: break-word; }
+/* Long unbroken strings (emails, URLs, product and project names) must wrap rather than push the
+   page sideways when text is enlarged (WCAG 1.4.4). `anywhere` also lets them shrink their grid or
+   flex track; nowrap controls are unaffected. */
+:where(a, dt, dd, label, figcaption, .sc-label) { overflow-wrap: anywhere; }
+/* Grid items default to min-width: auto, so one long word or nowrap control widens the implicit
+   single-column track that most grids use below md, pushing the page past the viewport. Scoped to
+   that range (which, being rem-based, grows with the default font size) so auto-sized desktop
+   tracks keep their min-content. Explicit min-w-* utilities still win. */
+@media (max-width: 47.99rem) { .grid > * { min-width: 0; } }
 
 /* Without JS, flow reveals must never hide content. The inline head script
    adds `.js` before first paint. */
@@ -164,17 +236,72 @@ html:not(.js) [data-sc-cue] { opacity: 1; }
 .link-line { background-image: linear-gradient(currentColor, currentColor); background-size: 0% 1px; background-repeat: no-repeat; background-position: 0 100%; transition: background-size var(--sc-d-base) var(--sc-ease-out); }
 @media (hover: hover) and (pointer: fine) { .link-line:hover { background-size: 100% 1px; } }
 .link-line:focus-visible { background-size: 100% 1px; }
+/* Links inside running text (captions, sentences) keep a resting underline so they never rely on
+   colour alone (WCAG 1.4.1); the line thickens on hover. Standalone links keep .link-line. */
+.link-inline { text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; transition: text-decoration-thickness var(--sc-d-fast) var(--sc-ease-out), color var(--sc-d-fast) var(--sc-ease-out); }
+@media (hover: hover) and (pointer: fine) { .link-inline:hover { text-decoration-thickness: 2px; } }
   /* Amber focus ring is ~1.9:1 on paper; use the ground's accent text tone (deep amber on light grounds, amber on dark) for >= 3:1 everywhere. */
   :focus-visible { outline-color: var(--accent-text); }
 
-/* Topographic line work used as the recurring spatial identity. */
-.contours { color: currentColor; pointer-events: none; }
-.contours path { fill: none; stroke: currentColor; vector-effect: non-scaling-stroke; }
+/* Topographic line work used as the recurring spatial identity. ContourField renders an empty box
+   whose --contour is a static, long-cached SVG of the field (/contours/<file>); the mask cuts the
+   lines out of a currentColor fill, so the ground tints them as before. */
+.contours {
+  display: block;
+  pointer-events: none;
+  background-color: currentColor;
+  -webkit-mask: var(--contour) center / cover no-repeat;
+  mask: var(--contour) center / cover no-repeat;
+}
+
+/* The 404 plate's field (seed 404; the file name is contourFile() for that field). A pseudo-element,
+   because not-found.tsx is serialised into every page's RSC payload. */
+.not-found-plate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--data);
+  opacity: 0.15;
+  -webkit-mask: url(/contours/v1-404-3-9-100.svg) center / cover no-repeat;
+  mask: url(/contours/v1-404-3-9-100.svg) center / cover no-repeat;
+}
+
+/* The wordmark (Wordmark.tsx) sized to fit: 1.2rem, or less when the viewport is narrow for the
+   reader's text size, so it never pushes the header's Menu button off screen. 9.2em is the
+   lockup's width per em of --wm; --wm-reserve is what else must fit on its row. */
+.wordmark-fit { --wm: min(1.2rem, calc((100vw - 2 * max(1.25rem, 5vw) - var(--wm-reserve, 0rem)) / 9.2)); }
 
 /* Visually hidden but available to assistive tech. */
 .sr-only-focusable:not(:focus):not(:focus-within) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 @media (prefers-reduced-motion: reduce) {
-  .pressable, .link-line { transition-duration: 1ms; }
+  .pressable, .link-line, .link-inline { transition-duration: 1ms; }
 }
+}
+
+/* Forced colours (Windows High Contrast and similar) ----------------------
+   Author fills are replaced by system colours there, so selected, pressed and
+   current states that rely on a fill would vanish. Map them to Highlight /
+   HighlightText. Unlayered so it wins over utilities. */
+@media (forced-colors: active) {
+  [aria-pressed="true"],
+  [aria-current="true"],
+  [data-current],
+  header nav [aria-current="page"] {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+    border-color: Highlight;
+    text-decoration-color: HighlightText;
+  }
+  :is([aria-pressed="true"], [aria-current="true"], [data-current], header nav [aria-current="page"]) * {
+    forced-color-adjust: none;
+    color: HighlightText;
+  }
+  .route-card:has(input:checked) { border: 2px solid Highlight; }
+  .route-card:has(input:checked)::before { forced-color-adjust: none; background-color: Highlight; }
+  .route-card:has(input:checked) > span:first-of-type { forced-color-adjust: none; background-color: Highlight; color: HighlightText; border-color: Highlight; }
+  .atlas-legend__link[aria-current="location"] .atlas-legend__mark { forced-color-adjust: none; background: Highlight; }
 }

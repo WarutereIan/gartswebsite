@@ -38,7 +38,7 @@ export function CoverPlate() {
             <h1 id="cover-title" className="atlas-hero-title sc-display">
               Turning knowledge into action.
             </h1>
-            <p className="sc-lede mt-7 max-w-[34ch] text-ink-soft">
+            <p className="sc-lede mt-7 max-w-measure-display text-ink-soft">
               Research, data intelligence and technology for organisations shaping a more sustainable, informed and resilient Africa.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">

@@ -22,16 +22,16 @@ export function EmbedFrame({ url, title, noun, poster }: { url: string; title: s
   return (
     <div className="overflow-hidden rounded-md border border-hairline-strong bg-surface shadow-e2">
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-b border-hairline px-4 py-2 sm:px-5">
-        <p className="sc-label flex items-center gap-2 text-ink">
+        <p className="sc-label flex max-w-full items-center gap-2 text-ink">
           <span aria-hidden="true" className="size-2 rounded-full bg-[color:var(--data)]" />
           Live {noun}
-          {host ? <span className="text-ink-soft">{host}</span> : null}
+          {host ? <span className="max-w-full text-ink-soft [overflow-wrap:break-word]">{host}</span> : null}
         </p>
         <a
           href={url}
           target="_blank"
           rel="noopener"
-          className="link-line inline-flex min-h-11 items-center text-sm font-semibold text-accent-text"
+          className="link-line inline-flex min-h-11 items-center text-t-sm font-semibold text-accent-text"
         >
           Open in a new tab<span aria-hidden="true">&nbsp;&#8599;</span>
           <span className="sr-only"> (the {noun} opens in a new tab)</span>
@@ -57,7 +57,7 @@ export function EmbedFrame({ url, title, noun, poster }: { url: string; title: s
             onClick={() => setActive(true)}
             className="absolute inset-0 hidden items-end justify-center pb-6 pointer-coarse:flex [html:not(.js)_&]:hidden"
           >
-            <span className="inline-flex min-h-11 items-center rounded-sm bg-midnight px-5 text-sm font-semibold text-paper shadow-e2">
+            <span className="inline-flex min-h-11 items-center rounded-sm bg-midnight px-5 text-t-sm font-semibold text-paper shadow-e2">
               Tap to use the {noun}
             </span>
           </button>

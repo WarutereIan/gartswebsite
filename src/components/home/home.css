@@ -31,19 +31,22 @@
 }
 @media (min-width: 1024px) {
   .atlas-legend {
-    --sc-ink: var(--g-ink);
-    --sc-ink-soft: var(--g-ink-soft);
+    --legend-pad-x: 0.75rem;
     display: block;
     position: fixed;
     z-index: 40;
-    left: clamp(1.25rem, 2vw, 2.5rem);
+    left: calc(clamp(1.25rem, 2vw, 2.5rem) - var(--legend-pad-x));
     top: 50%;
-    width: calc(var(--legend-w) - clamp(1.25rem, 2vw, 2.5rem) - 1.5rem);
+    width: calc(var(--legend-w) - clamp(1.25rem, 2vw, 2.5rem) - 1.5rem + 2 * var(--legend-pad-x));
+    padding: 0.5rem var(--legend-pad-x);
+    border-radius: var(--sc-r-md);
     transform: translateY(-50%);
+    /* Own backing in the current plate's ground (set by its .ground-* class): invisible on that
+       ground, and it keeps the ink legible where the legend overlaps the next one. */
+    background: color-mix(in oklab, var(--sc-canvas) 94%, transparent);
     color: var(--sc-ink);
-    transition: opacity var(--sc-d-base) var(--sc-ease-out);
+    transition: opacity var(--sc-d-base) var(--sc-ease-out), background-color var(--sc-d-base) var(--sc-ease-out);
   }
-  .atlas-legend[data-tone="dark"] { --sc-ink: #eef1f4; --sc-ink-soft: #b4c0cc; }
   .atlas-legend--off { opacity: 0; visibility: hidden; transition: opacity var(--sc-d-base) var(--sc-ease-out), visibility 0s linear var(--sc-d-base); }
   .atlas-legend--on { opacity: 1; visibility: visible; }
 }
@@ -120,7 +123,7 @@ html:not(.js) .atlas-lens__live { display: none; }
 .atlas-lens[data-mode="lens"] .atlas-lens__frame { touch-action: pan-y; }
 .atlas-chip {
   font-family: var(--sc-font-mono);
-  font-size: 0.68rem;
+  font-size: var(--sc-t-xs);
   letter-spacing: var(--sc-track-wide);
   text-transform: uppercase;
   background: var(--g-paper);
@@ -144,11 +147,11 @@ html:not(.js) .atlas-lens__live { display: none; }
   line-height: 1;
 }
 .atlas-map__label {
-  font-size: clamp(0.68rem, 0.6rem + 0.25vw, 0.82rem);
+  font-size: clamp(0.75rem, 0.6rem + 0.25vw, 0.82rem);
   background: var(--g-paper);
   color: var(--g-ink);
   padding: 0.3em 0.45em;
-  box-shadow: 0 1px 2px hsl(150 30% 12% / 0.18);
+  box-shadow: 0 1px 2px hsl(var(--sc-shadow-color) / 0.18);
 }
 .atlas-map__ref {
   font-family: var(--sc-font-display);
@@ -158,7 +161,7 @@ html:not(.js) .atlas-lens__live { display: none; }
 }
 .atlas-map__water { color: var(--g-blue); font-size: clamp(0.8rem, 0.7rem + 0.4vw, 1.1rem); letter-spacing: 0.04em; }
 .atlas-map__place {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--g-ink);
   transform: translate(calc(-100% - 0.7rem), -50%);
@@ -167,7 +170,7 @@ html:not(.js) .atlas-lens__live { display: none; }
 .atlas-map__tick {
   position: absolute;
   font-family: var(--sc-font-mono);
-  font-size: 0.62rem;
+  font-size: var(--sc-t-xs);
   letter-spacing: 0.04em;
   color: var(--g-ink-soft);
 }
@@ -200,7 +203,9 @@ html:not(.js) .atlas-lens__live { display: none; }
 .atlas-sol__stage {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  /* safe: if the rail is ever taller than the stage, it overflows at the bottom
+     rather than losing its top under the header. */
+  justify-content: safe center;
   padding-top: var(--header-h);
 }
 .atlas-sol__window {
@@ -242,24 +247,38 @@ html:not(.js) .atlas-lens__live { display: none; }
   flex: none;
   align-self: center;
 }
-@media (min-width: 861px) and (prefers-reduced-motion: no-preference) {
+/* The pinned pan needs room: 861px wide AND 720px tall (RailSettle.tsx uses the
+   same condition). The settle dims only an arriving item's imagery; its text
+   stays at full contrast, so a keyboard user never lands on faded copy. */
+@media (min-width: 861px) and (min-height: 720px) and (prefers-reduced-motion: no-preference) {
   .atlas-rail__card,
   .atlas-rail__outro {
-    opacity: calc(0.55 + 0.45 * var(--settle, 1));
     transform: translate3d(calc((1 - var(--settle, 1)) * 2.5rem), 0, 0);
   }
+  .atlas-rail__media { opacity: calc(0.55 + 0.45 * var(--settle, 1)); }
+}
+/* Pinned, the whole rail has to fit the stage below the header. A wider intro
+   sets the heading in four lines instead of five at 861-1279px, which keeps the
+   rail inside a stage 720px tall. */
+@media (min-width: 861px) and (min-height: 720px) {
+  .atlas-rail__intro { width: clamp(20rem, 25vw, 25rem); }
 }
 
-/* Below 860px, and with reduced motion: a native horizontal scroll with snap
-   instead of the pinned pan. The engine still sizes the act; these undo it. */
-@media (max-width: 860px) {
+/* Below 861px wide or 720px tall (landscape phones, short laptop windows), and
+   with reduced motion: a native horizontal scroll with snap instead of the
+   pinned pan, so nothing is clipped by a 100vh stage. The engine still sizes
+   the act; these undo it. */
+@media (max-width: 860px), (max-height: 719.98px) {
   .atlas-sol { --cw: min(82vw, 24rem); height: auto !important; }
   .atlas-sol__stage { height: auto; overflow: visible; padding-block: var(--sc-section); padding-top: var(--sc-section); }
-  .atlas-sol__window { margin-left: 0; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--sc-gutter); scrollbar-width: thin; }
+  .atlas-sol__window { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--sc-gutter); scrollbar-width: thin; }
   .atlas-rail { transform: none !important; align-items: stretch; }
   .atlas-rail > * { scroll-snap-align: start; }
   .atlas-rail__intro { width: min(82vw, 22rem); align-self: flex-start; }
   .atlas-rail__media { max-height: none; }
+}
+@media (max-width: 860px) {
+  .atlas-sol__window { margin-left: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .atlas-sol { height: auto !important; }

@@ -32,6 +32,9 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#f5f3ec",
+  // The site is designed light-only (grounds carry their own dark chapters). Declaring it stops
+  // browser force-dark modes from repainting the grounds and inverting product hues.
+  colorScheme: "only light",
   width: "device-width",
   initialScale: 1,
 };

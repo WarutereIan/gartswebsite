@@ -72,14 +72,14 @@ export function MapFigure({
         </a>
       </div>
       <figcaption className="mt-4 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between sm:gap-10">
-        <span className="flex max-w-[78ch] gap-3 text-sm leading-relaxed text-ink-soft">
+        <span className="flex max-w-measure-caption gap-3 type-body-sm leading-relaxed text-ink-soft">
           <span className="sc-label shrink-0 pt-0.5 text-ink">{kindLabel}</span>
           <span>{image.alt}</span>
         </span>
         <a
           href={image.src}
           onClick={show}
-          className="pressable inline-flex min-h-11 w-fit shrink-0 items-center gap-2 rounded-sm bg-midnight px-4 text-sm font-semibold text-paper shadow-e1 hover:-translate-y-0.5"
+          className="pressable inline-flex min-h-11 w-fit shrink-0 items-center gap-2 rounded-sm bg-midnight px-4 text-t-sm font-semibold text-paper shadow-e1 hover:-translate-y-0.5"
         >
           <ZoomIcon />
           View full size<span className="sr-only">: {title} ({noun})</span>
@@ -199,7 +199,7 @@ function Viewer({ image, title, onClose }: { image: Img; title: string; onClose:
   return (
     <div className="flex h-full flex-col" onKeyDown={onKey}>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 border-b border-hairline px-4 py-2 sm:px-6">
-        <p className="min-w-0 truncate py-2 text-sm font-semibold">{title}</p>
+        <p className="min-w-0 truncate py-2 text-t-sm font-semibold">{title}</p>
         <div className="flex items-center gap-1.5">
           <div role="group" aria-label="Zoom" className="flex items-center gap-1">
             <ViewerButton label="Zoom out" onClick={() => zoomTo(level - 1)} disabled={level === 0}>
@@ -225,7 +225,7 @@ function Viewer({ image, title, onClose }: { image: Img; title: string; onClose:
           <button
             type="button"
             onClick={onClose}
-            className="pressable inline-flex min-h-11 items-center gap-2 rounded-sm bg-accent px-4 text-sm font-semibold text-accent-ink hover:brightness-105"
+            className="pressable inline-flex min-h-11 items-center gap-2 rounded-sm bg-accent px-4 text-t-sm font-semibold text-accent-ink hover:brightness-105"
           >
             Close
             <svg aria-hidden="true" viewBox="0 0 16 16" className="size-3.5">
@@ -247,7 +247,7 @@ function Viewer({ image, title, onClose }: { image: Img; title: string; onClose:
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
         className={clsx(
-          "relative flex min-h-0 flex-1 overflow-auto overscroll-contain p-6 outline-none focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent",
+          "relative flex min-h-0 flex-1 overflow-auto overscroll-contain p-6 outline-none focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent-text",
           level > 0 && "cursor-grab active:cursor-grabbing",
         )}
       >
@@ -264,7 +264,7 @@ function Viewer({ image, title, onClose }: { image: Img; title: string; onClose:
           />
         ) : null}
       </div>
-      <p id={hintId} className="border-t border-hairline px-4 py-2.5 text-xs text-ink-soft sm:px-6">
+      <p id={hintId} className="border-t border-hairline px-4 py-2.5 type-label text-ink-soft sm:px-6">
         <span className="pointer-coarse:hidden">
           Use the zoom buttons, the + and − keys, or Ctrl and the scroll wheel. Drag or scroll to move around. Esc closes.
         </span>

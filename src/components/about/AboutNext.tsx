@@ -18,8 +18,8 @@ export function AboutNext({ current, title = "More about GARTS" }: { current: st
             {items.map((i) => (
               <li key={i.href} className="border-t border-hairline">
                 <Link href={i.href} className="group grid gap-x-8 gap-y-1 py-6 sm:grid-cols-[minmax(0,15rem)_minmax(0,1fr)_auto] sm:items-baseline">
-                  <span className="font-serif text-t-xl leading-[1.1] group-hover:text-accent-text">{i.label}</span>
-                  <span className="max-w-[48ch] text-ink-soft">{i.summary}</span>
+                  <span className="type-card-title group-hover:text-accent-text">{i.label}</span>
+                  <span className="max-w-measure-caption text-ink-soft">{i.summary}</span>
                   <span aria-hidden="true" className="hidden text-accent-text transition-transform duration-200 ease-out-expo group-hover:translate-x-1 sm:block">
                     &rarr;
                   </span>

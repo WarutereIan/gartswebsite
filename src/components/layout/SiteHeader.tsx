@@ -24,12 +24,16 @@ const TOP_LINKS: { key?: PanelKey; href: string; label: string }[] = [
   { key: "about", href: "/about", label: "About" },
 ];
 
+/** The current section: ink plus an underline, so it never differs from its siblings by tone alone. */
+const CURRENT_CLS = "text-ink underline decoration-accent-text decoration-2 underline-offset-[0.5em]";
+
 export function SiteHeader({ nav }: { nav: NavData }) {
   const pathname = usePathname();
   const [open, setOpen] = useState<PanelKey | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
+  const topRef = useRef<HTMLDivElement>(null);
   const baseId = useId();
 
   const close = useCallback(() => setOpen(null), []);
@@ -43,11 +47,15 @@ export function SiteHeader({ nav }: { nav: NavData }) {
     setMobileOpen(false);
   }
 
+  // Scrolled past the first 8px: watched with an observer on a sentinel at the top
+  // of the document, so scrolling never reads layout (window.scrollY in a scroll
+  // listener forced a layout on every event, right after the motion engine's writes).
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const top = topRef.current;
+    if (!top) return;
+    const io = new IntersectionObserver(([entry]) => setScrolled(!entry.isIntersecting));
+    io.observe(top);
+    return () => io.disconnect();
   }, []);
 
   useEffect(() => {
@@ -113,7 +121,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
             <li key={c.slug}>
               <Link href={`/what-we-do/${c.slug}`} className="group block rounded-md px-3 py-3 hover:bg-paper-2">
                 <span className="block font-semibold text-ink">{c.title}</span>
-                <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{c.summary}</span>
+                <span className="mt-0.5 block text-t-sm leading-snug text-ink-soft">{c.summary}</span>
               </Link>
             </li>
           ))}
@@ -133,7 +141,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
             <li key={s.slug}>
               <Link href={`/solutions/${s.slug}`} className="block rounded-md px-3 py-3 hover:bg-paper-2">
                 <span className="block font-semibold text-ink">{s.name}</span>
-                <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{s.tagline}</span>
+                <span className="mt-0.5 block text-t-sm leading-snug text-ink-soft">{s.tagline}</span>
               </Link>
             </li>
           ))}
@@ -172,7 +180,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
             <li key={a.href}>
               <Link href={a.href} className="block rounded-md px-3 py-3 hover:bg-paper-2">
                 <span className="block font-semibold text-ink">{a.label}</span>
-                <span className="mt-0.5 block text-sm leading-snug text-ink-soft">{a.summary}</span>
+                <span className="mt-0.5 block text-t-sm leading-snug text-ink-soft">{a.summary}</span>
               </Link>
             </li>
           ))}
@@ -184,119 +192,128 @@ export function SiteHeader({ nav }: { nav: NavData }) {
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/"));
 
   return (
-    <header
-      ref={headerRef}
-      className={clsx(
-        "ground-paper fixed inset-x-0 top-0 z-[60] border-b transition-[box-shadow,border-color] duration-200",
-        scrolled || open ? "border-hairline shadow-e1" : "border-transparent",
-      )}
-    >
-      <a
-        href="#main"
-        className="sr-only-focusable absolute left-4 top-3 z-10 rounded-sm bg-accent px-4 py-2 text-sm font-semibold text-accent-ink"
+    <>
+      <div ref={topRef} aria-hidden="true" className="pointer-events-none absolute left-0 top-0 h-2 w-px" />
+      <header
+        ref={headerRef}
+        className={clsx(
+          "ground-paper fixed inset-x-0 top-0 z-[60] border-b transition-[box-shadow,border-color] duration-200",
+          scrolled || open ? "border-hairline shadow-e1" : "border-transparent",
+        )}
       >
-        Skip to content
-      </a>
-      <div className="mx-auto flex h-header max-w-site items-center gap-4 px-gutter xl:gap-6">
-        <Link href="/" className="pressable -ml-1 flex shrink-0 items-center rounded-sm p-1" aria-label="GARTS Africa home">
-          <Wordmark />
-        </Link>
+        <a
+          href="#main"
+          className="sr-only-focusable absolute left-4 top-3 z-10 rounded-sm bg-accent px-4 py-2 text-t-sm font-semibold text-accent-ink"
+        >
+          Skip to content
+        </a>
+        <div className="mx-auto flex h-header max-w-site items-center gap-4 px-gutter xl:gap-6">
+          {/* The wordmark yields (min-w-0, and sized to the room left beside the Menu
+              button) so the Menu control stays on screen at large default text sizes. */}
+          <Link href="/" prefetch={false} className="pressable -ml-1 flex min-w-0 items-center overflow-hidden rounded-sm p-1" aria-label="GARTS Africa home">
+            <Wordmark className="wordmark-fit [--wm-reserve:4rem]" />
+          </Link>
 
-        <nav aria-label="Primary" className="ml-auto hidden lg:block">
-          <ul className="flex items-center gap-1">
-            {TOP_LINKS.map((item) => {
-              const panelId = `${baseId}-${item.key}`;
-              if (item.key) {
-                const expanded = open === item.key;
+          <nav aria-label="Primary" className="ml-auto hidden lg:block">
+            <ul className="flex items-center gap-1">
+              {TOP_LINKS.map((item) => {
+                const panelId = `${baseId}-${item.key}`;
+                if (item.key) {
+                  const expanded = open === item.key;
+                  return (
+                    // Not positioned: the panel places itself against the fixed <header>.
+                    // It follows its trigger in the DOM so Tab moves from the button into
+                    // the open panel, and it closes once focus leaves both.
+                    <li
+                      key={item.href}
+                      onBlur={(e) => {
+                        const next = e.relatedTarget as Node | null;
+                        if (next && !e.currentTarget.contains(next)) setOpen((o) => (o === item.key ? null : o));
+                      }}
+                    >
+                      <button
+                        type="button"
+                        className={clsx(
+                          "pressable flex items-center gap-1.5 whitespace-nowrap rounded-sm px-2 py-2 text-[0.92rem] font-medium xl:px-3",
+                          isActive(item.href) ? CURRENT_CLS : "text-ink-soft hover:text-ink",
+                        )}
+                        data-current={isActive(item.href) || undefined}
+                        aria-expanded={expanded}
+                        aria-controls={panelId}
+                        onClick={() => setOpen(expanded ? null : item.key!)}
+                      >
+                        {item.label}
+                        <Chevron open={expanded} />
+                      </button>
+                      <MegaPanel id={panelId} open={expanded} onNavigate={close}>
+                        {panels[item.key]}
+                      </MegaPanel>
+                    </li>
+                  );
+                }
                 return (
-                  // Not positioned: the panel places itself against the fixed <header>.
-                  // It follows its trigger in the DOM so Tab moves from the button into
-                  // the open panel, and it closes once focus leaves both.
-                  <li
-                    key={item.href}
-                    onBlur={(e) => {
-                      const next = e.relatedTarget as Node | null;
-                      if (next && !e.currentTarget.contains(next)) setOpen((o) => (o === item.key ? null : o));
-                    }}
-                  >
-                    <button
-                      type="button"
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      prefetch={false}
+                      aria-current={isActive(item.href) ? "page" : undefined}
                       className={clsx(
-                        "pressable flex items-center gap-1.5 whitespace-nowrap rounded-sm px-2 py-2 text-[0.92rem] font-medium xl:px-3",
-                        isActive(item.href) ? "text-ink" : "text-ink-soft hover:text-ink",
+                        "pressable block whitespace-nowrap rounded-sm px-2 py-2 text-[0.92rem] font-medium xl:px-3",
+                        isActive(item.href) ? CURRENT_CLS : "text-ink-soft hover:text-ink",
                       )}
-                      aria-expanded={expanded}
-                      aria-controls={panelId}
-                      onClick={() => setOpen(expanded ? null : item.key!)}
                     >
                       {item.label}
-                      <Chevron open={expanded} />
-                    </button>
-                    <MegaPanel id={panelId} open={expanded} onNavigate={close}>
-                      {panels[item.key]}
-                    </MegaPanel>
+                    </Link>
                   </li>
                 );
-              }
-              return (
-                <li key={item.href}>
-                  <Link
-                    href={item.href}
-                    aria-current={isActive(item.href) ? "page" : undefined}
-                    className={clsx(
-                      "pressable block whitespace-nowrap rounded-sm px-2 py-2 text-[0.92rem] font-medium xl:px-3",
-                      isActive(item.href) ? "text-ink" : "text-ink-soft hover:text-ink",
-                    )}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-        </nav>
+              })}
+            </ul>
+          </nav>
 
-        <Link
-          href={CTA.conversation.href}
-          className="pressable hidden shrink-0 whitespace-nowrap rounded-sm bg-forest px-4 py-2.5 text-[0.9rem] font-semibold text-paper hover:bg-forest-2 lg:inline-flex"
-        >
-          {CTA.conversation.label}
-        </Link>
-
-        <button
-          type="button"
-          className="pressable ml-auto inline-flex items-center gap-2 rounded-sm px-2 py-2 text-sm font-semibold lg:hidden"
-          aria-expanded={mobileOpen}
-          aria-controls={`${baseId}-mobile`}
-          onClick={() => setMobileOpen((v) => !v)}
-        >
-          <span>{mobileOpen ? "Close" : "Menu"}</span>
-          <Burger open={mobileOpen} />
-        </button>
-      </div>
-
-      {/* Mobile drawer */}
-      <div
-        id={`${baseId}-mobile`}
-        hidden={!mobileOpen}
-        className="ground-paper fixed inset-x-0 bottom-0 top-header overflow-y-auto border-t border-hairline lg:hidden"
-      >
-        <nav aria-label="Mobile" className="px-gutter pb-16 pt-4">
-          <MobileGroup title="What we do" href="/what-we-do" items={nav.capabilities.map((c) => ({ href: `/what-we-do/${c.slug}`, label: c.title }))} />
-          <MobileGroup title="Solutions" href="/solutions" items={nav.solutions.map((s) => ({ href: `/solutions/${s.slug}`, label: s.name }))} />
-          <MobileGroup title="Sectors" href="/sectors" items={nav.sectors.map((s) => ({ href: `/sectors/${s.slug}`, label: s.title }))} />
-          <Link href="/work" className="block border-b border-hairline py-4 font-serif text-t-xl">Our work</Link>
-          <Link href="/insights" className="block border-b border-hairline py-4 font-serif text-t-xl">Insights</Link>
-          <MobileGroup title="About" href="/about" items={ABOUT_NAV.map((a) => ({ href: a.href, label: a.label }))} />
           <Link
             href={CTA.conversation.href}
-            className="pressable mt-8 flex justify-center rounded-sm bg-forest px-5 py-4 font-semibold text-paper"
+            className="pressable hidden shrink-0 whitespace-nowrap rounded-sm bg-forest px-4 py-2.5 text-[0.9rem] font-semibold text-paper hover:bg-forest-2 lg:inline-flex"
           >
             {CTA.conversation.label}
           </Link>
-        </nav>
-      </div>
-    </header>
+
+          <button
+            type="button"
+            className="pressable ml-auto inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center gap-2 rounded-sm px-2 text-t-sm font-semibold lg:hidden"
+            aria-expanded={mobileOpen}
+            aria-controls={`${baseId}-mobile`}
+            onClick={() => setMobileOpen((v) => !v)}
+          >
+            {/* Icon only (the word stays as the accessible name) when the viewport is
+                narrow for the reader's text size: 20rem tracks their default font size. */}
+            <span className="max-[20rem]:sr-only">{mobileOpen ? "Close" : "Menu"}</span>
+            <Burger open={mobileOpen} />
+          </button>
+        </div>
+
+        {/* Mobile drawer */}
+        <div
+          id={`${baseId}-mobile`}
+          hidden={!mobileOpen}
+          className="ground-paper fixed inset-x-0 bottom-0 top-header overflow-y-auto border-t border-hairline lg:hidden"
+        >
+          <nav aria-label="Mobile" className="px-gutter pb-16 pt-4">
+            <MobileGroup title="What we do" href="/what-we-do" items={nav.capabilities.map((c) => ({ href: `/what-we-do/${c.slug}`, label: c.title }))} />
+            <MobileGroup title="Solutions" href="/solutions" items={nav.solutions.map((s) => ({ href: `/solutions/${s.slug}`, label: s.name }))} />
+            <MobileGroup title="Sectors" href="/sectors" items={nav.sectors.map((s) => ({ href: `/sectors/${s.slug}`, label: s.title }))} />
+            <Link href="/work" className="block border-b border-hairline py-4 font-serif text-t-xl">Our work</Link>
+            <Link href="/insights" className="block border-b border-hairline py-4 font-serif text-t-xl">Insights</Link>
+            <MobileGroup title="About" href="/about" items={ABOUT_NAV.map((a) => ({ href: a.href, label: a.label }))} />
+            <Link
+              href={CTA.conversation.href}
+              className="pressable mt-8 flex justify-center rounded-sm bg-forest px-5 py-4 font-semibold text-paper"
+            >
+              {CTA.conversation.label}
+            </Link>
+          </nav>
+        </div>
+      </header>
+    </>
   );
 }
 
@@ -319,8 +336,8 @@ function PanelIntro({ title, body, href, linkLabel }: { title: string; body: str
   return (
     <div>
       <p className="font-serif text-t-xl leading-tight">{title}</p>
-      <p className="mt-3 text-sm text-ink-soft">{body}</p>
-      <Link href={href} className="link-line mt-5 inline-block text-sm font-semibold text-accent-text">
+      <p className="mt-3 text-t-sm text-ink-soft">{body}</p>
+      <Link href={href} className="link-line mt-5 inline-block text-t-sm font-semibold text-accent-text">
         {linkLabel}
         <span aria-hidden="true"> &rarr;</span>
       </Link>
@@ -342,7 +359,7 @@ function MobileGroup({ title, href, items }: { title: string; href: string; item
           aria-expanded={open}
           aria-controls={id}
           aria-label={`${open ? "Hide" : "Show"} ${title} pages`}
-          className="pressable -mr-2 rounded-sm p-3"
+          className="pressable -mr-2 inline-flex size-11 shrink-0 items-center justify-center rounded-sm"
           onClick={() => setOpen((v) => !v)}
         >
           <Chevron open={open} />
