@@ -82,7 +82,7 @@ These lines are kept deliberately. The content files do not yet support them, so
 
 | Where | Line | What the content needs |
 |---|---|---|
-| Homepage, Solutions plate (`src/components/home/SolutionsPlate.tsx`) | "GARTS runs its own platforms" | Confirmation that GARTS operates or hosts the platforms, not only builds them (e.g. a hosting or support field per solution). |
+| Homepage, Platforms section (`src/components/home/PlatformsSection.tsx`) | "GARTS runs its own platforms" | Confirmation that GARTS operates or hosts the platforms, not only builds them (e.g. a hosting or support field per solution). |
 | Solutions index, DIMES suite (`src/components/solutions/IndexSections.tsx`) | "Three connected products" | A statement that DIMES BI connects to DIMES IDMS (the content only says Collect syncs to IDMS). |
 | Contact hero (`src/app/contact/page.tsx`) | "your message reaches the people who do that work" | Routing of enquiries by route to the relevant team (today every enquiry goes to one inbox, set by `ENQUIRY_TO` or the webhook). |
 | Contact form intro (`src/components/contact/EnquiryForm.tsx`) | "so the people who do that work read it first" | As above. |
@@ -93,6 +93,39 @@ These lines are kept deliberately. The content files do not yet support them, so
 | About, Clients and partners (`src/components/about/ClientWall.tsx`) | "Organisations GARTS has worked for and alongside" | Project evidence for the 7 logos that no project page names yet. |
 | Insights hero (`src/app/insights/page.tsx`) | Section purpose: research publications, evaluation summaries, policy briefs, field stories | Published pieces of those kinds (today the section holds maps, dashboards and one opportunity). |
 
+
+## New homepage copy to confirm
+
+The homepage was rebuilt on 2026-12-05 as a conventional consultancy homepage (docs/BLUEPRINT.md §4, "Homepage"). The lines below are new: they were written for it from facts already in `content/` or on the site, and should be confirmed by GARTS. Words in braces are counted or read from the content files.
+
+- Hero eyebrow (`HomeHero.tsx`): "Research · Data · GIS · Digital systems · Energy".
+- Hero button (`src/lib/site.ts`, `CTA.work`): "See our work".
+- Hero location line (`HomeHero.tsx`): "Based in {Nairobi} · Working across {Eastern Africa} and the Horn".
+- Figures band (`StatsBand.tsx`): labels "Projects on record", "Clients", "Countries in the project record", "Sectors", "Digital solutions"; accessible name "GARTS Africa in figures"; the line "{50+} clients is GARTS's published figure. The other numbers are counted from the projects and platforms documented on this site."
+- Who we are (`WhoWeAreIntro.tsx`): eyebrow "Who we are"; button "More about us".
+- Capabilities (`CapabilityGrid.tsx`): eyebrow "What we do"; card cue "Learn more"; last cell "All capabilities".
+- Platforms (`PlatformsSection.tsx`): eyebrow "Platforms"; card cue "Explore {product}"; button "See all platforms".
+- Work (`WorkGrid.tsx`): eyebrow "Our work"; intro "{33} projects documented on this site, {10} of them written up as featured case studies, from baselines and evaluations to data systems and digital marketplaces."; card cue "Read the case study"; button "See all {33} projects".
+- Sectors (`SectorGrid.tsx`): eyebrow "Sectors"; card cue "Explore {N} projects".
+- Approach (`HowWeWork.tsx`): eyebrow "Our approach"; link "Our approach in detail".
+- Why GARTS (`HowWeWork.tsx`): eyebrow "Why GARTS"; heading "Why organisations choose GARTS"; four reasons:
+  - "Platforms of its own": "{Nine} digital products of GARTS's own, from monitoring and evaluation systems to marketplaces and maps."
+  - "Field research and GIS together": "Surveys, evaluations, spatial analysis and maps are all GARTS capabilities, so one organisation can carry a study from fieldwork to the map."
+  - "Rooted in Eastern Africa": "Based in {Nairobi}, with projects on record in {Kenya, Somalia, Ethiopia, Tanzania and Côte d'Ivoire}."
+  - "From research to running systems": "From baselines and evaluations to the data systems and dashboards a programme reports from, with training and support after launch."
+- Insights (`InsightsRow.tsx`): eyebrow "Insights"; button "All insights".
+- Clients and partners (`ClientWall.tsx` with `showRoles`): each logo now carries its role from the `clients` list in `content/organisation.json` as a caption ("Funder", "Implementing partner", "Client" and so on). Confirm the roles are right to show publicly.
+- FAQ (`Faq.tsx`): eyebrow "Questions"; heading "Questions about working with GARTS". **All eight questions and answers need client confirmation** before launch. The answers are composed from the content files (sources noted in `Faq.tsx`) and are also published as FAQPage structured data:
+  1. "What does GARTS Africa do?" From `SITE.description` and the capability titles.
+  2. "Who does GARTS work with?" From the organisation description, the Enterprise sector summary and the client logos named on projects.
+  3. "Where does GARTS work?" "The office is in {Nairobi}. Projects documented on this site took place in {countries}, and GARTS works across Eastern Africa and the Horn of Africa."
+  4. "Can GARTS work with the systems and data we already have?" From the Data & Information Systems service line and the DIMES IDMS integration layer.
+  5. "Does GARTS build software as well as doing research?" From the capability summaries and the solutions record.
+  6. "Can data be collected where the internet is slow or missing?" From the DIMES Collect description.
+  7. "Can we see a platform before we commit?" From the Request a demo route.
+  8. "How do we start working with GARTS?" From the enquiry routes and contact details.
+  Questions the reference structure asks for but the content cannot answer, so left out: what engagements cost and how long they take, and who owns the data collected.
+- Contact block (`ContactBlock.tsx`): headings "Rather write or call?" and "Send an enquiry"; the line "For a project, a proposal, a demo or a partnership, the full enquiry form lets you choose a route."; message placeholder "How can we help?"; the hidden topic "Home page" that arrives with each enquiry.
 
 ## Before launch
 

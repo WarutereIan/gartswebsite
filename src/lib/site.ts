@@ -17,6 +17,7 @@ export const CTA = {
   demo: { label: "Request a demo", href: "/contact?intent=demo" },
   partner: { label: "Partner with us", href: "/contact?intent=partner" },
   capabilities: { label: "Explore our capabilities", href: "/what-we-do" },
+  work: { label: "See our work", href: "/work" },
 } as const;
 
 export type EnquiryIntent = "project" | "proposal" | "demo" | "partner" | "careers" | "general";

@@ -37,12 +37,12 @@ function specs(): ContourSpec[] {
   // Card plates.
   add([...projects.map(workSeed), ...insights.map(insightSeed)], 2, 7);
   add([...insights.map(insightSeed), 21], 3, 10);
-  // Product pages and home.
+  // Product pages, contact and the sector index. (Home uses fields listed above: 21 at 3/10 for
+  // the hero, capability and sector seeds for the cards, insight seeds for the insight cards.)
   add(solutions.map((s) => (s.split("").reduce((a, c) => a + c.charCodeAt(0), 0) % 97) + 5), 2, 11);
-  add([...solutions.map((s) => s.length * 3), 13], 2, 9);
+  add(solutions.map((s) => s.length * 3), 2, 9);
   add([31], 2, 8);
   add([17], 4, 11);
-  add([8], 2, 7, 1.1);
   return [...out.values()];
 }
 

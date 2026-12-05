@@ -47,7 +47,7 @@ export function getOrganisationRecord(): OrganisationRecord {
 /* Clients and partners                                                        */
 /* -------------------------------------------------------------------------- */
 
-export type ClientLogo = { name: string; img: ResolvedImage; project?: Project };
+export type ClientLogo = { name: string; img: ResolvedImage; project?: Project; role?: string | null };
 
 /**
  * High-confidence logos only. A record whose own notes ask for confirmation
@@ -60,7 +60,7 @@ export function getClientLogos(): ClientLogo[] {
     .map((c): ClientLogo | null => {
       const img = resolveImage({ file: c.logo, alt: c.name, kind: "logo" });
       const project: Project | undefined = getProjectsByUrls(c.projectEvidence)[0];
-      return img ? { name: c.name, img, project } : null;
+      return img ? { name: c.name, img, project, role: c.role ?? null } : null;
     })
     .filter((c): c is ClientLogo => c !== null);
 }

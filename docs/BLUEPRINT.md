@@ -19,7 +19,7 @@ Positioning line: **Turning knowledge into action.** (strategy §4, preferred).
 ## 1. Sitemap
 
 ```
-/                                  Home (Field atlas, see docs/scrollcraft/builds/home/BRIEF.md)
+/                                  Home (conventional consultancy homepage, see §4 "Homepage")
 /what-we-do                        Capabilities overview + connected delivery
 /what-we-do/research-advisory
 /what-we-do/data-intelligence
@@ -123,8 +123,9 @@ Three elevations `shadow-e1/e2/e3`, canvas-tinted.
 ### Identity devices
 - **Contour line work** (`<ContourField seed>`): seeded topographic lines in the
   data colour, the recurring spatial identity.
-- **Plate legend**: label schema in mono caps (`.sc-label`) for facts.
-- **Graticule ticks** and coordinate readouts on cover plates.
+- **Mono caps labels** (`.sc-label`) for facts, section eyebrows and meta lines.
+- **Graticule ticks** and the coordinate readout on the homepage hero's survey
+  lens (`SurveyLens`).
 
 ### Components (src/components)
 `layout/` SiteHeader (mega menus), SiteFooter, Wordmark ·
@@ -132,6 +133,38 @@ Three elevations `shadow-e1/e2/e3`, canvas-tinted.
 `site/` ProjectCard, SolutionCard · `seo/` JsonLd · `motion/` ScrollCraftRoot.
 
 ## 4. Page structures
+
+**Homepage** (`/`, replaced the field atlas on 2026-12-05): a conventional
+consultancy homepage in GARTS's grounds and type, components in
+`src/components/home/`. In order:
+1. `HomeHero` (`#cover`, midnight): eyebrow of the five practice areas, the
+   only h1 "Turning knowledge into action.", the lede, See our work (accent)
+   and Start a conversation, the location line, and the survey lens photograph
+   (the LCP image, `fetchPriority="high"`).
+2. `StatsBand` (amber): five figures, two per row below lg. Projects, countries,
+   sectors and digital solutions are counted from the content files; clients is
+   the published `organisation.stats` figure, and the band says so.
+3. `WhoWeAreIntro` (`#who-we-are`): tagline as h2, the About lede and one
+   description paragraph, More about us.
+4. `CapabilityGrid` (`#capabilities`, sunken): five capability cards, each
+   with a "Learn more" cue, and an All capabilities cell.
+5. `PlatformsSection` (`#solutions`, forest): six `SolutionCard`s, products
+   with real screenshots first, See all platforms and Request a demo.
+6. `WorkGrid` (`#selected-work`): six featured case studies as `ProjectCard`s
+   with sector and capability pills, then See all N projects.
+7. `SectorGrid` (`#sectors`, sunken): six sector cards with photograph,
+   summary and "Explore N projects".
+8. `HowWeWork` (`#approach`, midnight): the five approach stages, then Why
+   organisations choose GARTS (four reasons written from facts on the site).
+9. `InsightsRow` (`#insights`): the three most recent insights.
+10. `ClientWall` (`#clients`, with role captions).
+11. `Faq` (`#faq`): native details/summary, FAQPage JSON-LD; answers are
+    composed from the content files and await client confirmation.
+12. `EnquiryBand`, then `ContactBlock` (`#contact`): direct contact facts and
+    a short no-JS form posting to `/api/enquiry` with `intent=general`.
+Card grids use one stretched title link per card and `prefetch={false}`.
+Reveals are `data-sc-in` flow reveals only; with reduced motion the homepage
+shows every section without a fade (`home.css`).
 
 **Capability page** (`/what-we-do/[slug]`): PageHero (title, one-sentence
 summary, CTA Discuss a project) · the problems it addresses (as problems) ·

@@ -29,12 +29,20 @@ function Plate({ logo }: { logo: ClientLogo }) {
   );
 }
 
-function Wall({ logos }: { logos: ClientLogo[] }) {
+/** The role as recorded ("implementing partner"), as a sentence-case caption. */
+const roleLabel = (role?: string | null) => (role ? role.charAt(0).toUpperCase() + role.slice(1) : null);
+
+function Wall({ logos, showRoles }: { logos: ClientLogo[]; showRoles: boolean }) {
   return (
-    <ul className="mt-6 grid grid-cols-3 gap-2 sm:grid-cols-[repeat(auto-fill,minmax(10.5rem,1fr))] sm:gap-3" data-sc-in data-sc-stagger="30">
+    <ul
+      className={`mt-6 grid grid-cols-3 gap-2 sm:grid-cols-[repeat(auto-fill,minmax(10.5rem,1fr))] sm:gap-3 ${showRoles ? "gap-y-4 sm:gap-y-5" : ""}`}
+      data-sc-in
+      data-sc-stagger="30"
+    >
       {logos.map((l) => (
         <li key={l.name}>
           <Plate logo={l} />
+          {showRoles && roleLabel(l.role) ? <p className="mt-1.5 text-center type-label text-ink-soft">{roleLabel(l.role)}</p> : null}
         </li>
       ))}
     </ul>
@@ -45,14 +53,17 @@ function Wall({ logos }: { logos: ClientLogo[] }) {
  * Clients and partners as a contact sheet of logo plates, on white because
  * most source files carry their own white ground. The organisations named on
  * a project documented on this site come first and link to that project; the
- * rest of the partner record follows.
+ * rest of the partner record follows. With showRoles (the homepage), each
+ * logo is captioned with its role as recorded in organisation.json (client,
+ * funder, implementing partner, partner); logos with no recorded role have
+ * no caption.
  */
-export function ClientWall({ logos }: { logos: ClientLogo[] }) {
+export function ClientWall({ logos, showRoles = false, id }: { logos: ClientLogo[]; showRoles?: boolean; id?: string }) {
   if (!logos.length) return null;
   const onRecord = logos.filter((l) => l.project);
   const others = logos.filter((l) => !l.project);
   return (
-    <section className="ground-sunken" aria-labelledby="clients-title">
+    <section id={id} className="ground-sunken" aria-labelledby="clients-title">
       <div className="mx-auto max-w-site px-gutter py-section">
         <div className="grid gap-x-12 gap-y-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-end">
           <h2 id="clients-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl" data-sc-in>
@@ -65,13 +76,13 @@ export function ClientWall({ logos }: { logos: ClientLogo[] }) {
         {onRecord.length ? (
           <div className="mt-12 md:mt-16">
             <h3 className="sc-label">Named on projects documented on this site</h3>
-            <Wall logos={onRecord} />
+            <Wall logos={onRecord} showRoles={showRoles} />
           </div>
         ) : null}
         {others.length ? (
           <div className="mt-12">
             <h3 className="sc-label">Also in the GARTS partner record</h3>
-            <Wall logos={others} />
+            <Wall logos={others} showRoles={showRoles} />
           </div>
         ) : null}
       </div>

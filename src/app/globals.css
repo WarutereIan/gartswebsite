@@ -303,5 +303,4 @@ html:not(.js) [data-sc-cue] { opacity: 1; }
   .route-card:has(input:checked) { border: 2px solid Highlight; }
   .route-card:has(input:checked)::before { forced-color-adjust: none; background-color: Highlight; }
   .route-card:has(input:checked) > span:first-of-type { forced-color-adjust: none; background-color: Highlight; color: HighlightText; border-color: Highlight; }
-  .atlas-legend__link[aria-current="location"] .atlas-legend__mark { forced-color-adjust: none; background: Highlight; }
 }

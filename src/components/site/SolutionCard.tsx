@@ -4,7 +4,18 @@ import clsx from "clsx";
 import { resolveImage, type Solution } from "@/lib/content";
 import { isIllustrative } from "@/components/solutions/identity";
 
-export function SolutionCard({ solution, className, headingLevel = "h3" }: { solution: Solution; className?: string; headingLevel?: "h2" | "h3" }) {
+export function SolutionCard({
+  solution,
+  className,
+  headingLevel = "h3",
+  cta,
+}: {
+  solution: Solution;
+  className?: string;
+  headingLevel?: "h2" | "h3";
+  /** Visual "Explore … →" cue under the tagline. The title stays the card's one link. */
+  cta?: string;
+}) {
   const img = resolveImage(solution.images.find((i) => i.kind === "screenshot") ?? solution.images[0]);
   const H = headingLevel;
   return (
@@ -24,6 +35,12 @@ export function SolutionCard({ solution, className, headingLevel = "h3" }: { sol
         </Link>
       </H>
       <p className="mt-2 type-body-sm text-ink-soft">{solution.tagline}</p>
+      {cta ? (
+        <span aria-hidden="true" className="mt-4 inline-flex items-center gap-2 text-t-sm font-semibold text-accent-text">
+          {cta}
+          <span className="transition-transform duration-200 ease-out-expo group-hover:translate-x-1 motion-reduce:transition-none">&rarr;</span>
+        </span>
+      ) : null}
     </article>
   );
 }

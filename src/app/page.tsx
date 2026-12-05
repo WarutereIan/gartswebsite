@@ -1,17 +1,20 @@
 import type { Metadata } from "next";
 import { og } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { PLATES } from "@/components/home/plates";
-import { PlateLegend } from "@/components/home/PlateLegend";
-import { CoverPlate } from "@/components/home/CoverPlate";
-import { FootprintPlate } from "@/components/home/FootprintPlate";
-import { CapabilitiesPlate } from "@/components/home/CapabilitiesPlate";
-import { SolutionsPlate } from "@/components/home/SolutionsPlate";
-import { SectorsPlate } from "@/components/home/SectorsPlate";
-import { WorkPlate } from "@/components/home/WorkPlate";
-import { ApproachPlate } from "@/components/home/ApproachPlate";
-import { InsightsPeoplePlate } from "@/components/home/InsightsPeoplePlate";
-import { EnquiryLegend } from "@/components/home/EnquiryLegend";
+import { HomeHero } from "@/components/home/HomeHero";
+import { StatsBand } from "@/components/home/StatsBand";
+import { WhoWeAreIntro } from "@/components/home/WhoWeAreIntro";
+import { CapabilityGrid } from "@/components/home/CapabilityGrid";
+import { PlatformsSection } from "@/components/home/PlatformsSection";
+import { WorkGrid } from "@/components/home/WorkGrid";
+import { SectorGrid } from "@/components/home/SectorGrid";
+import { HowWeWork } from "@/components/home/HowWeWork";
+import { InsightsRow } from "@/components/home/InsightsRow";
+import { Faq } from "@/components/home/Faq";
+import { ContactBlock } from "@/components/home/ContactBlock";
+import { ClientWall } from "@/components/about/ClientWall";
+import { getClientLogos } from "@/components/about/data";
+import { EnquiryBand } from "@/components/ui/EnquiryBand";
 import { absoluteUrl, SITE } from "@/lib/site";
 
 const TITLE = `${SITE.name}: turning knowledge into action`;
@@ -40,23 +43,28 @@ function websiteJsonLd() {
 }
 
 /**
- * Home: the Field atlas (docs/scrollcraft/builds/home/BRIEF.md). Nine plates
- * on hard-cut grounds, a plate legend in the left margin on desktop.
+ * Home (docs/BLUEPRINT.md §4, "Homepage"): a conventional consultancy
+ * homepage in GARTS's own grounds and type. Hero, figures band, who we are,
+ * capabilities, platforms, selected work, sectors, approach and reasons,
+ * insights, clients and partners, FAQ, the enquiry band and a contact block.
  */
 export default function HomePage() {
   return (
-    <div className="atlas">
+    <>
       <JsonLd data={websiteJsonLd()} />
-      <PlateLegend plates={PLATES.map((p) => ({ id: p.id, title: p.title }))} />
-      <CoverPlate />
-      <FootprintPlate />
-      <CapabilitiesPlate />
-      <SolutionsPlate />
-      <SectorsPlate />
-      <WorkPlate />
-      <ApproachPlate />
-      <InsightsPeoplePlate />
-      <EnquiryLegend />
-    </div>
+      <HomeHero />
+      <StatsBand />
+      <WhoWeAreIntro />
+      <CapabilityGrid />
+      <PlatformsSection />
+      <WorkGrid />
+      <SectorGrid />
+      <HowWeWork />
+      <InsightsRow />
+      <ClientWall logos={getClientLogos()} showRoles id="clients" />
+      <Faq />
+      <EnquiryBand context="Home" />
+      <ContactBlock />
+    </>
   );
 }

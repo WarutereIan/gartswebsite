@@ -1,5 +1,13 @@
 # BRIEF: GARTS Africa homepage
 
+> **Note, 2026-12-05: superseded.** The field-atlas homepage this brief
+> describes (numbered plates, plate legend, rail settle, people plate) was
+> replaced by a conventional consultancy homepage: hero, figures band, who we
+> are, capabilities, platforms, selected work, sectors, approach and reasons,
+> insights, clients and partners, FAQ, enquiry band and contact block. See
+> docs/BLUEPRINT.md §4, "Homepage". The plate components were deleted; this
+> brief is kept as a record of the earlier build.
+
 **Self-authored under explicit creative delegation.** The client supplied a full
 website review and redesign strategy ("GARTS Africa: Website review and redesign
 strategy") and asked for the site to be redesigned following it, recommending

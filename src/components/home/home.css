@@ -1,108 +1,30 @@
 /* =============================================================================
-   Homepage: the Field atlas.
-   Plates on hard-cut grounds, a plate legend in the left margin (desktop), a
-   cover plate with a survey lens, a pinned lateral rail as the peak.
-   Scoped with the .atlas root and atlas-* class names.
+   Homepage. Sections are built from the shared grounds and type roles; this
+   file holds only what they cannot express: the hero headline size, the
+   survey lens furniture (SurveyLens.tsx keeps its atlas-* class names), the
+   accent figures band and the FAQ disclosure.
    ========================================================================== */
 
-.atlas {
-  /* Distance from the viewport's left edge that content must clear for the legend. */
-  --legend-w: 0px;
-}
-@media (min-width: 1024px) {
-  .atlas { --legend-w: 13rem; }
-}
-
-.atlas-wrap {
-  width: 100%;
-  max-width: var(--sc-maxw);
-  margin-inline: auto;
-  padding-inline: var(--sc-gutter);
-}
-@media (min-width: 1024px) {
-  .atlas-wrap {
-    padding-left: max(var(--sc-gutter), calc(var(--legend-w) - max(0px, (100vw - var(--sc-maxw)) / 2)));
-  }
-}
-
-/* ---------------------------------------------------------------- legend -- */
-.atlas-legend {
-  display: none;
-}
-@media (min-width: 1024px) {
-  .atlas-legend {
-    --legend-pad-x: 0.75rem;
-    display: block;
-    position: fixed;
-    z-index: 40;
-    left: calc(clamp(1.25rem, 2vw, 2.5rem) - var(--legend-pad-x));
-    top: 50%;
-    width: calc(var(--legend-w) - clamp(1.25rem, 2vw, 2.5rem) - 1.5rem + 2 * var(--legend-pad-x));
-    padding: 0.5rem var(--legend-pad-x);
-    border-radius: var(--sc-r-md);
-    transform: translateY(-50%);
-    /* Own backing in the current plate's ground (set by its .ground-* class): invisible on that
-       ground, and it keeps the ink legible where the legend overlaps the next one. */
-    background: color-mix(in oklab, var(--sc-canvas) 94%, transparent);
-    color: var(--sc-ink);
-    transition: opacity var(--sc-d-base) var(--sc-ease-out), background-color var(--sc-d-base) var(--sc-ease-out);
-  }
-  .atlas-legend--off { opacity: 0; visibility: hidden; transition: opacity var(--sc-d-base) var(--sc-ease-out), visibility 0s linear var(--sc-d-base); }
-  .atlas-legend--on { opacity: 1; visibility: visible; }
-}
-.atlas-legend ol { list-style: none; margin: 0; padding: 0; }
-.atlas-legend__link {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  min-height: 2.75rem;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  line-height: 1.2;
-  color: var(--sc-ink-soft);
-  text-decoration: none;
-  transition: color var(--sc-d-fast) var(--sc-ease-out);
-}
-.atlas-legend__mark {
-  flex: none;
-  width: 0.9rem;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.45;
-  transform-origin: left center;
-  transition: transform var(--sc-d-base) var(--sc-ease-out), opacity var(--sc-d-base) var(--sc-ease-out);
-}
-.atlas-legend__link[aria-current="location"] { color: var(--sc-ink); font-weight: 650; }
-.atlas-legend__link[aria-current="location"] .atlas-legend__mark {
-  height: 2px;
-  background: var(--g-amber);
-  opacity: 1;
-  transform: scaleX(1.8);
-}
-@media (hover: hover) and (pointer: fine) {
-  .atlas-legend__link:hover { color: var(--sc-ink); }
-}
-
-/* ----------------------------------------------------------------- cover -- */
-.atlas-hero-title {
+/* ------------------------------------------------------------------ hero -- */
+.home-hero-title {
   /* Two lines on desktop: "Turning knowledge / into action." The phrase is
-     about 6em wide, so the size tracks the column width (about 0.34 to 0.36
-     of the viewport from 1024px up). */
-  font-size: clamp(3rem, 5.4vw, 5.3rem);
+     about 6em wide, so the size tracks the column width. */
+  font-size: clamp(3rem, 5.2vw, 5.2rem);
   line-height: 0.96;
   max-width: 7.4em;
 }
 @media (max-width: 700px) {
-  .atlas-hero-title { font-size: clamp(2.7rem, 1.6rem + 5.4vw, 3.6rem); }
+  .home-hero-title { font-size: clamp(2.7rem, 1.6rem + 5.4vw, 3.6rem); }
 }
 
-/* Graticule ticks round the plate photograph: printed plate furniture. */
+/* Graticule ticks round the lens photograph: printed plate furniture, inked
+   by the ground so they read on paper and on the dark hero alike. */
 .atlas-graticule::before,
 .atlas-graticule::after {
   content: "";
   position: absolute;
   pointer-events: none;
-  color: var(--g-ink);
+  color: var(--sc-ink);
   opacity: 0.55;
 }
 .atlas-graticule::before {
@@ -131,238 +53,38 @@ html:not(.js) .atlas-lens__live { display: none; }
   padding: 0.25rem 0.5rem;
 }
 
-/* ------------------------------------------------------------- footprint -- */
-.atlas-plate-frame {
-  background: var(--g-paper);
-  padding: clamp(0.75rem, 1.6vw, 1.25rem);
-  border: 1px solid var(--sc-hairline-strong);
-  box-shadow: var(--sc-e1);
-}
-.atlas-map__label,
-.atlas-map__ref,
-.atlas-map__place {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  white-space: nowrap;
-  line-height: 1;
-}
-.atlas-map__label {
-  font-size: clamp(0.75rem, 0.6rem + 0.25vw, 0.82rem);
-  background: var(--g-paper);
-  color: var(--g-ink);
-  padding: 0.3em 0.45em;
-  box-shadow: 0 1px 2px hsl(var(--sc-shadow-color) / 0.18);
-}
-.atlas-map__ref {
-  font-family: var(--sc-font-display);
-  font-style: italic;
-  font-size: 0.95rem;
-  color: var(--g-ink-soft);
-}
-.atlas-map__water { color: var(--g-blue); font-size: clamp(0.8rem, 0.7rem + 0.4vw, 1.1rem); letter-spacing: 0.04em; }
-.atlas-map__place {
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--g-ink);
-  transform: translate(calc(-100% - 0.7rem), -50%);
-  text-shadow: 0 0 3px var(--g-paper), 0 0 3px var(--g-paper), 0 0 2px var(--g-paper);
-}
-.atlas-map__tick {
-  position: absolute;
-  font-family: var(--sc-font-mono);
-  font-size: var(--sc-t-xs);
-  letter-spacing: 0.04em;
-  color: var(--g-ink-soft);
-}
-.atlas-map__tick--lon { bottom: 0.35rem; transform: translateX(-50%); }
-.atlas-map__tick--lat { left: 0.4rem; transform: translateY(-50%); }
-@media (max-width: 520px) {
-  .atlas-map__tick { display: none; }
-  .atlas-map__water { display: none; }
-}
-
-/* The list paints the ground itself: the reveal's transform isolates it, so
-   without a backdrop of its own multiply has nothing to blend with and the
-   white logo backgrounds show as boxes. */
-.atlas-logos { background: var(--sc-canvas); }
-.atlas-logo img {
-  filter: grayscale(1) contrast(1.15);
-  mix-blend-mode: multiply;
-  opacity: 0.9;
-  transition: opacity var(--sc-d-fast) var(--sc-ease-out);
-}
-@media (hover: hover) and (pointer: fine) {
-  .atlas-logo:hover img { filter: none; opacity: 1; }
-}
-
-/* ------------------------------------------------------- solutions: peak -- */
-.atlas-sol {
-  --cw: clamp(21rem, 33vw, 33rem);
-  --rail-gap: clamp(2rem, 3.4vw, 3.5rem);
-}
-.atlas-sol__stage {
-  display: flex;
-  flex-direction: column;
-  /* safe: if the rail is ever taller than the stage, it overflows at the bottom
-     rather than losing its top under the header. */
-  justify-content: safe center;
-  padding-top: var(--header-h);
-}
-.atlas-sol__window {
-  margin-left: var(--legend-w);
-  overflow: clip;
-}
-.atlas-rail {
-  width: max-content;
-  align-items: flex-end;
-  gap: var(--rail-gap);
-  padding-left: var(--sc-gutter);
-  padding-right: calc(var(--legend-w) + var(--sc-gutter));
-  padding-block: 1.5rem 2rem;
-}
-@media (min-width: 1024px) {
-  .atlas-rail { padding-left: 0; }
-}
-.atlas-rail__intro {
-  width: clamp(17rem, 25vw, 25rem);
-  flex: none;
-  align-self: center;
-  /* Room for the focus ring (2px at 3px offset) inside the window's clip edge. */
-  padding-left: 0.375rem;
-  padding-right: clamp(0rem, 2vw, 2rem);
-}
-.atlas-rail__card {
-  width: var(--cw);
-  flex: none;
-  display: flex;
-  flex-direction: column;
-}
-.atlas-rail__media {
-  aspect-ratio: 16 / 10;
-  max-height: 48vh;
-  width: 100%;
-}
-.atlas-rail__outro {
-  width: clamp(17rem, 24vw, 23rem);
-  flex: none;
-  align-self: center;
-}
-/* The pinned pan needs room: 861px wide AND 720px tall (RailSettle.tsx uses the
-   same condition). The settle dims only an arriving item's imagery; its text
-   stays at full contrast, so a keyboard user never lands on faded copy. */
-@media (min-width: 861px) and (min-height: 720px) and (prefers-reduced-motion: no-preference) {
-  .atlas-rail__card,
-  .atlas-rail__outro {
-    transform: translate3d(calc((1 - var(--settle, 1)) * 2.5rem), 0, 0);
-  }
-  .atlas-rail__media { opacity: calc(0.55 + 0.45 * var(--settle, 1)); }
-}
-/* Pinned, the whole rail has to fit the stage below the header. A wider intro
-   sets the heading in four lines instead of five at 861-1279px, which keeps the
-   rail inside a stage 720px tall. */
-@media (min-width: 861px) and (min-height: 720px) {
-  .atlas-rail__intro { width: clamp(20rem, 25vw, 25rem); }
-}
-
-/* Below 861px wide or 720px tall (landscape phones, short laptop windows), and
-   with reduced motion: a native horizontal scroll with snap instead of the
-   pinned pan, so nothing is clipped by a 100vh stage. The engine still sizes
-   the act; these undo it. */
-@media (max-width: 860px), (max-height: 719.98px) {
-  .atlas-sol { --cw: min(82vw, 24rem); height: auto !important; }
-  .atlas-sol__stage { height: auto; overflow: visible; padding-block: var(--sc-section); padding-top: var(--sc-section); }
-  .atlas-sol__window { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--sc-gutter); scrollbar-width: thin; }
-  .atlas-rail { transform: none !important; align-items: stretch; }
-  .atlas-rail > * { scroll-snap-align: start; }
-  .atlas-rail__intro { width: min(82vw, 22rem); align-self: flex-start; }
-  .atlas-rail__media { max-height: none; }
-}
-@media (max-width: 860px) {
-  .atlas-sol__window { margin-left: 0; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .atlas-sol { height: auto !important; }
-  .atlas-sol__stage { height: auto; overflow: visible; padding-block: var(--sc-section); }
-  .atlas-sol__window { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; }
-  .atlas-rail { transform: none !important; }
-  .atlas-rail > * { scroll-snap-align: start; }
-}
-
-/* ---------------------------------------------------------------- approach -- */
-.atlas-approach {
-  /* Drawn fraction of the line, from the act's scroll progress. */
-  --draw: clamp(0, calc((var(--sc-p, 1) - 0.06) / 0.72), 1);
-}
-.atlas-approach__stage { overflow: visible; }
-.atlas-approach__line {
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 0;
-  width: 100%;
-  height: 24px;
-  overflow: visible;
-}
-.atlas-approach__line path { fill: none; vector-effect: non-scaling-stroke; }
-.atlas-approach__base { stroke: var(--sc-hairline-strong); stroke-width: 1; }
-.atlas-approach__draw {
-  stroke: var(--data);
-  stroke-width: 2.5;
-  stroke-dasharray: 1;
-  stroke-dashoffset: calc(1 - var(--draw));
-}
-.atlas-approach__stages {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: clamp(1.25rem, 2.4vw, 2.5rem);
-}
-.atlas-approach__stage-item { position: relative; padding-top: 3rem; }
-.atlas-approach__node {
-  position: absolute;
-  left: 0;
-  top: 12px;
-  width: 15px;
-  height: 15px;
-  translate: 0 -50%;
-  border-radius: 50%;
-  border: 1.5px solid var(--data);
+/* ---------------------------------------------------------- figures band -- */
+/* The one accent ground: amber with forest ink (about 8:1). Roles are restated
+   so shared utilities (hairlines, focus ring) read correctly on it. */
+.home-stats {
+  --sc-canvas: var(--g-amber);
+  --sc-ink: var(--g-forest-ink);
+  --sc-ink-soft: var(--g-forest-ink);
+  --accent-text: var(--g-forest-ink);
+  --sc-hairline: color-mix(in oklab, var(--g-forest-ink) 18%, transparent);
+  --sc-hairline-strong: color-mix(in oklab, var(--g-forest-ink) 30%, transparent);
   background: var(--sc-canvas);
+  color: var(--sc-ink);
 }
-.atlas-approach__node::after {
-  content: "";
-  position: absolute;
-  inset: 2.5px;
-  border-radius: 50%;
-  background: var(--g-amber);
-  opacity: clamp(0, calc((var(--draw) - var(--at) * 0.94) * 30), 1);
+/* Five figures, two per row below lg: the odd one out takes the full row. */
+@media (max-width: 63.99rem) {
+  .home-stats__grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
-/* The line spans node to node: nodes sit at each column's left edge, so the
-   SVG runs from the first column's left to the last column's left. */
-@media (min-width: 861px) {
-  .atlas-approach__line {
-    right: calc((100% - 4 * clamp(1.25rem, 2.4vw, 2.5rem)) / 5 + clamp(1.25rem, 2.4vw, 2.5rem) - 8px);
-    left: 7px;
-    width: auto;
-  }
+
+/* ------------------------------------------------------------------- FAQ -- */
+.home-faq > summary::-webkit-details-marker { display: none; }
+.home-faq[open] { border-color: var(--sc-ink); }
+@media (forced-colors: active) {
+  .home-faq[open] { border: 2px solid CanvasText; }
 }
-@media (max-width: 860px) {
-  .atlas-approach { height: auto !important; --draw: 1; }
-  .atlas-approach__stage { height: auto; }
-  .atlas-approach__line { display: none; }
-  .atlas-approach__stages {
-    grid-template-columns: 1fr;
-    gap: 2.25rem;
-    border-left: 2px solid var(--data);
-    margin-left: 7px;
-    padding-left: 0;
-  }
-  .atlas-approach__stage-item { padding-top: 0; padding-left: 2rem; }
-  .atlas-approach__node { left: -9.5px; top: 0.55em; translate: 0 0; }
-}
+
+/* -------------------------------------------------------- reduced motion -- */
+/* The engine keeps a short opacity fade under reduced motion. The homepage
+   asks for less: with reduced motion every section is simply there, so
+   nothing below the fold waits on a reveal. Scoped to the homepage's main. */
 @media (prefers-reduced-motion: reduce) {
-  .atlas-approach { --draw: 1; height: auto !important; }
-  .atlas-approach__stage { height: auto; }
+  main:has(#cover) :is([data-sc-in], [data-sc-stagger] > *) {
+    opacity: 1;
+    transition: none;
+  }
 }
