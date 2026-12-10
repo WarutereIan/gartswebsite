@@ -174,7 +174,7 @@ export function SectorChallenges({ sector }: { sector: Sector }) {
         <ul className="border-b border-hairline-strong lg:col-span-8" data-sc-in data-sc-stagger="60">
           {sector.challenges.map((c) => (
             <li key={c} className="grid gap-x-10 border-t border-hairline-strong py-6 md:grid-cols-8 md:py-7">
-              <p className="font-serif text-t-xl leading-[1.12] text-pretty md:col-span-6 md:text-[1.95rem]">{c}</p>
+              <p className="font-display text-t-xl leading-[1.12] text-pretty md:col-span-6 md:text-[1.6rem]">{c}</p>
             </li>
           ))}
         </ul>
@@ -203,7 +203,7 @@ export function SectorCapabilities({ sector }: { sector: Sector }) {
           {capabilities.map((c) => (
             <li key={c.slug} className="group relative border-t border-hairline">
               <div className="grid gap-3 py-7 md:grid-cols-12 md:gap-x-10 md:py-9">
-                <h3 className="font-serif text-t-xl leading-[1.05] md:col-span-5 md:text-t-2xl">
+                <h3 className="font-display text-t-xl leading-[1.1] md:col-span-5 md:text-t-2xl">
                   <Link
                     href={`/what-we-do/${c.slug}`}
                     className="rounded-sm after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text"
@@ -265,7 +265,7 @@ export function SectorProjects({ sector, projects }: { sector: Sector; projects:
             />
             <div className="lg:col-span-5" data-sc-in>
               <ProjectMeta project={lead} />
-              <h3 className="mt-3 font-serif text-t-xl leading-[1.08] text-balance md:text-t-2xl">
+              <h3 className="mt-3 font-display text-t-xl leading-[1.08] text-balance md:text-t-2xl">
                 <Link href={`/work/${lead.slug}`} className="after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text">
                   {lead.title}
                 </Link>
@@ -439,7 +439,7 @@ export function OtherSectors({ current }: { current: string }) {
           {others.map((s) => (
             <li key={s.slug} className="border-t border-hairline">
               <Link href={`/sectors/${s.slug}`} className="group flex items-baseline justify-between gap-4 py-4">
-                <span className="font-serif text-t-lg leading-tight group-hover:text-accent-text">{s.title}</span>
+                <span className="font-display text-t-lg leading-tight group-hover:text-accent-text">{s.title}</span>
                 <span aria-hidden="true" className="text-accent-text transition-transform duration-200 group-hover:translate-x-1">
                   &rarr;
                 </span>

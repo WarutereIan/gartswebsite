@@ -45,6 +45,7 @@ html:not(.js) .atlas-lens__live { display: none; }
 .atlas-lens[data-mode="lens"] .atlas-lens__frame { touch-action: pan-y; }
 .atlas-chip {
   font-family: var(--sc-font-mono);
+  font-weight: 600;
   font-size: var(--sc-t-xs);
   letter-spacing: var(--sc-track-wide);
   text-transform: uppercase;

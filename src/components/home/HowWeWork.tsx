@@ -55,7 +55,7 @@ export function HowWeWork() {
         <ol className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5 md:mt-12" data-sc-in data-sc-stagger="60">
           {STAGES.map((s, i) => (
             <li key={s.title}>
-              <span aria-hidden="true" className="sc-nums block font-serif text-[clamp(3rem,2.4rem+2vw,4.25rem)] leading-none text-accent-text">
+              <span aria-hidden="true" className="sc-nums block font-display text-[clamp(2.5rem,2rem+1.6vw,3.5rem)] leading-none text-accent-text">
                 {i + 1}
               </span>
               <h3 className="mt-4 text-t-lg font-semibold leading-snug">{s.title}</h3>

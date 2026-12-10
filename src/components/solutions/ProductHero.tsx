@@ -57,7 +57,7 @@ export function ProductHero({ solution }: { solution: Solution }) {
             <h1 id="product-title" className="sc-display mt-4 text-t-3xl md:text-t-4xl">
               {solution.name}
             </h1>
-            <p className="mt-5 max-w-measure-display font-serif text-t-xl leading-[1.15] text-balance text-ink-soft">{solution.tagline}</p>
+            <p className="mt-5 max-w-measure-display font-display text-t-xl leading-[1.15] text-balance text-ink-soft">{solution.tagline}</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ActionButton action={primary} tone="hue" />
               {secondary ? <ActionButton action={secondary} tone="outline" /> : null}

@@ -25,7 +25,7 @@ export function StatsBand() {
           {figures.map((f) => (
             <div key={f.label} className="flex flex-col-reverse items-center text-center">
               <dt className="mt-2 max-w-[18ch] text-t-sm font-semibold leading-snug">{f.label}</dt>
-              <dd className="sc-nums font-serif text-[clamp(2.75rem,2rem+2.6vw,4.25rem)] leading-none">{f.value}</dd>
+              <dd className="sc-nums font-display text-[clamp(2.4rem,1.8rem+2vw,3.5rem)] leading-none">{f.value}</dd>
             </div>
           ))}
         </dl>

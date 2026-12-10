@@ -96,19 +96,23 @@ cuts, never gradients.
   from `globals.css`.
 
 ### Type
-- Display: **Instrument Serif** (400, italic for emphasis inside a headline).
-- Text and UI: **Manrope**.
-- Data only (coordinates, indices, figures, labels): **IBM Plex Mono** via `.sc-label`.
+- The two faces of the original gartsafrica.com (changed 2026-12-10 at the client's request):
+  - Display and headings: **Quicksand** (variable; headings 600, ledes 400). No italic: emphasis
+    inside a headline is carried by weight.
+  - Text, UI and labels: **Open Sans** (variable). `.sc-label` is Open Sans 600, uppercase and
+    tracked; figures use tabular numerals (`.sc-nums`).
+- Logo: the original horizontal lockup (`2019_09_logo-garts-1`, globe, "GARTS" and the tagline
+  "GeoAnalytics Research & Technology Solutions"), in `Wordmark.tsx`. Dark grounds use a recoloured
+  copy whose lettering is light.
 - Scale: scroll-craft fluid ramp `--sc-t-xs … --sc-t-4xl` (Tailwind `text-t-*`).
   No hand-rolled sizes below the display tier; nothing under `--sc-t-xs` (12px).
-- Roles (`globals.css`, `@utility`): `type-lead` (serif opening paragraph, leading 1.3),
+- Roles (`globals.css`, `@utility`): `type-lead` (display-face opening paragraph, leading 1.3),
   `type-body-sm` (summaries, captions, notes: `--sc-t-sm`), `type-label` (plain small
   label or source note: `--sc-t-xs`), `type-list-title` (every project or insight
-  title in a list or card grid, serif), `type-card-title` (featured card title,
-  serif `--sc-t-xl`). Controls use `text-t-sm`. The mono label is `.sc-label`.
-- Measures: `max-w-measure` (body, `--sc-measure` 52ch, which Manrope sets at 68 to 73
-  characters), `max-w-measure-caption` (44ch: captions, asides, short supporting
-  copy) and `max-w-measure-display` (36ch: serif statements and short ledes).
+  title in a list or card grid, display face), `type-card-title` (featured card title,
+  display face `--sc-t-xl`). Controls use `text-t-sm`. The label role is `.sc-label`.
+- Measures: `max-w-measure` (body, `--sc-measure` 52ch, about 70 characters), `max-w-measure-caption` (44ch: captions, asides, short supporting
+  copy) and `max-w-measure-display` (36ch: display statements and short ledes).
   Headlines keep their own `ch` caps.
 - Headlines max two lines in heroes, `text-wrap: balance`. Hero h1 size comes from
   `titleSize()` (`components/ui/titleSize.ts`): the largest step that wraps to two

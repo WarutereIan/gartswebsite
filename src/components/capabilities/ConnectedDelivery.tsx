@@ -104,7 +104,7 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
                       href={`/what-we-do/${c.slug}`}
                       className="group flex min-h-14 w-full items-center justify-between gap-4 py-4 pr-6"
                     >
-                      <span className="font-serif text-t-lg leading-tight group-hover:text-accent-text">{c.title}</span>
+                      <span className="font-display text-t-lg leading-tight group-hover:text-accent-text">{c.title}</span>
                       <span className="sc-label shrink-0 sc-nums">{c.services.length} services</span>
                     </Link>
                     <Port side="right" />
@@ -158,7 +158,7 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
               <h3 className="sc-label pb-4">One result</h3>
               <div className="relative flex items-center">
                 <Connector from={ENGAGE_Y} to={[50]} />
-                <p className="relative w-full py-2 font-serif text-t-2xl leading-[1.04] lg:pl-8 lg:text-[clamp(1.6rem,2.35vw,2.6rem)]">
+                <p className="relative w-full py-2 font-display text-t-2xl leading-[1.1] lg:pl-8 lg:text-[clamp(1.35rem,1.7vw,1.95rem)]">
                   <Port side="left" />
                   <span className="block">Better decisions.</span>
                   <span className="block">Better systems.</span>

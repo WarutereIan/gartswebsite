@@ -169,7 +169,7 @@ export default function CareersPage() {
                           Posted <time dateTime={o.date}>{fmtDate(o.date)}</time>
                         </span>
                       ) : null}
-                      <span className="mt-2 block font-serif text-t-xl leading-[1.1] group-hover:text-accent-text md:text-t-2xl">{o.title}</span>
+                      <span className="mt-2 block font-display text-t-xl leading-[1.1] group-hover:text-accent-text md:text-t-2xl">{o.title}</span>
                       <span className="mt-2 block max-w-measure text-ink-soft">{o.summary}</span>
                     </Link>
                   </li>

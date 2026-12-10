@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, Manrope, IBM_Plex_Mono } from "next/font/google";
+import { Quicksand, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -9,9 +9,9 @@ import { getCapabilities, getSectors, getSolutions } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import { TWITTER_SITE } from "@/lib/seo";
 
-const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-serif", display: "swap" });
-const sans = Manrope({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-mono", display: "swap" });
+// The two faces of the original gartsafrica.com: Quicksand for headings, Open Sans for text.
+const display = Quicksand({ subsets: ["latin"], weight: "variable", variable: "--font-quicksand", display: "swap" });
+const text = Open_Sans({ subsets: ["latin"], weight: "variable", variable: "--font-open-sans", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -47,7 +47,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   };
 
   return (
-    <html lang="en-GB" className={`${serif.variable} ${sans.variable} ${mono.variable}`} suppressHydrationWarning>
+    <html lang="en-GB" className={`${display.variable} ${text.variable}`} suppressHydrationWarning>
       <head>
         {/* Marks JS as available before first paint so scroll reveals never hide content without JS. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />

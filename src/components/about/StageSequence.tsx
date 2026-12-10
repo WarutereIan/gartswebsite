@@ -10,7 +10,7 @@ export function StageRoute() {
       <ol className="flex flex-wrap items-center gap-x-3 gap-y-1">
         {STAGES.map((s, i) => (
           <li key={s.title} className="flex items-center gap-3">
-            <a href={`#${stageId(s.title)}`} className="link-line inline-flex min-h-11 items-center font-serif text-t-lg hover:text-accent-text md:text-t-xl">
+            <a href={`#${stageId(s.title)}`} className="link-line inline-flex min-h-11 items-center font-display text-t-lg hover:text-accent-text md:text-t-xl">
               {s.title}
             </a>
             {i < STAGES.length - 1 ? (

@@ -83,7 +83,7 @@ export default function TeamPage() {
             {roles.length ? (
               <ul className="mt-8 max-w-[34rem] border-b border-hairline" aria-label="Roles at GARTS" data-sc-in data-sc-stagger="60">
                 {roles.map((r) => (
-                  <li key={r} className="border-t border-hairline py-3 font-serif text-t-xl leading-tight">
+                  <li key={r} className="border-t border-hairline py-3 font-display text-t-xl leading-tight">
                     {r}
                   </li>
                 ))}

@@ -8,21 +8,22 @@
  * desktop and three on a phone wins; titles too long for any step get the smallest.
  */
 
-/** Advance widths of Instrument Serif in em, measured at the hero's tracking (-0.035em). */
+/** Advance widths of Quicksand 600 in em, measured in the browser at the hero's tracking (-0.015em). */
 const ADVANCE: Record<string, number> = {
-  " ": 0.135, "!": 0.202, '"': 0.336, "&": 0.544, "'": 0.198, "(": 0.305, ")": 0.305, ",": 0.182, "-": 0.395,
-  ".": 0.178, "/": 0.223, ":": 0.178, ";": 0.182, "?": 0.282,
-  "0": 0.425, "1": 0.214, "2": 0.369, "3": 0.336, "4": 0.358, "5": 0.347, "6": 0.369, "7": 0.329, "8": 0.398, "9": 0.367,
-  A: 0.422, B: 0.443, C: 0.445, D: 0.495, E: 0.418, F: 0.373, G: 0.486, H: 0.511, I: 0.214, J: 0.214, K: 0.461, L: 0.378,
-  M: 0.63, N: 0.505, O: 0.505, P: 0.431, Q: 0.505, R: 0.478, S: 0.372, T: 0.426, U: 0.501, V: 0.422, W: 0.616, X: 0.511,
-  Y: 0.442, Z: 0.392,
-  a: 0.364, b: 0.408, c: 0.304, d: 0.422, e: 0.32, f: 0.253, g: 0.367, h: 0.435, i: 0.188, j: 0.18, k: 0.416, l: 0.185,
-  m: 0.669, n: 0.435, o: 0.373, p: 0.409, q: 0.407, r: 0.283, s: 0.273, t: 0.224, u: 0.419, v: 0.358, w: 0.562, x: 0.35,
-  y: 0.366, z: 0.318,
+  " ": 0.263, "!": 0.225, "\"": 0.399, "&": 0.684, "'": 0.191, "(": 0.348, ")": 0.348, ",": 0.233,
+  "-": 0.379, ".": 0.211, "/": 0.538, ":": 0.229, ";": 0.247, "?": 0.498,
+  "0": 0.593, "1": 0.368, "2": 0.549, "3": 0.518, "4": 0.553, "5": 0.551, "6": 0.533, "7": 0.522, "8": 0.53,
+  "9": 0.55,
+  A: 0.627, B: 0.639, C: 0.621, D: 0.701, E: 0.556, F: 0.548, G: 0.681, H: 0.704, I: 0.252, J: 0.544,
+  K: 0.647, L: 0.537, M: 0.807, N: 0.718, O: 0.746, P: 0.586, Q: 0.747, R: 0.666, S: 0.57, T: 0.604,
+  U: 0.693, V: 0.659, W: 0.936, X: 0.624, Y: 0.569, Z: 0.632,
+  a: 0.606, b: 0.606, c: 0.504, d: 0.606, e: 0.567, f: 0.396, g: 0.618, h: 0.565, i: 0.214, j: 0.258,
+  k: 0.543, l: 0.242, m: 0.904, n: 0.575, o: 0.602, p: 0.606, q: 0.606, r: 0.403, s: 0.463, t: 0.371,
+  u: 0.566, v: 0.536, w: 0.748, x: 0.471, y: 0.566, z: 0.467,
 };
-const FALLBACK_ADVANCE = 0.45;
+const FALLBACK_ADVANCE = 0.6;
 /** Width of "0" (1ch) in the display face, before tracking. */
-const CH = 0.46;
+const CH = 0.608;
 /** Sub-pixel rounding. The table has no kerning, which only tightens a line, so the estimate errs long. */
 const SAFETY = 0.99;
 /** Desktop widths the two-line rule is checked at (lg and up, where the large steps apply). */
@@ -33,22 +34,22 @@ const PHONE_VW = 390;
 const rem = 16;
 const clamp = (min: number, value: number, max: number) => Math.min(Math.max(min, value), max);
 
-const t3xl = (vw: number) => clamp(2.8 * rem, 1.9 * rem + 0.042 * vw, 5 * rem);
-const t2xl = (vw: number) => clamp(2.1 * rem, 1.6 * rem + 0.024 * vw, 3.4 * rem);
+const t3xl = (vw: number) => clamp(2.2 * rem, 1.6 * rem + 0.029 * vw, 3.9 * rem);
+const t2xl = (vw: number) => clamp(1.75 * rem, 1.4 * rem + 0.017 * vw, 2.7 * rem);
 
 /** The display steps, largest first: `px(vw)` mirrors each step's md-and-up size, `phone(vw)` its base size. */
 const STEPS = {
-  xl: { className: "text-t-3xl md:text-t-4xl", px: (vw: number) => clamp(3.4 * rem, 1.9 * rem + 0.066 * vw, 7.5 * rem), phone: t3xl },
+  xl: { className: "text-t-3xl md:text-t-4xl", px: (vw: number) => clamp(2.5 * rem, 1.6 * rem + 0.044 * vw, 5.25 * rem), phone: t3xl },
   lg: { className: "text-t-2xl md:text-t-3xl", px: t3xl, phone: t2xl },
   md: {
-    className: "text-t-2xl md:text-[clamp(2.4rem,1.5rem+2.3vw,3.6rem)]",
-    px: (vw: number) => clamp(2.4 * rem, 1.5 * rem + 0.023 * vw, 3.6 * rem),
+    className: "text-t-2xl md:text-[clamp(1.9rem,1.25rem+1.7vw,2.85rem)]",
+    px: (vw: number) => clamp(1.9 * rem, 1.25 * rem + 0.017 * vw, 2.85 * rem),
     phone: t2xl,
   },
   sm: {
-    className: "text-[clamp(1.9rem,1.5rem+1.6vw,2.4rem)] md:text-[clamp(2.2rem,1.4rem+1.9vw,3.1rem)]",
-    px: (vw: number) => clamp(2.2 * rem, 1.4 * rem + 0.019 * vw, 3.1 * rem),
-    phone: (vw: number) => clamp(1.9 * rem, 1.5 * rem + 0.016 * vw, 2.4 * rem),
+    className: "text-[clamp(1.6rem,1.3rem+1.2vw,1.95rem)] md:text-[clamp(1.75rem,1.15rem+1.45vw,2.45rem)]",
+    px: (vw: number) => clamp(1.75 * rem, 1.15 * rem + 0.0145 * vw, 2.45 * rem),
+    phone: (vw: number) => clamp(1.6 * rem, 1.3 * rem + 0.012 * vw, 1.95 * rem),
   },
 } as const;
 

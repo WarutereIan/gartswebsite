@@ -144,7 +144,7 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
                   )}
                   data-sc-in
                 >
-                  <dt className="font-serif text-t-xl leading-[1.08] text-balance">{s.title}</dt>
+                  <dt className="font-display text-t-xl leading-[1.08] text-balance">{s.title}</dt>
                   <dd className="max-w-measure text-pretty text-ink-soft md:pt-1.5">{s.body}</dd>
                 </div>
               ))}
@@ -158,7 +158,7 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
               data-sc-in
             >
               <ContourField seed={capability.slug.length * 7} className="absolute -right-24 -top-16 -z-10 h-64 w-96 text-[color:var(--data)] opacity-25" />
-              <h3 id="deliverables-title" className="font-serif text-t-xl leading-tight">
+              <h3 id="deliverables-title" className="font-display text-t-xl leading-tight">
                 Deliverables
               </h3>
               <p className="mt-2 type-body-sm text-ink-soft">What you hold at the end of the work.</p>
@@ -424,7 +424,7 @@ export function OtherCapabilities({ current }: { current: string }) {
           {others.map((c) => (
             <li key={c.slug} className="border-t border-hairline-strong">
               <Link href={`/what-we-do/${c.slug}`} className="group flex min-h-16 items-center justify-between gap-4 py-5">
-                <span className="font-serif text-t-lg leading-tight group-hover:text-accent-text">{c.title}</span>
+                <span className="font-display text-t-lg leading-tight group-hover:text-accent-text">{c.title}</span>
                 <span aria-hidden="true" className="text-accent-text transition-transform duration-200 group-hover:translate-x-1">
                   &rarr;
                 </span>

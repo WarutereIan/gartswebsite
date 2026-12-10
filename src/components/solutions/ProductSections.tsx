@@ -134,7 +134,7 @@ export function ProductAudience({ solution }: { solution: Solution }) {
             </h2>
             <ul className="mt-10 border-b border-hairline" data-sc-in data-sc-stagger="60">
               {solution.audiences.map((a) => (
-                <li key={a} className="border-t border-hairline py-4 font-serif text-t-xl leading-tight">
+                <li key={a} className="border-t border-hairline py-4 font-display text-t-xl leading-tight">
                   {a}
                 </li>
               ))}
@@ -339,7 +339,7 @@ export function OtherSolutions({ current }: { current: Solution }) {
                 </div>
                 <div className="min-w-0">
                   <p className="sc-label">{s.category}</p>
-                  <h3 className="mt-1 font-serif text-t-lg leading-tight">
+                  <h3 className="mt-1 font-display text-t-lg leading-tight">
                     <Link href={`/solutions/${s.slug}`} className="after:absolute after:inset-0 group-hover:text-[color:var(--hue)]">
                       {s.name}
                     </Link>

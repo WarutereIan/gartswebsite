@@ -44,7 +44,7 @@ export function SolutionsHero() {
 
       <div className={wrap}>
         <Breadcrumbs items={[{ name: "Solutions", path: "/solutions" }]} />
-        <h1 id="solutions-title" className="sc-display mt-10 max-w-[13ch] text-[clamp(2.6rem,1.2rem+6vw,7rem)] text-balance md:mt-14 lg:max-w-[22ch]">
+        <h1 id="solutions-title" className="sc-display mt-10 max-w-[13ch] text-[clamp(2.2rem,1.2rem+4.4vw,5rem)] text-balance md:mt-14 lg:max-w-[22ch]">
           Technology that makes complex work <em>simpler.</em>
         </h1>
         <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:mt-14 lg:grid-cols-12 lg:gap-10">
@@ -102,7 +102,7 @@ function Entry({ s, ground, className, body = false, size = "lg" }: { s: Solutio
         {s.category}
         <span className="text-ink-soft"> / {s.platforms.join(", ")}</span>
       </p>
-      <h3 className={clsx("mt-3 font-serif leading-[1.02]", size === "lg" ? "text-t-2xl" : "text-t-xl")}>
+      <h3 className={clsx("mt-3 font-display leading-[1.1]", size === "lg" ? "text-t-2xl" : "text-t-xl")}>
         <Link href={`/solutions/${s.slug}`} className="hover:text-[color:var(--hue)]">
           {s.name}
         </Link>

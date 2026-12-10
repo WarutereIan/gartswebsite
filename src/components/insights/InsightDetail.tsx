@@ -223,7 +223,7 @@ export function InsightProjects({ projects, ground = "paper" }: { projects: Proj
                     {p.countries.length ? <span>{p.countries.join(", ")}</span> : null}
                     {p.year ? <span className="sc-nums">{p.year}</span> : null}
                   </p>
-                  <h3 className="mt-3 font-serif text-t-xl leading-[1.08] text-balance">
+                  <h3 className="mt-3 font-display text-t-xl leading-[1.08] text-balance">
                     <Link href={`/work/${p.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
                       {p.title}
                     </Link>

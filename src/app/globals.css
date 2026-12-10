@@ -15,8 +15,8 @@
    mark) is kept as the data colour for maps and charts so the brand stays
    recognisable.
 
-   Two families: Instrument Serif for editorial display, Manrope for everything
-   else. Mono only for genuine data (coordinates, indices, figures).
+   Two families, both from the original gartsafrica.com: Quicksand for headings
+   and Open Sans for everything else, labels included.
    ========================================================================== */
 
 :root {
@@ -46,9 +46,24 @@
   --sc-accent-ink: var(--g-forest-ink);
   --sc-shadow-color: 150 30% 12%;
 
-  --sc-font-display: var(--font-serif), "Iowan Old Style", Georgia, serif;
-  --sc-font-text: var(--font-sans), system-ui, sans-serif;
-  --sc-font-mono: var(--font-mono), ui-monospace, monospace;
+  /* The original gartsafrica.com faces: Quicksand (headings) and Open Sans (text). Labels, which
+     the vendored kit sets in a mono, use Open Sans too, so the site carries only the two faces. */
+  --sc-font-display: var(--font-quicksand), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sc-font-text: var(--font-open-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sc-font-mono: var(--font-open-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+  /* Quicksand is a wide, rounded geometric face: the vendored ramp and tracking assume a narrow
+     display face, so the display steps are smaller, tracking is near zero and leading is opened. */
+  --sc-t-xl:   clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem);
+  --sc-t-2xl:  clamp(1.75rem, 1.4rem + 1.7vw, 2.7rem);
+  --sc-t-3xl:  clamp(2.2rem, 1.6rem + 2.9vw, 3.9rem);
+  --sc-t-4xl:  clamp(2.5rem, 1.6rem + 4.4vw, 5.25rem);
+  --sc-track-tight:  -0.015em;
+  --sc-track-snug:   -0.01em;
+  --sc-track-normal: 0em;
+  --sc-track-wide:   0.1em;
+  --sc-leading-none: 1.06;
+  --sc-leading-tight: 1.12;
 
   --sc-maxw: 88rem;
   --sc-r-sm: 4px;
@@ -58,9 +73,9 @@
   --header-h: 4.5rem;
 
   /* Reading measures. Three only: body (running text), caption (figure captions, notes, asides and
-     short supporting copy) and display (serif statements and short ledes). Headlines keep their own
-     ch caps, which are tuned per line. The vendored 62ch assumes a narrower face: Manrope's "0" is
-     about 1.4 times its average character, so 62ch set 86-90 characters a line. 52ch sets 68-73
+     short supporting copy) and display (display-face statements and short ledes). Headlines keep their own
+     ch caps, which are tuned per line. The vendored 62ch assumes a narrower face: a sans "0" is
+     wider than its average character, so 62ch sets well over 75 characters a line. 52ch sets about 70
      (BLUEPRINT §3: 45 to 75). ch follows the element's own size, so one value serves every body size. */
   --sc-measure: 52ch;
   --measure-caption: 44ch;
@@ -94,9 +109,8 @@
   --color-hairline: var(--sc-hairline);
   --color-hairline-strong: var(--sc-hairline-strong);
 
-  --font-serif: var(--sc-font-display);
+  --font-display: var(--sc-font-display);
   --font-sans: var(--sc-font-text);
-  --font-mono: var(--sc-font-mono);
 
   --text-t-xs: var(--sc-t-xs);
   --text-t-sm: var(--sc-t-sm);
@@ -137,7 +151,7 @@
    reaches them. Line height reads --tw-leading first, so a leading-* utility still adjusts it.
    The mono label role is the vendored .sc-label (--sc-t-xs, never below 12px). */
 
-/* Lead paragraph: the serif opening sentence of a capability, sector or case study. Between t-lg
+/* Lead paragraph: the display-face opening sentence of a capability, sector or case study. Between t-lg
    and t-xl: t-lg's floor on phones, 1.75rem from about 1130px. */
 @utility type-lead {
   font-family: var(--sc-font-display);
@@ -157,10 +171,10 @@
   font-size: var(--sc-t-xs);
   line-height: var(--tw-leading, 1.45);
 }
-/* A project or insight title in a list or card grid: the serif voice of every project title. */
+/* A project or insight title in a list or card grid: the display voice of every project title. */
 @utility type-list-title {
   font-family: var(--sc-font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-synthesis: none;
   font-size: 1.4rem;
   line-height: var(--tw-leading, 1.12);
@@ -170,7 +184,7 @@
 /* The title of a featured card (a solution, a case study beside the lead). */
 @utility type-card-title {
   font-family: var(--sc-font-display);
-  font-weight: 400;
+  font-weight: 600;
   font-synthesis: none;
   font-size: var(--sc-t-xl);
   line-height: var(--tw-leading, 1.1);
@@ -209,9 +223,12 @@ html:not(.js) [data-sc-in],
 html:not(.js) [data-sc-stagger] > * { opacity: 1; transform: none; }
 html:not(.js) [data-sc-cue] { opacity: 1; }
 
-/* Instrument Serif has a single weight: keep it at 400 and never synthesise. */
-.sc-display, .font-serif { font-weight: 400; font-synthesis: none; }
-.sc-display em, .font-serif em { font-style: italic; }
+/* Headings in Quicksand semibold, as on the original site. Quicksand has no italic: an <em> in a
+   heading is carried by weight instead of a synthesised slant. */
+.sc-display, .font-display { font-weight: 600; font-synthesis: none; }
+.sc-display em, .font-display em { font-style: normal; font-weight: 700; }
+/* Labels: the kit's mono role, set in Open Sans semibold. */
+.sc-label { font-weight: 600; }
 
 /* Light text on dark grounds needs compensation (taste.md). */
 :is(.ground-forest, .ground-midnight) { letter-spacing: 0.002em; }
@@ -268,10 +285,10 @@ html:not(.js) [data-sc-cue] { opacity: 1; }
   mask: url(/contours/v1-404-3-9-100.svg) center / cover no-repeat;
 }
 
-/* The wordmark (Wordmark.tsx) sized to fit: 1.2rem, or less when the viewport is narrow for the
-   reader's text size, so it never pushes the header's Menu button off screen. 9.2em is the
-   lockup's width per em of --wm; --wm-reserve is what else must fit on its row. */
-.wordmark-fit { --wm: min(1.2rem, calc((100vw - 2 * max(1.25rem, 5vw) - var(--wm-reserve, 0rem)) / 9.2)); }
+/* Logo width: 10rem on phones, 12rem from lg (the original site showed it at 195px), never wider
+   than the row left beside --wm-reserve (what else must fit on that row). */
+.wordmark-fit { width: min(10rem, calc(100vw - 2 * max(1.25rem, 5vw) - var(--wm-reserve, 0rem))); }
+@media (width >= 64rem) { .wordmark-fit { width: min(12rem, calc(100vw - 2 * max(1.25rem, 5vw) - var(--wm-reserve, 0rem))); } }
 
 /* Visually hidden but available to assistive tech. */
 .sr-only-focusable:not(:focus):not(:focus-within) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

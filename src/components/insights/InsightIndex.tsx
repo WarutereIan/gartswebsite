@@ -147,7 +147,7 @@ function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
           <span>{item.kindLabel}</span>
           {item.date ? <time dateTime={item.date}>{item.dateLabel}</time> : null}
         </p>
-        <h3 className="mt-4 font-serif text-t-2xl leading-[1.04] tracking-[-0.02em] text-balance">
+        <h3 className="mt-4 font-display text-t-2xl leading-[1.1] tracking-[-0.02em] text-balance">
           <Link href={`/insights/${item.slug}`} prefetch={false} className="after:absolute after:inset-0 group-hover:text-accent-text">
             {item.title}
           </Link>

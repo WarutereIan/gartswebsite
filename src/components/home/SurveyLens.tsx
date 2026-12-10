@@ -604,7 +604,7 @@ export function VariKey({ className }: { className?: string }) {
         {VARI_COLOURS.map((c, i) => (
           <span key={c} className="relative block h-2.5 w-4 sm:w-5" style={{ background: c }}>
             {i > 0 && (i === 2 || i === 5 || i === 8) ? (
-              <span className="sc-nums absolute -top-4 left-0 -translate-x-1/2 font-mono text-t-xs text-ink-soft">
+              <span className="sc-nums absolute -top-4 left-0 -translate-x-1/2 text-t-xs text-ink-soft">
                 {VARI_STOPS[i - 1].toFixed(2).replace("-", "−")}
               </span>
             ) : null}

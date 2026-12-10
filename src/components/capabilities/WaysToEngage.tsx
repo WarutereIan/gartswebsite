@@ -19,7 +19,7 @@ export function WaysToEngage({ products }: { products: Solution[] }) {
 
         <div className="mt-12 grid gap-14 md:mt-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-0">
           <div className="lg:sticky lg:top-[calc(var(--header-h)+3rem)] lg:self-start lg:pr-16" data-sc-in>
-            <h3 className="font-serif text-t-xl leading-tight">Work with us</h3>
+            <h3 className="font-display text-t-xl leading-tight">Work with us</h3>
             <p className="mt-4 max-w-measure text-ink-soft">
               Commission research, consultancy, an assessment, a system or an implementation. We scope it with you and
               bring in the capabilities the problem needs.
@@ -41,7 +41,7 @@ export function WaysToEngage({ products }: { products: Solution[] }) {
           </div>
 
           <div className="border-t border-hairline-strong pt-12 lg:border-l lg:border-t-0 lg:pl-16 lg:pt-0" data-sc-in>
-            <h3 className="font-serif text-t-xl leading-tight">Explore our products</h3>
+            <h3 className="font-display text-t-xl leading-tight">Explore our products</h3>
             <p className="mt-4 max-w-measure-caption text-ink-soft">Platforms built by GARTS for programmes, organisations and businesses.</p>
             <ul className="mt-6 border-t border-hairline">
               {products.map((p) => (

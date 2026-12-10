@@ -2,24 +2,25 @@ import Image from "next/image";
 import clsx from "clsx";
 
 /**
- * The GARTS lockup: the existing globe mark (kept for recognition) with a
- * re-set wordmark. "Africa" is set in the editorial serif to carry the new
- * identity without discarding the old one.
+ * The GARTS logo: the original horizontal lockup from gartsafrica.com (circuit-board globe,
+ * "GARTS" and the tagline "GeoAnalytics Research & Technology Solutions"), trimmed of its
+ * transparent margin. Dark grounds use a copy whose lettering is recoloured light; the globe is
+ * unchanged in both.
  *
- * Everything is sized in em from one font size, --wm (default 1.2rem), so the
- * whole lockup scales as a unit: `wordmark-fit` (globals.css) caps it to the
- * room left in the viewport, which keeps it from pushing the header's Menu
- * button off screen at large default text sizes.
+ * `wordmark-fit` (globals.css) sets the width and caps it to the room left in the viewport, so at
+ * large default text sizes the logo shrinks rather than pushing the header's Menu button off screen.
  */
-export function Wordmark({ className, inverse = false }: { className?: string; inverse?: boolean }) {
+export function Wordmark({ className, inverse = false, alt = "" }: { className?: string; inverse?: boolean; alt?: string }) {
   return (
-    <span className={clsx("flex items-center gap-[0.52em] text-[length:var(--wm,1.2rem)]", className)}>
-      {/* Above the fold in the header on every page: load it with the page. */}
-      <Image src="/images/2019_09_logo-garts-2.webp" alt="" width={36} height={37} loading="eager" className="h-[1.875em] w-auto shrink-0" />
-      <span className="flex items-baseline gap-[0.3125em] whitespace-nowrap leading-none">
-        <span className={clsx("text-[1em] font-bold tracking-[0.18em]", inverse ? "text-paper" : "text-garts-blue")}>GARTS</span>
-        <span className={clsx("font-serif text-[1.0417em] italic", inverse ? "text-paper/85" : "text-ink")}>Africa</span>
-      </span>
-    </span>
+    <Image
+      src={inverse ? "/images/garts-logo-inverse.webp" : "/images/garts-logo.webp"}
+      alt={alt}
+      width={880}
+      height={275}
+      sizes="(min-width: 64rem) 12rem, 10rem"
+      // Above the fold in the header on every page: load it with the page.
+      loading={inverse ? "lazy" : "eager"}
+      className={clsx("block h-auto max-w-none shrink-0", className)}
+    />
   );
 }

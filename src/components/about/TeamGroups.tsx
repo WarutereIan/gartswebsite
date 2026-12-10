@@ -25,7 +25,7 @@ function Profile({ m, lead }: { m: TeamMember; lead: boolean }) {
         {img ? (
           <Image src={img.src} alt={img.alt || `Portrait of ${m.name}`} fill sizes={lead ? "176px" : "240px"} className="object-cover" />
         ) : (
-          <span aria-hidden="true" className="absolute inset-0 grid place-items-center font-serif text-t-2xl text-ink-soft">
+          <span aria-hidden="true" className="absolute inset-0 grid place-items-center font-display text-t-2xl text-ink-soft">
             {initials(m.name)}
           </span>
         )}

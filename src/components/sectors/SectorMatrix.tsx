@@ -47,7 +47,7 @@ export function SectorMatrix({ sectors }: { sectors: Sector[] }) {
               {sectors.map((s) => (
                 <tr key={s.slug} className="border-b border-hairline">
                   <th scope="row" className="py-4 pr-4 text-left font-normal">
-                    <Link href={`/sectors/${s.slug}`} className="font-serif text-t-lg leading-tight hover:text-accent-text">
+                    <Link href={`/sectors/${s.slug}`} className="font-display text-t-lg leading-tight hover:text-accent-text">
                       {s.title}
                     </Link>
                   </th>
@@ -70,7 +70,7 @@ export function SectorMatrix({ sectors }: { sectors: Sector[] }) {
         <ul className="mt-10 border-b border-hairline-strong md:hidden" data-sc-in data-sc-stagger="50">
           {sectors.map((s) => (
             <li key={s.slug} className="border-t border-hairline-strong py-5">
-              <Link href={`/sectors/${s.slug}`} className="-my-2 inline-block py-2 font-serif text-t-lg leading-tight hover:text-accent-text">
+              <Link href={`/sectors/${s.slug}`} className="-my-2 inline-block py-2 font-display text-t-lg leading-tight hover:text-accent-text">
                 {s.title}
               </Link>
               <p className="mt-2 type-body-sm text-ink-soft">{s.capabilities.map((c) => capabilityTitle(c)).join(" · ")}</p>

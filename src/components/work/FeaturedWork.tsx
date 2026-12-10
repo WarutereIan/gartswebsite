@@ -67,7 +67,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
           ) : null}
           <div className={clsx(leadImg ? "lg:col-span-5 lg:pb-4" : "lg:col-span-8")} data-sc-in>
             <Meta project={lead} />
-            <h3 className="mt-4 font-serif text-t-xl leading-[1.08] text-balance md:text-[2.6rem]">
+            <h3 className="mt-4 font-display text-t-xl leading-[1.12] text-balance md:text-[2rem]">
               <Link href={`/work/${lead.slug}`} className="after:absolute after:inset-0 group-hover:text-accent-text">
                 {lead.title}
               </Link>
@@ -118,7 +118,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
         {rest.length ? (
           <div className="mt-24 grid gap-8 md:mt-36 lg:grid-cols-12 lg:gap-x-12">
             <div className="lg:col-span-4">
-              <h3 className="font-serif text-t-xl leading-tight lg:sticky lg:top-[calc(var(--header-h)+2rem)]">More case studies</h3>
+              <h3 className="font-display text-t-xl leading-tight lg:sticky lg:top-[calc(var(--header-h)+2rem)]">More case studies</h3>
             </div>
             <ul className="border-b border-hairline lg:col-span-8" data-sc-in data-sc-stagger="60">
               {rest.map((p) => {

@@ -92,7 +92,7 @@ export function CaseHero({ project, thin }: { project: Project; thin: boolean })
           <span aria-hidden="true"> / </span>
           {PROJECT_TYPE_LABEL[project.type]}
         </p>
-        <h1 className={clsx("sc-display mt-5 leading-[1.02]", caseTitle(project.title))}>{project.title}</h1>
+        <h1 className={clsx("sc-display mt-5 leading-[1.1]", caseTitle(project.title))}>{project.title}</h1>
         <div className="mt-10 grid gap-10 md:mt-14 lg:grid-cols-12 lg:gap-x-12">
           <p className="sc-lede max-w-measure-caption text-ink-soft lg:col-span-5">{project.summary}</p>
           <div className="lg:col-span-7 lg:col-start-6 xl:col-span-6 xl:col-start-7">
@@ -337,7 +337,7 @@ export function CaseFigures({ facts, compact = false }: { facts: KeyFact[]; comp
           {facts.map((f) => (
             <div key={f.label} className="flex min-w-0 flex-[1_1_8.5rem] flex-col-reverse justify-end border-t border-hairline-strong pb-6 pt-5 sm:flex-[1_1_12rem]">
               <dt className="sc-label mt-3">{f.label}</dt>
-              <dd className={clsx("font-serif leading-[1.05] text-balance", f.value.length > 8 ? "text-t-xl" : "text-t-2xl")}>
+              <dd className={clsx("font-display leading-[1.1] text-balance", f.value.length > 8 ? "text-t-xl" : "text-t-2xl")}>
                 <FigureValue value={f.value} />
               </dd>
             </div>

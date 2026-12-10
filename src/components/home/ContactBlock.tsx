@@ -69,12 +69,12 @@ export function ContactBlock() {
 
         <div className="mt-12 grid gap-x-[clamp(2.5rem,6vw,7rem)] gap-y-14 md:mt-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div>
-            <h3 className="font-serif text-t-xl leading-tight">Rather write or call?</h3>
+            <h3 className="font-display text-t-xl leading-tight">Rather write or call?</h3>
             <FactList items={facts} className="mt-6 max-w-[30rem]" />
           </div>
 
           <div>
-            <h3 className="font-serif text-t-xl leading-tight">Send an enquiry</h3>
+            <h3 className="font-display text-t-xl leading-tight">Send an enquiry</h3>
             <p className="mt-3 max-w-measure type-body-sm text-ink-soft">
               For a project, a proposal, a demo or a partnership, the{" "}
               <Link href={CTA.conversation.href} className="link-inline text-ink">

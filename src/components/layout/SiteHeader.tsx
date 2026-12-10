@@ -301,8 +301,8 @@ export function SiteHeader({ nav }: { nav: NavData }) {
             <MobileGroup title="What we do" href="/what-we-do" items={nav.capabilities.map((c) => ({ href: `/what-we-do/${c.slug}`, label: c.title }))} />
             <MobileGroup title="Solutions" href="/solutions" items={nav.solutions.map((s) => ({ href: `/solutions/${s.slug}`, label: s.name }))} />
             <MobileGroup title="Sectors" href="/sectors" items={nav.sectors.map((s) => ({ href: `/sectors/${s.slug}`, label: s.title }))} />
-            <Link href="/work" className="block border-b border-hairline py-4 font-serif text-t-xl">Our work</Link>
-            <Link href="/insights" className="block border-b border-hairline py-4 font-serif text-t-xl">Insights</Link>
+            <Link href="/work" className="block border-b border-hairline py-4 font-display text-t-xl">Our work</Link>
+            <Link href="/insights" className="block border-b border-hairline py-4 font-display text-t-xl">Insights</Link>
             <MobileGroup title="About" href="/about" items={ABOUT_NAV.map((a) => ({ href: a.href, label: a.label }))} />
             <Link
               href={CTA.conversation.href}
@@ -335,7 +335,7 @@ function MegaPanel({ id, open, onNavigate, children }: { id: string; open: boole
 function PanelIntro({ title, body, href, linkLabel }: { title: string; body: string; href: string; linkLabel: string }) {
   return (
     <div>
-      <p className="font-serif text-t-xl leading-tight">{title}</p>
+      <p className="font-display text-t-xl leading-tight">{title}</p>
       <p className="mt-3 text-t-sm text-ink-soft">{body}</p>
       <Link href={href} className="link-line mt-5 inline-block text-t-sm font-semibold text-accent-text">
         {linkLabel}
@@ -351,7 +351,7 @@ function MobileGroup({ title, href, items }: { title: string; href: string; item
   return (
     <div className="border-b border-hairline">
       <div className="flex items-center justify-between">
-        <Link href={href} className="flex-1 py-4 font-serif text-t-xl">
+        <Link href={href} className="flex-1 py-4 font-display text-t-xl">
           {title}
         </Link>
         <button

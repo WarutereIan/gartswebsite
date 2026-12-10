@@ -254,7 +254,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
 
       {visible.length === 0 ? (
         <div className="border-t border-hairline py-16">
-          <p className="font-serif text-t-xl">No projects match all of these filters.</p>
+          <p className="font-display text-t-xl">No projects match all of these filters.</p>
           <p className="mt-3 max-w-measure text-ink-soft">Try removing one of them, or clear the filters to see the full record.</p>
           <a
             href={clearHref}

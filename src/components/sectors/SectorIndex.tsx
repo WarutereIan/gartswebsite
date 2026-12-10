@@ -32,7 +32,7 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
               <li key={sector.slug} data-i={i} className="sector-index__row relative border-t border-hairline-strong">
                 <div className="sector-index__row-inner grid grid-cols-[minmax(0,1fr)_auto] items-start gap-x-5 py-7 sm:gap-x-8 md:py-9">
                   <div>
-                    <h3 className="font-serif text-t-2xl leading-[1.02] text-balance md:text-[clamp(2.6rem,1.6rem+2.6vw,4.1rem)]">
+                    <h3 className="font-display text-t-2xl leading-[1.1] text-balance md:text-[clamp(2rem,1.3rem+1.9vw,3rem)]">
                       <Link
                         href={`/sectors/${sector.slug}`}
                         className="rounded-sm after:absolute after:inset-0 after:content-[''] hover:text-accent-text focus-visible:text-accent-text"
@@ -77,11 +77,11 @@ export function SectorIndex({ sectors }: { sectors: Sector[] }) {
                 <dl className="absolute inset-x-0 bottom-0 grid grid-cols-2 gap-x-6 border-t border-hairline-strong bg-paper-2 px-6 pb-6 pt-4 text-ink">
                   <div>
                     <dt className="sc-label">Projects across sectors</dt>
-                    <dd className="sc-nums mt-1 font-serif text-t-2xl leading-none">{recorded.size}</dd>
+                    <dd className="sc-nums mt-1 font-display text-t-2xl leading-none">{recorded.size}</dd>
                   </div>
                   <div>
                     <dt className="sc-label">Countries</dt>
-                    <dd className="sc-nums mt-1 font-serif text-t-2xl leading-none">{countries.size}</dd>
+                    <dd className="sc-nums mt-1 font-display text-t-2xl leading-none">{countries.size}</dd>
                   </div>
                 </dl>
               </div>

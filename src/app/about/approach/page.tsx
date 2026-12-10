@@ -62,7 +62,7 @@ export default function ApproachPage() {
             <div data-sc-in>
               <blockquote className="m-0">
                 {quality.map((q) => (
-                  <p key={q} className="font-serif text-t-xl leading-[1.22] text-pretty [&+&]:mt-5">
+                  <p key={q} className="font-display text-t-xl leading-[1.22] text-pretty [&+&]:mt-5">
                     {q}
                   </p>
                 ))}

@@ -44,7 +44,7 @@ export function CapabilityGrid() {
             <Link
               href="/what-we-do"
               prefetch={false}
-              className="font-serif text-t-xl leading-tight after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text"
+              className="font-display text-t-xl leading-tight after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text"
             >
               All capabilities
               <span aria-hidden="true" className="ml-2 inline-block transition-transform duration-200 ease-out-expo group-hover:translate-x-1 motion-reduce:transition-none">
