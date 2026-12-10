@@ -26,7 +26,8 @@ const dateFmt = new Intl.DateTimeFormat("en-GB", { month: "short", year: "numeri
  * The picture is the still fieldwork photograph (the LCP image) under a muted loop cut from
  * project photographs (`HeroVideo`), darkened from the left and the foot so the type keeps its
  * contrast over any frame. The band is navy, continuous with the picture's shade, and lists the
- * four newest insights: kind and date, title, a "Read more" cue; one link each. Below lg it
+ * four newest insights: kind and date, title, a "Read more" cue; one link each, with tight
+ * padding so the band carries no dead space (client, 2026-12-10). Below lg it
  * scrolls sideways, one and a bit items per view. Both stay flush left (`data-no-centre`), like
  * the headline they sit under.
  */
@@ -75,7 +76,7 @@ export function HomeHero() {
       {insights.length ? (
         <div className="border-t border-hairline">
           <h2 className="sr-only">Latest insights</h2>
-          <ul className="hero-insights mx-auto flex max-w-site snap-x snap-mandatory [scroll-padding-inline:var(--sc-gutter)] gap-x-8 overflow-x-auto overscroll-x-contain px-gutter py-[clamp(1.75rem,3.5vw,2.75rem)] lg:grid lg:grid-cols-4 lg:gap-x-10 lg:overflow-visible">
+          <ul className="hero-insights mx-auto flex max-w-site snap-x snap-mandatory [scroll-padding-inline:var(--sc-gutter)] gap-x-8 overflow-x-auto overscroll-x-contain px-gutter py-[clamp(1.25rem,2vw,1.75rem)] lg:grid lg:grid-cols-4 lg:gap-x-10 lg:overflow-visible">
             {insights.map((ins) => (
               <li
                 key={ins.slug}
@@ -89,12 +90,12 @@ export function HomeHero() {
                     </time>
                   ) : null}
                 </p>
-                <h3 className="mt-3 font-display text-t-lg leading-snug text-balance">
+                <h3 className="mt-2 font-display text-t-lg leading-snug">
                   <Link href={`/insights/${ins.slug}`} prefetch={false} className="after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text">
                     {ins.title}
                   </Link>
                 </h3>
-                <CardCue className="mt-auto pt-4">Read more</CardCue>
+                <CardCue className="mt-auto pt-3">Read more</CardCue>
               </li>
             ))}
           </ul>

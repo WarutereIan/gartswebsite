@@ -181,12 +181,14 @@ consultancy homepage in GARTS's grounds and type, components in
    picture with an insights band at its foot): the fieldwork photograph (the LCP image,
    `priority`) under a muted 31-second loop, `public/video/garts-fieldwork.mp4` (720p H.264,
    2.6 MB, six project photographs with slow pans and crossfades). `HeroVideo` attaches the file
-   only after hydration, never under reduced motion or Save-Data, pauses it off screen and gives
-   it a pause control. A navy shade from the left and the foot keeps the type at 5.6:1 or more
+   only after hydration, never under reduced motion or Save-Data, and pauses it off screen;
+   it has no control (client: it should run like an animated image; an animated GIF of the same
+   loop weighed 94 MB at 960px against 2.6 MB for the video, so it stays a video). A navy shade from the left and the foot keeps the type at 5.6:1 or more
    over every frame (measured at 390 and 1440). Over it, flush left: the practice-area eyebrow,
    the only h1 "Turning knowledge into action.", the lede, See our work (accent) and Start a
-   conversation. Along the foot, the insights band: the four newest insights (kind, month,
-   title, "Read more"), four columns from lg, a sideways scroll below. To swap in real footage,
+   conversation. Along the foot, the insights band, tightly padded: the four newest insights
+   (kind, month, title, "Read more"), four columns from lg, a sideways scroll
+   below. To swap in real footage,
    replace the file (16:9, muted, about 30 seconds, under 3 MB) and keep the photograph as its
    first frame.
 2. `StatsBand` (brand): five figures, two per row below lg. Projects, countries,
