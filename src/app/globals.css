@@ -192,7 +192,11 @@
   font-synthesis: none;
   font-size: 1.4rem;
   line-height: var(--tw-leading, 1.12);
-  text-wrap: balance;
+  /* Justified like the card text beneath it (client, 2026-12-10). Plain wrapping, not balance:
+     balanced lines are short by design and justifying them would stretch every gap. */
+  text-align: justify;
+  hyphens: auto;
+  text-wrap: wrap;
   @media (width >= 48rem) { font-size: 1.75rem; }
 }
 /* The title of a featured card (a solution, a case study beside the lead). */
@@ -202,7 +206,9 @@
   font-synthesis: none;
   font-size: var(--sc-t-xl);
   line-height: var(--tw-leading, 1.1);
-  text-wrap: balance;
+  text-align: justify;
+  hyphens: auto;
+  text-wrap: wrap;
 }
 
 @layer components {
