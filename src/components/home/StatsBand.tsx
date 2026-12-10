@@ -23,7 +23,7 @@ export function StatsBand() {
       <div className="mx-auto max-w-site px-gutter py-[clamp(2.75rem,5vw,4rem)]">
         <dl className="home-stats__grid grid grid-cols-2 gap-x-6 gap-y-9 lg:grid-cols-5">
           {figures.map((f) => (
-            <div key={f.label} className="flex flex-col-reverse items-center text-center">
+            <div key={f.label} className="flex flex-col-reverse items-center justify-end text-center">
               <dt className="mt-2 max-w-[18ch] text-t-sm font-semibold leading-snug">{f.label}</dt>
               <dd className="sc-nums font-display text-[clamp(2.4rem,1.8rem+2vw,3.5rem)] leading-none">{f.value}</dd>
             </div>
