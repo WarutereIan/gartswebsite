@@ -130,11 +130,15 @@ cuts, never gradients.
   `titleSize()` (`components/ui/titleSize.ts`): the largest step that wraps to two
   lines at 1024, 1280 and 1440 and three on a phone, in the hero's real width.
   Body 45 to 75 characters a line; `p`, `li`, `dd` and `figcaption` wrap `pretty`.
-- Alignment (client, 2026-12-10): body paragraphs (and long-form prose list items) are
-  justified with `hyphens: auto`, in the base layer of `globals.css`. Not justified: headings,
-  ledes and other text at `text-t-lg` or larger, labels, fact lists (`dd`), captions, balanced
-  text and anything inside a centred container. Justified text drops `text-wrap: pretty`,
-  which would otherwise widen word gaps.
+- Alignment (client, 2026-12-10): body text is justified only where it measures well.
+  `lib/justify.ts` (run by `AdaptiveJustify` in the root layout) predicts, from the ragged
+  layout, the word gaps justification would give each line, and marks a group of blocks (same
+  element and class in one section) `data-justify` when at least 92% of its lines keep gaps
+  within 2x a normal space and none passes 2.6x. Measured over 23 pages at 390/768/1024/1440,
+  body text needs about 60 characters a line for that; card titles and display text open gaps
+  of 3-8x and are never justified. Body-size text is hyphenated either way; justified blocks
+  wrap plainly (Chrome's `pretty` wrapping breaks justified lines differently). Without JS,
+  everything stays flush left.
 
 ### Space, radius, depth
 4px-based scale (`--sc-1 … --sc-11`), fluid section padding (`py-section`,

@@ -148,17 +148,18 @@
    nowrap utility still wins). Progressive: browsers without it keep the default wrap. */
 @layer base {
   :where(p, li, dd, figcaption) { text-wrap: pretty; }
-  /* Body paragraphs are justified, with hyphenation so narrow columns don't open wide gaps
-     between words. Scope: paragraphs and the list items of long-form prose, at body size. Left
-     alone: headings, ledes and other large text (few words a line, so gaps would show), fact
-     lists (dd), captions, centred or right-aligned containers, and balanced text. The last line
-     of a block stays flush left, so one-line labels and meta lines are unaffected. text-wrap:
-     pretty is switched off here: it shortens earlier lines to save the last, which justification
-     then turns into gaps. */
-  :where(p, blockquote, .prose-garts li) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap; }
-  :where(p, blockquote, .prose-garts li):where(.text-balance, .sc-label, .sc-lede, .type-lead, .sc-display, .font-display, [class*="text-t-lg"], [class*="text-t-xl"], [class*="text-t-2xl"], [class*="text-t-3xl"], [class*="text-t-4xl"]),
-  :where(.text-center, .text-right) :where(p, blockquote, li) { text-align: inherit; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
+  /* Justification is decided by measurement, not by role: `lib/justify.ts` marks a group of
+     body-text blocks `data-justify` only where every line keeps its word gaps within about twice
+     a normal space. Body-size text is hyphenated whether or not it ends up justified, so the
+     layout it is measured in is the layout it keeps. Headings, ledes and other large text,
+     labels and balanced text are never hyphenated or justified. */
+  :where(p, li, dd, blockquote, figcaption) { hyphens: auto; -webkit-hyphens: auto; }
+  :where(p, li, dd, blockquote, figcaption):where(.text-balance, .sc-label, .sc-lede, .type-lead, .sc-display, .font-display, [class*="text-t-lg"], [class*="text-t-xl"], [class*="text-t-2xl"], [class*="text-t-3xl"], [class*="text-t-4xl"]) { hyphens: manual; -webkit-hyphens: manual; }
 }
+/* Outside the layers so it outranks wrap utilities (text-pretty): justified text wraps plainly,
+   because Chrome's pretty wrapping breaks justified lines differently from the measured ones. */
+[data-justify] { text-align: justify; text-wrap: wrap; }
+[data-justify-measure] { text-wrap: wrap; }
 
 /* Type roles ---------------------------------------------------------------
    Repeated roles below the display headings, set once on the --sc-t-* ramp so retuning the ramp
