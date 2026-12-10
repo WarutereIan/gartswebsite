@@ -284,7 +284,7 @@ export function EnquiryForm({
                 "hover:bg-surface/70",
                 "has-checked:border-transparent has-checked:bg-surface has-checked:shadow-e1",
                 // Non-colour cue for the chosen route: an inset bar on the card's leading edge.
-                "before:pointer-events-none before:absolute before:inset-y-4 before:left-0 before:w-[3px] before:rounded-full before:bg-forest before:opacity-0 before:content-[''] has-checked:before:opacity-100",
+                "before:pointer-events-none before:absolute before:inset-y-4 before:left-0 before:w-[3px] before:rounded-full before:bg-brand before:opacity-0 before:content-[''] has-checked:before:opacity-100",
                 "has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent-text",
               )}
             >
@@ -299,7 +299,7 @@ export function EnquiryForm({
               <span
                 className={clsx(
                   "grid size-11 shrink-0 place-items-center rounded-sm border border-ink/30 text-ink-soft",
-                  "group-has-checked:border-forest group-has-checked:bg-accent group-has-checked:text-accent-ink",
+                  "group-has-checked:border-brand group-has-checked:bg-accent group-has-checked:text-accent-ink",
                 )}
               >
                 <RouteKey intent={r.value} uid={`${uid}-${r.value}`} />
@@ -445,7 +445,7 @@ export function EnquiryForm({
               onChange={(e) => update("consent", e.target.checked)}
               aria-invalid={errors.consent ? true : undefined}
               aria-describedby={describedBy("consent")}
-              className="mt-0.5 size-6 shrink-0 cursor-pointer rounded-sm accent-forest"
+              className="mt-0.5 size-6 shrink-0 cursor-pointer rounded-sm accent-brand"
             />
             <label htmlFor="enq-consent" className="max-w-measure cursor-pointer type-body-sm leading-snug">
               GARTS Africa may use these details to reply to my enquiry. Read the{" "}
@@ -506,7 +506,7 @@ export function EnquiryForm({
         <button
           type="submit"
           disabled={pending}
-          className="pressable inline-flex min-h-12 items-center justify-center gap-3 max-w-full text-center sm:whitespace-nowrap rounded-sm bg-forest px-7 font-semibold text-paper hover:bg-forest-2 disabled:cursor-progress disabled:opacity-80"
+          className="pressable inline-flex min-h-12 items-center justify-center gap-3 max-w-full text-center sm:whitespace-nowrap rounded-sm bg-brand px-7 font-semibold text-paper hover:bg-brand-2 disabled:cursor-progress disabled:opacity-80"
         >
           {pending ? (
             <>

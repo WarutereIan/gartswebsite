@@ -12,7 +12,7 @@ export const HERO_FILE = "2025_09_LKM-MTE-61";
 const PRACTICE_AREAS = ["Research", "Data", "GIS", "Digital systems", "Energy"];
 
 /**
- * Hero on the midnight ground: eyebrow, the positioning line as the h1, the
+ * Hero on the navy ground: eyebrow, the positioning line as the h1, the
  * cover lede, two actions and where GARTS is based. The right half is the
  * survey lens over a real fieldwork photograph (the page's LCP image).
  */
@@ -24,7 +24,7 @@ export function HomeHero() {
   const city = org.contact.city ?? org.contact.office?.split(",").map((s) => s.trim())[1] ?? "Nairobi";
 
   return (
-    <section id="cover" aria-labelledby="cover-title" className="ground-midnight relative isolate overflow-clip" data-sc-act="flow">
+    <section id="cover" aria-labelledby="cover-title" className="ground-navy relative isolate overflow-clip" data-sc-act="flow">
       {/* Far plane: faint contour field behind the type. */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10" data-sc-parallax="-1.4">
         <ContourField seed={21} peaks={3} rings={10} className="absolute -left-[8%] top-[4%] h-[96%] w-[72%] text-[color:var(--data)] opacity-[0.14]" />

@@ -55,15 +55,15 @@ html:not(.js) .atlas-lens__live { display: none; }
 }
 
 /* ---------------------------------------------------------- figures band -- */
-/* The one accent ground: amber with forest ink (about 8:1). Roles are restated
+/* The one accent ground: the globe's azure with navy ink (5.7:1). Roles are restated
    so shared utilities (hairlines, focus ring) read correctly on it. */
 .home-stats {
-  --sc-canvas: var(--g-amber);
-  --sc-ink: var(--g-forest-ink);
-  --sc-ink-soft: var(--g-forest-ink);
-  --accent-text: var(--g-forest-ink);
-  --sc-hairline: color-mix(in oklab, var(--g-forest-ink) 18%, transparent);
-  --sc-hairline-strong: color-mix(in oklab, var(--g-forest-ink) 30%, transparent);
+  --sc-canvas: var(--g-azure);
+  --sc-ink: var(--g-navy);
+  --sc-ink-soft: var(--g-navy);
+  --accent-text: var(--g-navy);
+  --sc-hairline: color-mix(in oklab, var(--g-navy) 18%, transparent);
+  --sc-hairline-strong: color-mix(in oklab, var(--g-navy) 30%, transparent);
   background: var(--sc-canvas);
   color: var(--sc-ink);
 }

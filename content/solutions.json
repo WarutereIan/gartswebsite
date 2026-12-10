@@ -126,8 +126,8 @@
       "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
     ],
     "identity": {
-      "hue": "#8ee0a8",
-      "ground": "forest"
+      "hue": "#9fd2f8",
+      "ground": "brand"
     }
   },
   {
@@ -214,8 +214,8 @@
       "https://gartsafrica.com/projects/development-of-data-and-information-me-system-dimes/"
     ],
     "identity": {
-      "hue": "#86e3b4",
-      "ground": "midnight"
+      "hue": "#4fc3e8",
+      "ground": "navy"
     }
   },
   {
@@ -335,8 +335,8 @@
       "https://gartsafrica.com/projects/dimes-bi-intelligence-and-analytics-dashboard/"
     ],
     "identity": {
-      "hue": "#6fd0f0",
-      "ground": "midnight"
+      "hue": "#2a9df0",
+      "ground": "navy"
     }
   },
   {
@@ -460,7 +460,7 @@
       "https://gartsafrica.com/projects/jirani-a-digital-marketplace-for-msmes-in-africa/"
     ],
     "identity": {
-      "hue": "#b3440a",
+      "hue": "#0b6e9e",
       "ground": "paper"
     }
   },
@@ -576,8 +576,8 @@
       "https://gartsafrica.com/projects/ofsp-hub-a-marketplace-for-ofsp-value-chain-actors-in-kenya/"
     ],
     "identity": {
-      "hue": "#ff9b54",
-      "ground": "forest"
+      "hue": "#bfe6f2",
+      "ground": "brand"
     }
   },
   {
@@ -641,8 +641,8 @@
       "https://gartsafrica.com/"
     ],
     "identity": {
-      "hue": "#ff8a70",
-      "ground": "midnight"
+      "hue": "#8fa8ee",
+      "ground": "navy"
     }
   },
   {
@@ -718,7 +718,7 @@
       "https://gartsafrica.com/solutions/idmis/"
     ],
     "identity": {
-      "hue": "#0b6670",
+      "hue": "#0a5a7a",
       "ground": "paper"
     }
   },
@@ -824,8 +824,8 @@
       "https://gartsafrica.com/"
     ],
     "identity": {
-      "hue": "#62b6f0",
-      "ground": "midnight"
+      "hue": "#3ec0c8",
+      "ground": "navy"
     }
   },
   {
@@ -896,7 +896,7 @@
       "https://gartsafrica.com/"
     ],
     "identity": {
-      "hue": "#9a3626",
+      "hue": "#2c4f9e",
       "ground": "paper"
     }
   }

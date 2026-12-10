@@ -57,7 +57,7 @@ export function EmbedFrame({ url, title, noun, poster }: { url: string; title: s
             onClick={() => setActive(true)}
             className="absolute inset-0 hidden items-end justify-center pb-6 pointer-coarse:flex [html:not(.js)_&]:hidden"
           >
-            <span className="inline-flex min-h-11 items-center rounded-sm bg-midnight px-5 text-t-sm font-semibold text-paper shadow-e2">
+            <span className="inline-flex min-h-11 items-center rounded-sm bg-navy px-5 text-t-sm font-semibold text-paper shadow-e2">
               Tap to use the {noun}
             </span>
           </button>

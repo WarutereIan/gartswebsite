@@ -24,7 +24,7 @@ export function PageHero({
   crumbs?: { name: string; path: string }[];
   actions?: React.ReactNode;
   aside?: React.ReactNode;
-  ground?: "paper" | "sunken" | "forest" | "midnight";
+  ground?: "paper" | "sunken" | "brand" | "navy";
   seed?: number;
   eyebrow?: React.ReactNode;
   /** "compact" steps the headline down a size for long titles. */

@@ -237,7 +237,7 @@ export function DimesSuite({ current }: { current: Solution }) {
 
 export function ProductAvailability({ solution }: { solution: Solution }) {
   const { ground } = identityOf(solution);
-  const dark = ground === "paper" ? "forest" : ground;
+  const dark = ground === "paper" ? "brand" : ground;
   const { primary, secondary } = productActions(solution);
   const lede =
     primary.kind === "visit"

@@ -12,8 +12,8 @@ import { join } from "node:path";
 const CSS_TOKEN: Record<string, string> = {
   paper: "g-paper",
   sunken: "g-paper-2",
-  forest: "g-forest",
-  midnight: "g-midnight",
+  brand: "g-brand",
+  navy: "g-navy",
   ink: "g-ink",
 };
 

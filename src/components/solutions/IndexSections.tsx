@@ -39,8 +39,8 @@ export function SolutionsHero() {
           <ContourField seed={23} className="absolute -left-[8%] top-0 h-[85%] w-[70%] text-[color:var(--data)] opacity-[0.12]" />
         </div>
       </div>
-      {/* The forest ground of the DIMES chapter starts here, under the screens. */}
-      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(5rem,11vw,10rem)] bg-forest" aria-hidden="true" />
+      {/* The brand ground of the DIMES chapter starts here, under the screens. */}
+      <div className="absolute inset-x-0 bottom-0 -z-10 h-[clamp(5rem,11vw,10rem)] bg-brand" aria-hidden="true" />
 
       <div className={wrap}>
         <Breadcrumbs items={[{ name: "Solutions", path: "/solutions" }]} />
@@ -140,7 +140,7 @@ function FamilyHead({ id, title, intro }: { id: FamilyId; title: string; intro: 
   );
 }
 
-/* the DIMES suite (forest) -------------------------------------------------- */
+/* the DIMES suite (brand) -------------------------------------------------- */
 
 export function DimesFamily() {
   const idms = must("dimes-idms");
@@ -150,7 +150,7 @@ export function DimesFamily() {
   const phone = productScreens(collect).find((i) => i.kind === "mobile");
   const biImg = productScreens(bi)[0];
   return (
-    <section id="dimes" className="ground-forest relative isolate scroll-mt-[var(--header-h)]" aria-labelledby="dimes-title">
+    <section id="dimes" className="ground-brand relative isolate scroll-mt-[var(--header-h)]" aria-labelledby="dimes-title">
       <div className={clsx(wrap, "pb-section pt-[clamp(4rem,8vw,7rem)]")}>
         <FamilyHead
           id="dimes"
@@ -160,17 +160,17 @@ export function DimesFamily() {
 
         <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-10 lg:grid-cols-12 lg:items-end">
           {idmsImg ? <ScreenLink s={idms} image={idmsImg} sizes="(min-width: 1024px) 60vw, 100vw" className="lg:col-span-8" /> : null}
-          <Entry s={idms} ground="forest" body className="lg:col-span-4" />
+          <Entry s={idms} ground="brand" body className="lg:col-span-4" />
         </div>
 
         <div className="mt-[clamp(4.5rem,9vw,8rem)] grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] items-end gap-6 sm:gap-8 lg:col-span-5">
             {phone ? <ScreenLink s={collect} image={phone} sizes="(min-width: 1024px) 14vw, 38vw" className="max-w-[13rem]" /> : null}
-            <Entry s={collect} ground="forest" size="md" />
+            <Entry s={collect} ground="brand" size="md" />
           </div>
           <div className="lg:col-span-6 lg:col-start-7 lg:mt-24">
             {biImg ? <ScreenLink s={bi} image={biImg} sizes="(min-width: 1024px) 46vw, 100vw" /> : null}
-            <Entry s={bi} ground="forest" className="mt-8" />
+            <Entry s={bi} ground="brand" className="mt-8" />
           </div>
         </div>
       </div>
@@ -245,7 +245,7 @@ export function OperationsFamily() {
   );
 }
 
-/* spatial data and learning (midnight) -------------------------------------- */
+/* spatial data and learning (navy) -------------------------------------- */
 
 export function SpatialFamily() {
   const geo = must("geoportal");
@@ -256,7 +256,7 @@ export function SpatialFamily() {
   const small = rest.filter((m) => m.width / m.height > 1.3).slice(0, 2);
   const laptop = resolveImage(elms.images[0]);
   return (
-    <section id="spatial-learning" className="ground-midnight relative isolate overflow-hidden scroll-mt-[var(--header-h)]" aria-labelledby="spatial-learning-title">
+    <section id="spatial-learning" className="ground-navy relative isolate overflow-hidden scroll-mt-[var(--header-h)]" aria-labelledby="spatial-learning-title">
       <ContourField seed={41} className="absolute -right-[10%] top-0 -z-10 h-[60%] w-[70%] text-[color:var(--data)] opacity-[0.12]" />
       <div className={clsx(wrap, "py-section")}>
         <FamilyHead
@@ -267,7 +267,7 @@ export function SpatialFamily() {
         <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-6 lg:grid-cols-12">
           <div className="lg:col-span-7">
             {big ? <ScreenLink s={geo} image={big} sizes="(min-width: 1024px) 58vw, 100vw" /> : null}
-            <Entry s={geo} ground="midnight" body className="mt-10 max-w-[40rem]" />
+            <Entry s={geo} ground="navy" body className="mt-10 max-w-[40rem]" />
           </div>
           <div className="grid content-start gap-6 sm:max-lg:grid-cols-2 lg:col-span-5">
             {small.map((m) => (
@@ -277,7 +277,7 @@ export function SpatialFamily() {
         </div>
 
         <div className="mt-[clamp(4.5rem,9vw,8rem)] grid gap-10 border-t border-hairline pt-[clamp(3rem,6vw,5rem)] lg:grid-cols-12 lg:items-center">
-          <Entry s={elms} ground="midnight" body className="lg:col-span-5" />
+          <Entry s={elms} ground="navy" body className="lg:col-span-5" />
           {laptop ? (
             <figure className="lg:col-span-6 lg:col-start-7">
               <PhotoFrame image={laptop} sizes="(min-width: 1024px) 46vw, 100vw" ratio={16 / 9} />

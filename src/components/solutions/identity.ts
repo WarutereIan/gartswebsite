@@ -26,17 +26,17 @@ export function familySolutions(id: FamilyId): Solution[] {
 
 /* colour -------------------------------------------------------------------- */
 
-export type Ground = "forest" | "midnight" | "paper";
+export type Ground = "brand" | "navy" | "paper";
 
-/** Ground canvases for the contrast maths. Must equal --g-paper, --g-paper-2, --g-forest and --g-midnight in globals.css (checked by groundCheck.ts). */
+/** Ground canvases for the contrast maths. Must equal --g-paper, --g-paper-2, --g-brand and --g-navy in globals.css (checked by groundCheck.ts). */
 export const GROUND_HEX: Record<Ground | "sunken", string> = {
-  forest: "#123628",
-  midnight: "#0d1c2e",
-  paper: "#f5f3ec",
-  sunken: "#ebe8dd",
+  brand: "#085196",
+  navy: "#0a1e36",
+  paper: "#f5f7fa",
+  sunken: "#e8edf3",
 };
 
-const INK = "#13201a";
+const INK = "#0f1722";
 
 // Fails dev and `next build` if these copies drift from the palette in globals.css.
 assertGroundHexMatchesCss({ ...GROUND_HEX, ink: INK });
@@ -85,7 +85,7 @@ export function hueOn(hue: string, ground: keyof typeof GROUND_HEX, min = 4.6) {
 }
 
 export function identityOf(s: Solution): { hue: string; ground: Ground } {
-  return s.identity ?? { hue: "#f0a530", ground: "forest" };
+  return s.identity ?? { hue: "#2a9df0", ground: "brand" };
 }
 
 /** Inline CSS variables for a section: --hue tuned to that section's ground. */

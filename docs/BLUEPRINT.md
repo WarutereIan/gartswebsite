@@ -61,28 +61,36 @@ record something, the field is empty and the page omits it gracefully.
 ## 3. Design system
 
 ### Grounds and colour
+Every colour comes from the GARTS logo (changed 2026-12-10 at the client's request): the
+lettering's blue, the globe's bright azure highlight, and the tagline's near-black, on a cool
+white tinted toward the logo blue.
+
 | Token | Value | Role |
 |---|---|---|
-| paper | `#f5f3ec` | default canvas (warm white) |
-| paper-2 | `#ebe8dd` | sunken paper ground |
-| forest | `#123628` | primary; dark chapter ground; primary buttons on paper |
-| midnight | `#0d1c2e` | secondary; dark chapter ground; footer |
-| amber | `#f0a530` | the one accent: fills, focus ring, selection, on dark grounds as text |
-| amber-deep | `#9a5a00` | accent text on paper (AA) |
-| GARTS blue | `#085196` / `#5aa2e6` on dark | data colour only: maps, charts, contour line work |
-| ink | `#13201a` | text on paper |
-| status-error | `#a3261b` / `#ff9b8c` on dark | form errors only (`--status-error`, set per ground) |
+| paper | `#f5f7fa` | default canvas (cool white) |
+| paper-2 | `#e8edf3` | sunken paper ground |
+| brand | `#085196` | the logo blue: primary dark ground; primary buttons on paper |
+| navy | `#0a1e36` | deep navy of the logo hue: secondary dark ground; hero, approach, footer |
+| azure | `#2a9df0` | the globe highlight, the one accent: fills, the figures band, buttons on navy |
+| azure-light / azure-pale | `#8fcbf6` / `#b9def9` | accent text on navy / on brand |
+| GARTS blue | `#085196` / `#5aa2e6` on navy | accent text on paper (7.4:1) and the data colour: maps, charts, contour line work |
+| ink | `#0f1722` | text on paper |
+| status-error | `#a3261b` / `#ff9b8c` on navy / `#ffd0c8` on brand | form errors only (`--status-error`, set per ground) |
 
-Grounds are classes: `.ground-paper`, `.ground-sunken`, `.ground-forest`,
-`.ground-midnight`. Each restates `color`. Changes between grounds are hard
+Product hues (`content/solutions.json` → `identity.hue`) stay inside the logo's blue family
+(190-225°: cyan, teal, azure, periwinkle, indigo); `hueOn()` nudges each one's lightness until it
+clears 4.6:1 on its ground.
+
+Grounds are classes: `.ground-paper`, `.ground-sunken`, `.ground-brand`,
+`.ground-navy`. Each restates `color`. Changes between grounds are hard
 cuts, never gradients.
 
 - **Light-only.** The dark chapters are grounds, not a theme, so the site
   declares `color-scheme: only light` (viewport export in `layout.tsx` and
   `:root` in `globals.css`) to opt out of browser force-dark modes.
 - **Focus and accent text use `--accent-text`**, the ground-relative tone
-  (deep amber on paper and sunken, amber on forest and midnight). Never use
-  `outline-accent` / `ring-accent` for an indicator: amber is about 1.9:1 on paper.
+  (logo blue on paper and sunken, pale azure on brand and navy). Never use
+  `outline-accent` / `ring-accent` for an indicator: azure is about 2.7:1 on paper.
 - **State is never colour alone.** Inline links in running text keep a
   resting underline (`.link-inline`; `.link-line` is for standalone links);
   the current header section is underlined; the chosen contact route has an
@@ -145,11 +153,11 @@ Three elevations `shadow-e1/e2/e3`, canvas-tinted.
 **Homepage** (`/`, replaced the field atlas on 2026-12-05): a conventional
 consultancy homepage in GARTS's grounds and type, components in
 `src/components/home/`. In order:
-1. `HomeHero` (`#cover`, midnight): eyebrow of the five practice areas, the
+1. `HomeHero` (`#cover`, navy): eyebrow of the five practice areas, the
    only h1 "Turning knowledge into action.", the lede, See our work (accent)
    and Start a conversation, the location line, and the survey lens photograph
    (the LCP image, `fetchPriority="high"`).
-2. `StatsBand` (amber): five figures, two per row below lg. Projects, countries,
+2. `StatsBand` (azure): five figures, two per row below lg. Projects, countries,
    sectors and digital solutions are counted from the content files; clients is
    the published `organisation.stats` figure, and the band says so.
 3. `WhoWeAreIntro` (`#who-we-are`): tagline as h2, the About lede and one
@@ -160,10 +168,10 @@ consultancy homepage in GARTS's grounds and type, components in
    with sector and capability pills, then See all N projects.
 6. `SectorGrid` (`#sectors`, sunken): six sector cards with photograph,
    summary and "Explore N projects".
-7. `PlatformsSection` (`#solutions`, forest): six `SolutionCard`s, products
+7. `PlatformsSection` (`#solutions`, brand): six `SolutionCard`s, products
    with real screenshots first, See all platforms and Request a demo.
    Placed after work and sectors (client request, 2026-12-10).
-8. `HowWeWork` (`#approach`, midnight): the five approach stages, then Why
+8. `HowWeWork` (`#approach`, navy): the five approach stages, then Why
    organisations choose GARTS (four reasons written from facts on the site).
 9. `InsightsRow` (`#insights`): the three most recent insights.
 10. `ClientWall` (`#clients`, with role captions).

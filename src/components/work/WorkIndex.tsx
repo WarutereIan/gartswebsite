@@ -197,7 +197,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
               {/* Only needed without JS: with JS a choice applies as soon as it is made. */}
               <button
                 type="submit"
-                className="pressable min-h-11 rounded-sm bg-forest px-5 text-t-sm font-semibold text-paper hover:bg-forest-2 [html.js_&]:hidden"
+                className="pressable min-h-11 rounded-sm bg-brand px-5 text-t-sm font-semibold text-paper hover:bg-brand-2 [html.js_&]:hidden"
               >
                 Apply filters
               </button>
@@ -243,7 +243,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
               className={clsx(
                 "pressable inline-flex min-h-11 min-w-20 items-center justify-center rounded-[3px] px-4 text-t-sm font-semibold",
                 SCROLL_CLEAR,
-                view === v ? "bg-forest text-paper" : "text-ink-soft hover:text-ink",
+                view === v ? "bg-brand text-paper" : "text-ink-soft hover:text-ink",
               )}
             >
               {v === "list" ? "List" : "Table"}
@@ -262,7 +262,7 @@ export function WorkIndex({ items, facets, initialSearch = "" }: { items: WorkIt
               e.preventDefault();
               clearFilters();
             }}
-            className="pressable mt-6 inline-flex min-h-11 items-center rounded-sm bg-forest px-5 text-t-sm font-semibold text-paper hover:bg-forest-2"
+            className="pressable mt-6 inline-flex min-h-11 items-center rounded-sm bg-brand px-5 text-t-sm font-semibold text-paper hover:bg-brand-2"
           >
             Clear filters
           </a>

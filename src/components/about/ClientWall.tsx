@@ -22,7 +22,7 @@ function Plate({ logo }: { logo: ClientLogo }) {
     >
       {img}
       <span className="sr-only">: {logo.project.title}</span>
-      <span aria-hidden="true" className="absolute right-2 top-1 text-t-sm text-amber-deep">
+      <span aria-hidden="true" className="absolute right-2 top-1 text-t-sm text-accent-text">
         &#8599;
       </span>
     </Link>

@@ -9,11 +9,11 @@
 /* =============================================================================
    GARTS Africa design system
    -----------------------------------------------------------------------------
-   Direction: Editorial Intelligence (A) + Spatial Intelligence (B), with warmth
-   from African Innovation (C). Paper ground, forest and midnight grounds for
-   contrast chapters, one amber accent per ground. GARTS blue (from the globe
-   mark) is kept as the data colour for maps and charts so the brand stays
-   recognisable.
+   Direction: Editorial Intelligence (A) + Spatial Intelligence (B). Every
+   colour comes from the GARTS logo: the lettering's blue (#085196) for the
+   brand ground, accent text and data; a deep navy of the same hue for the
+   second dark ground; the globe's bright azure as the one accent; the
+   tagline's near-black for text, on a cool white paper.
 
    Two families: Source Serif 4 for headings and ledes, Libre Franklin (the
    gothic of the logo's tagline) for everything else, labels included.
@@ -21,30 +21,31 @@
 
 :root {
   /* palette ------------------------------------------------------------- */
-  --g-paper: #f5f3ec;        /* warm white canvas */
-  --g-paper-2: #ebe8dd;      /* sunken paper */
-  --g-forest: #123628;       /* primary */
-  --g-forest-2: #1b4a37;
-  --g-forest-ink: #0c241b;
-  --g-midnight: #0d1c2e;     /* secondary */
-  --g-midnight-2: #15283f;
-  --g-amber: #f0a530;        /* the one accent */
-  --g-amber-deep: #9a5a00;   /* accent stop for text on paper (AA) */
-  --g-blue: #085196;         /* GARTS globe blue: data colour */
+  --g-paper: #f5f7fa;        /* cool white canvas, tinted toward the logo blue */
+  --g-paper-2: #e8edf3;      /* sunken paper */
+  --g-brand: #085196;        /* the logo lettering's blue: primary ground and fills */
+  --g-brand-2: #0b5da8;      /* raised surface and hover on the brand ground */
+  --g-brand-ink: #062c52;    /* deep blue for text on light accent fills */
+  --g-navy: #0a1e36;         /* deep navy of the same hue: secondary dark ground */
+  --g-navy-2: #112a48;
+  --g-azure: #2a9df0;        /* the globe's bright highlight: the one accent */
+  --g-azure-light: #8fcbf6;  /* accent text on navy */
+  --g-azure-pale: #b9def9;   /* accent text and fills on the brand ground */
+  --g-blue: #085196;         /* logo blue: accent text on paper (7.4:1) and data colour */
   --g-blue-bright: #5aa2e6;  /* data colour on dark grounds */
-  --g-ink: #13201a;          /* near-black, forest tinted */
-  --g-ink-soft: #4b5750;
+  --g-ink: #0f1722;          /* the tagline's near-black, blue tinted */
+  --g-ink-soft: #4a5563;
   --g-error: #a3261b;         /* status: error text, borders and marks on light grounds */
-  --g-error-light: #ff9b8c;   /* status: error on forest and midnight */
+  --g-error-light: #ff9b8c;   /* status: error on navy (the brand ground uses a paler #ffd0c8) */
 
   /* scrollcraft roles (paper ground by default) -------------------------- */
   --sc-canvas: var(--g-paper);
-  --sc-surface: #fbfaf6;
+  --sc-surface: #fbfcfd;
   --sc-ink: var(--g-ink);
   --sc-ink-soft: var(--g-ink-soft);
-  --sc-accent: var(--g-amber);
-  --sc-accent-ink: var(--g-forest-ink);
-  --sc-shadow-color: 150 30% 12%;
+  --sc-accent: var(--g-azure);
+  --sc-accent-ink: var(--g-brand-ink);
+  --sc-shadow-color: 212 40% 12%;
 
   /* Source Serif 4 (headings, ledes) over Libre Franklin (text). Labels, which the vendored kit
      sets in a mono, use Libre Franklin too, so the site carries only the two faces. */
@@ -90,12 +91,11 @@
 @theme inline {
   --color-paper: var(--g-paper);
   --color-paper-2: var(--g-paper-2);
-  --color-forest: var(--g-forest);
-  --color-forest-2: var(--g-forest-2);
-  --color-midnight: var(--g-midnight);
-  --color-midnight-2: var(--g-midnight-2);
-  --color-amber: var(--g-amber);
-  --color-amber-deep: var(--g-amber-deep);
+  --color-brand: var(--g-brand);
+  --color-brand-2: var(--g-brand-2);
+  --color-navy: var(--g-navy);
+  --color-navy-2: var(--g-navy-2);
+  --color-azure: var(--g-azure);
   --color-garts-blue: var(--g-blue);
   --color-ink: var(--sc-ink);
   --color-ink-soft: var(--sc-ink-soft);
@@ -194,15 +194,15 @@
 @layer components {
 /* Ground families. Restate `color` with the token (taste.md: inherited colour
    is computed on body, so redefining the token alone does not re-ink text). */
-.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfaf6; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber-deep); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #46524b; --accent-text: #915400; --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-forest { --sc-canvas: var(--g-forest); --sc-surface: var(--g-forest-2); --sc-ink: #f1efe6; --sc-ink-soft: #b9c7bc; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-forest-ink); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 150 45% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-midnight { --sc-canvas: var(--g-midnight); --sc-surface: var(--g-midnight-2); --sc-ink: #eef1f4; --sc-ink-soft: #a9b6c4; --sc-accent: var(--g-amber); --sc-accent-ink: var(--g-midnight); --accent-text: var(--g-amber); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 215 50% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfcfd; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-azure); --sc-accent-ink: var(--g-navy); --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #465160; --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-brand { --sc-canvas: var(--g-brand); --sc-surface: var(--g-brand-2); --sc-ink: #eef4fb; --sc-ink-soft: #c9dcef; --sc-accent: var(--g-azure-pale); --sc-accent-ink: var(--g-brand-ink); --accent-text: var(--g-azure-pale); --data: var(--g-azure-pale); --status-error: #ffd0c8; --sc-shadow-color: 212 80% 8%; background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-navy { --sc-canvas: var(--g-navy); --sc-surface: var(--g-navy-2); --sc-ink: #edf2f7; --sc-ink-soft: #a6b5c6; --sc-accent: var(--g-azure); --sc-accent-ink: var(--g-navy); --accent-text: var(--g-azure-light); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 212 60% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
 
-:root { --accent-text: var(--g-amber-deep); --data: var(--g-blue); --status-error: var(--g-error); }
+:root { --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); }
   /* Hairlines are mixed from the ground's own ink, so restate them wherever a ground changes --sc-ink. */
   :is(.ground-paper, .ground-sunken) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 12%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 22%, transparent); }
-  :is(.ground-forest, .ground-midnight) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 14%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 26%, transparent); }
+  :is(.ground-brand, .ground-navy) { --sc-hairline: color-mix(in oklab, var(--sc-ink) 14%, transparent); --sc-hairline-strong: color-mix(in oklab, var(--sc-ink) 26%, transparent); }
 
 /* Base ----------------------------------------------------------------- */
 html { scroll-padding-top: calc(var(--header-h) + 1rem); }
@@ -231,8 +231,8 @@ html:not(.js) [data-sc-cue] { opacity: 1; }
 .sc-label { font-weight: 600; }
 
 /* Light text on dark grounds needs compensation (taste.md). */
-:is(.ground-forest, .ground-midnight) { letter-spacing: 0.002em; }
-:is(.ground-forest, .ground-midnight) .sc-body { line-height: 1.68; }
+:is(.ground-brand, .ground-navy) { letter-spacing: 0.002em; }
+:is(.ground-brand, .ground-navy) .sc-body { line-height: 1.68; }
 
 /* Prose for long-form pages (case studies, insights). */
 .prose-garts { max-width: var(--sc-measure); font-size: var(--sc-t-base); line-height: var(--sc-leading-body); color: var(--sc-ink); text-wrap: pretty; }
@@ -257,7 +257,7 @@ html:not(.js) [data-sc-cue] { opacity: 1; }
    colour alone (WCAG 1.4.1); the line thickens on hover. Standalone links keep .link-line. */
 .link-inline { text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; transition: text-decoration-thickness var(--sc-d-fast) var(--sc-ease-out), color var(--sc-d-fast) var(--sc-ease-out); }
 @media (hover: hover) and (pointer: fine) { .link-inline:hover { text-decoration-thickness: 2px; } }
-  /* Amber focus ring is ~1.9:1 on paper; use the ground's accent text tone (deep amber on light grounds, amber on dark) for >= 3:1 everywhere. */
+  /* The azure accent is ~2.7:1 on paper; use the ground's accent text tone (logo blue on light grounds, pale azure on dark) for >= 3:1 everywhere. */
   :focus-visible { outline-color: var(--accent-text); }
 
 /* Topographic line work used as the recurring spatial identity. ContourField renders an empty box

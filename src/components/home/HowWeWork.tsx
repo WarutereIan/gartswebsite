@@ -40,7 +40,7 @@ export function HowWeWork() {
   ];
 
   return (
-    <section id="approach" aria-labelledby="approach-title" className="ground-midnight">
+    <section id="approach" aria-labelledby="approach-title" className="ground-navy">
       <div className="mx-auto max-w-site px-gutter py-section">
         <SectionIntro
           id="approach-title"

@@ -368,7 +368,7 @@ export function SectorSolutions({ solutions }: { solutions: Solution[] }) {
   if (!solutions.length) return null;
   const [lead, ...others] = solutions;
   return (
-    <section className="ground-midnight relative isolate overflow-hidden" aria-labelledby="solutions-title">
+    <section className="ground-navy relative isolate overflow-hidden" aria-labelledby="solutions-title">
       <ContourField seed={41} className="absolute -right-[12%] top-0 -z-10 h-full w-[65%] text-[color:var(--data)] opacity-[0.12]" />
       <div className="mx-auto max-w-site px-gutter py-section">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-x-10" data-sc-in>
@@ -413,7 +413,7 @@ function SolutionRow({ solution }: { solution: Solution }) {
         <div
           aria-hidden="true"
           className="aspect-[4/3] w-24 rounded-sm border border-hairline bg-[color-mix(in_oklab,var(--hue)_22%,var(--sc-surface))] sm:w-32"
-          style={hueVars(solution, "midnight")}
+          style={hueVars(solution, "navy")}
         />
       ) : img ? (
         <div className="relative aspect-[4/3] w-24 overflow-hidden rounded-sm border border-hairline bg-surface sm:w-32">

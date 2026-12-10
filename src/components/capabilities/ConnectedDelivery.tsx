@@ -69,7 +69,7 @@ function Port({ side }: { side: "left" | "right" }) {
 
 export function ConnectedDelivery({ capabilities, products }: { capabilities: Capability[]; products: Solution[] }) {
   return (
-    <section className="ground-midnight relative isolate overflow-hidden" aria-labelledby="connected-delivery-title">
+    <section className="ground-navy relative isolate overflow-hidden" aria-labelledby="connected-delivery-title">
       <ContourField seed={21} className="absolute -left-[20%] bottom-0 -z-10 h-[70%] w-[80%] text-[color:var(--data)] opacity-[0.12]" />
       <div className="mx-auto max-w-site px-gutter py-section">
         <div data-sc-in>

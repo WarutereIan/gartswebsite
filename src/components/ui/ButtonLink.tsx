@@ -4,8 +4,8 @@ import clsx from "clsx";
 type Variant = "primary" | "accent" | "secondary" | "quiet";
 
 const styles: Record<Variant, string> = {
-  // Forest fill on paper; on dark grounds use "accent".
-  primary: "bg-forest text-paper hover:bg-forest-2",
+  // Brand fill on paper; on dark grounds use "accent".
+  primary: "bg-brand text-paper hover:bg-brand-2",
   accent: "bg-accent text-accent-ink hover:brightness-105",
   secondary: "border border-hairline-strong text-ink hover:border-ink hover:bg-[color-mix(in_oklab,var(--sc-ink)_5%,transparent)]",
   quiet: "px-0! text-accent-text underline decoration-1 underline-offset-[0.25em] hover:decoration-2",

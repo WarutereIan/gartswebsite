@@ -8,7 +8,7 @@ import { SectionIntro } from "./SectionIntro";
 const SHOWN = 6;
 
 /**
- * Our platforms: GARTS's own software, on the forest ground. Products with a
+ * Our platforms: GARTS's own software, on the brand ground. Products with a
  * real interface screenshot come first (record order within each group), so
  * the row leads with the product rather than stock photography; SolutionCard
  * still labels any illustrative image it is given.
@@ -19,7 +19,7 @@ export function PlatformsSection() {
   const shown = [...all.filter(hasScreen), ...all.filter((s) => !hasScreen(s))].slice(0, SHOWN);
 
   return (
-    <section id="solutions" aria-labelledby="solutions-title" className="ground-forest relative">
+    <section id="solutions" aria-labelledby="solutions-title" className="ground-brand relative">
       <div className="mx-auto max-w-site px-gutter py-section">
         <SectionIntro
           id="solutions-title"

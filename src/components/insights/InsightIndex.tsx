@@ -109,7 +109,7 @@ function KindButton({ pressed, onClick, label, count }: { pressed: boolean; onCl
       onClick={onClick}
       className={clsx(
         "pressable inline-flex min-h-11 items-center gap-2 rounded-sm border px-4 text-t-sm font-semibold",
-        pressed ? "border-forest bg-forest text-paper" : "border-hairline-strong text-ink hover:border-ink",
+        pressed ? "border-brand bg-brand text-paper" : "border-hairline-strong text-ink hover:border-ink",
       )}
     >
       {label}
@@ -135,7 +135,7 @@ function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
             className="object-contain p-3 transition-transform duration-300 ease-out-expo group-hover:scale-[1.015] sm:p-4"
           />
         ) : (
-          <div className="ground-midnight absolute inset-0">
+          <div className="ground-navy absolute inset-0">
             <ContourField seed={item.seed} peaks={3} rings={10} className="absolute inset-0 h-full w-full text-[color:var(--data)] opacity-60" />
             <p className="sc-label absolute bottom-5 left-5 text-ink sm:bottom-6 sm:left-6">{item.kindLabel}</p>
           </div>
@@ -194,7 +194,7 @@ function ArchiveRow({ item, first }: { item: InsightItem; first: boolean }) {
         {item.image ? (
           <Image src={item.image.src} alt="" fill sizes="(min-width: 768px) 192px, (min-width: 640px) 144px, 80px" className="object-cover transition-transform duration-300 ease-out-expo group-hover:scale-[1.04]" />
         ) : (
-          <div className="ground-midnight absolute inset-0">
+          <div className="ground-navy absolute inset-0">
             <ContourField seed={item.seed} peaks={2} rings={7} className="absolute inset-0 h-full w-full text-[color:var(--data)] opacity-60" />
           </div>
         )}

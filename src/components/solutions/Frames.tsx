@@ -53,7 +53,7 @@ export function PhoneFrame({
   className?: string;
 }) {
   return (
-    <div className={clsx("rounded-[1.6rem] bg-[#0e1512] p-[5px] shadow-e3 ring-1 ring-[color-mix(in_oklab,var(--sc-ink)_18%,transparent)]", className)}>
+    <div className={clsx("rounded-[1.6rem] bg-[#0b1420] p-[5px] shadow-e3 ring-1 ring-[color-mix(in_oklab,var(--sc-ink)_18%,transparent)]", className)}>
       <div className="overflow-hidden rounded-[1.3rem]">
         <Image src={image.src} alt={image.alt} width={image.width} height={image.height} sizes={sizes} {...imageLoading(priority)} className="block h-auto w-full" />
       </div>

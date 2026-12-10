@@ -182,7 +182,7 @@ export function SurveyLens({
         ctx.clip();
         ctx.drawImage(indexCanvas, c.dx, c.dy, c.dw, c.dh);
         ctx.restore();
-        ctx.fillStyle = "#f5f3ec";
+        ctx.fillStyle = "#f5f7fa";
         ctx.fillRect(bw / 2 - 1, 0, 2, bh);
         return;
       }
@@ -198,7 +198,7 @@ export function SurveyLens({
 
       // Ring: paper rim with an ink hairline, like a loupe on a printed plate.
       ctx.lineWidth = 3;
-      ctx.strokeStyle = "#f5f3ec";
+      ctx.strokeStyle = "#f5f7fa";
       ctx.beginPath();
       ctx.arc(x, y, r + 1.5, 0, Math.PI * 2);
       ctx.stroke();
@@ -209,7 +209,7 @@ export function SurveyLens({
       ctx.stroke();
 
       // Ticks at the cardinal points and a centre cross.
-      ctx.strokeStyle = "#f5f3ec";
+      ctx.strokeStyle = "#f5f7fa";
       ctx.lineWidth = 1.5;
       ctx.beginPath();
       for (const [ax, ay] of [[0, -1], [1, 0], [0, 1], [-1, 0]] as const) {
@@ -242,11 +242,11 @@ export function SurveyLens({
         let ly = y + r * 0.72 + 4;
         if (lx + cw > bw - 4) lx = x - r * 0.72 - 6 - cw;
         if (ly + ch > bh - 4) ly = y - r * 0.72 - 4 - ch;
-        ctx.fillStyle = "#f5f3ec";
+        ctx.fillStyle = "#f5f7fa";
         ctx.fillRect(lx, ly, cw, ch);
         ctx.fillStyle = VARI_COLOURS[variBand(s.v)];
         ctx.fillRect(lx, ly + ch - 3, cw, 3);
-        ctx.fillStyle = "#13201a";
+        ctx.fillStyle = "#0f1722";
         ctx.textBaseline = "middle";
         ctx.fillText(label, lx + 7, ly + ch / 2 - 1);
       }

@@ -272,7 +272,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
 
           <Link
             href={CTA.conversation.href}
-            className="pressable hidden shrink-0 whitespace-nowrap rounded-sm bg-forest px-4 py-2.5 text-[0.9rem] font-semibold text-paper hover:bg-forest-2 lg:inline-flex"
+            className="pressable hidden shrink-0 whitespace-nowrap rounded-sm bg-brand px-4 py-2.5 text-[0.9rem] font-semibold text-paper hover:bg-brand-2 lg:inline-flex"
           >
             {CTA.conversation.label}
           </Link>
@@ -306,7 +306,7 @@ export function SiteHeader({ nav }: { nav: NavData }) {
             <MobileGroup title="About" href="/about" items={ABOUT_NAV.map((a) => ({ href: a.href, label: a.label }))} />
             <Link
               href={CTA.conversation.href}
-              className="pressable mt-8 flex justify-center rounded-sm bg-forest px-5 py-4 font-semibold text-paper"
+              className="pressable mt-8 flex justify-center rounded-sm bg-brand px-5 py-4 font-semibold text-paper"
             >
               {CTA.conversation.label}
             </Link>

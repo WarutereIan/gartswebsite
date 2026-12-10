@@ -136,7 +136,7 @@ export function ContactBlock() {
               </div>
 
               <div className="mt-7 flex items-start gap-3">
-                <input id="home-enq-consent" name="consent" type="checkbox" required className="mt-0.5 size-6 shrink-0 cursor-pointer rounded-sm accent-forest" />
+                <input id="home-enq-consent" name="consent" type="checkbox" required className="mt-0.5 size-6 shrink-0 cursor-pointer rounded-sm accent-brand" />
                 <label htmlFor="home-enq-consent" className="max-w-measure cursor-pointer type-body-sm leading-snug">
                   GARTS Africa may use these details to reply to my enquiry. Read the{" "}
                   <Link href="/privacy" className="link-inline text-accent-text">
@@ -149,7 +149,7 @@ export function ContactBlock() {
               <div className="mt-9">
                 <button
                   type="submit"
-                  className="pressable inline-flex min-h-12 max-w-full items-center justify-center rounded-sm bg-forest px-7 text-center font-semibold text-paper hover:bg-forest-2 sm:whitespace-nowrap"
+                  className="pressable inline-flex min-h-12 max-w-full items-center justify-center rounded-sm bg-brand px-7 text-center font-semibold text-paper hover:bg-brand-2 sm:whitespace-nowrap"
                 >
                   Send enquiry
                 </button>

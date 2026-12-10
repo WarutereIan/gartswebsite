@@ -154,7 +154,7 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
           {capability.deliverables.length ? (
             <aside
               aria-labelledby="deliverables-title"
-              className="ground-forest relative isolate self-start overflow-hidden rounded-lg p-8 shadow-e2 md:p-10 lg:sticky lg:top-[calc(var(--header-h)+2rem)]"
+              className="ground-brand relative isolate self-start overflow-hidden rounded-lg p-8 shadow-e2 md:p-10 lg:sticky lg:top-[calc(var(--header-h)+2rem)]"
               data-sc-in
             >
               <ContourField seed={capability.slug.length * 7} className="absolute -right-24 -top-16 -z-10 h-64 w-96 text-[color:var(--data)] opacity-25" />
@@ -190,7 +190,7 @@ export function CapabilityMethods({ capability }: { capability: Capability }) {
   const short = methods.reduce((n, m) => n + m.length, 0) / methods.length < 20;
   const cols = clsx(short && methods.length >= 10 && "columns-2", methods.length >= 12 ? "sm:columns-2 lg:columns-3" : "sm:columns-2");
   return (
-    <section className="ground-midnight relative isolate overflow-hidden" aria-labelledby="methods-title">
+    <section className="ground-navy relative isolate overflow-hidden" aria-labelledby="methods-title">
       <ContourField seed={capability.slug.length * 13} className="absolute -right-[15%] top-0 -z-10 h-full w-[70%] text-[color:var(--data)] opacity-[0.1]" />
       <div className="mx-auto max-w-site px-gutter py-section">
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 border-b border-hairline-strong pb-6" data-sc-in>

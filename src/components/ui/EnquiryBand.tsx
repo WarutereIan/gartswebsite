@@ -11,13 +11,13 @@ export function EnquiryBand({
   title = "Working on a challenge that needs better evidence, better systems or better decisions?",
   intents = ["project", "proposal", "demo", "partner"],
   context,
-  ground = "forest",
+  ground = "brand",
 }: {
   title?: string;
   intents?: EnquiryIntent[];
   /** Carried into the form as ?topic= so the team sees where the visitor came from. */
   context?: string;
-  ground?: "forest" | "midnight";
+  ground?: "brand" | "navy";
 }) {
   const routes = ENQUIRY_INTENTS.filter((i) => intents.includes(i.value));
   return (

@@ -103,7 +103,7 @@ export default function CareersPage() {
         </section>
       ) : null}
 
-      <section className="ground-forest" aria-labelledby="apply-title">
+      <section className="ground-brand" aria-labelledby="apply-title">
         <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-12 px-gutter py-section lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div>
             <h2 id="apply-title" className="sc-display max-w-[12ch] text-t-2xl md:text-t-3xl" data-sc-in>

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 export default function SolutionsPage() {
   const solutions = getSolutions();
   return (
-    // Focus rings take each ground's text-safe accent (amber on dark, deep amber on paper).
+    // Focus rings take each ground's text-safe accent (pale azure on dark, logo blue on paper).
     <div className="contents [&_:focus-visible]:outline-[color:var(--accent-text)]">
       <SolutionsHero />
       <DimesFamily />

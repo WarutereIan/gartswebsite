@@ -75,7 +75,7 @@ export function ScreenGallery({ images, name, className }: { images: Img[]; name
       <dialog
         ref={dialog}
         aria-label={`${name} screenshots`}
-        className="ground-forest fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none place-items-center overscroll-contain bg-[color-mix(in_oklab,var(--g-forest-ink)_96%,transparent)] p-0 open:grid backdrop:bg-transparent"
+        className="ground-brand fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none place-items-center overscroll-contain bg-[color-mix(in_oklab,var(--g-brand-ink)_96%,transparent)] p-0 open:grid backdrop:bg-transparent"
         onClick={(e) => {
           if (e.target === e.currentTarget) close();
         }}

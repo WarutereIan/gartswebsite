@@ -79,7 +79,7 @@ export function MapFigure({
         <a
           href={image.src}
           onClick={show}
-          className="pressable inline-flex min-h-11 w-fit shrink-0 items-center gap-2 rounded-sm bg-midnight px-4 text-t-sm font-semibold text-paper shadow-e1 hover:-translate-y-0.5"
+          className="pressable inline-flex min-h-11 w-fit shrink-0 items-center gap-2 rounded-sm bg-navy px-4 text-t-sm font-semibold text-paper shadow-e1 hover:-translate-y-0.5"
         >
           <ZoomIcon />
           View full size<span className="sr-only">: {title} ({noun})</span>
@@ -90,7 +90,7 @@ export function MapFigure({
         ref={dialogRef}
         aria-label={`${title}, full size`}
         onClose={() => setOpen(false)}
-        className="ground-midnight fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none p-0 [--sc-hairline-strong:color-mix(in_oklab,var(--sc-ink)_30%,transparent)] [--sc-hairline:color-mix(in_oklab,var(--sc-ink)_14%,transparent)] backdrop:bg-midnight"
+        className="ground-navy fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none p-0 [--sc-hairline-strong:color-mix(in_oklab,var(--sc-ink)_30%,transparent)] [--sc-hairline:color-mix(in_oklab,var(--sc-ink)_14%,transparent)] backdrop:bg-navy"
       >
         {open ? <Viewer image={image} title={title} onClose={() => setOpen(false)} /> : null}
       </dialog>

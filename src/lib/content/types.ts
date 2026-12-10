@@ -121,7 +121,7 @@ export interface Solution {
   images: ContentImage[];
   sourceUrls?: string[];
   /** Visual personality for the product's own identity within the GARTS system. */
-  identity?: { hue: string; ground: "forest" | "midnight" | "paper" };
+  identity?: { hue: string; ground: "brand" | "navy" | "paper" };
 }
 
 export interface Capability {

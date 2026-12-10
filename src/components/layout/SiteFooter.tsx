@@ -14,7 +14,7 @@ export function SiteFooter() {
   const socials = Object.entries(org.socials ?? {}).filter(([, url]) => Boolean(url));
 
   return (
-    <footer className="ground-midnight relative isolate overflow-hidden">
+    <footer className="ground-navy relative isolate overflow-hidden">
       <ContourField className="absolute -right-40 -top-24 -z-10 h-[38rem] w-[60rem] text-[color:var(--data)] opacity-[0.16]" seed={7} />
       <div className="mx-auto max-w-site px-gutter pb-10 pt-20">
         <div className="grid gap-12 border-b border-hairline pb-14 lg:grid-cols-[1.1fr_2fr]">

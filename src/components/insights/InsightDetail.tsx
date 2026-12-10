@@ -212,7 +212,7 @@ export function InsightProjects({ projects, ground = "paper" }: { projects: Proj
                       className="object-cover transition-transform duration-300 ease-out-expo group-hover:scale-[1.03]"
                     />
                   ) : (
-                    <div className="ground-forest absolute inset-0">
+                    <div className="ground-brand absolute inset-0">
                       <ContourField seed={slugSeed(p.slug)} className="absolute inset-0 h-full w-full text-[color:var(--data)] opacity-50" />
                     </div>
                   )}

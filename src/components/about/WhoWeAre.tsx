@@ -160,7 +160,7 @@ export function ThreeThings({
   ];
 
   return (
-    <section className="ground-forest relative" aria-labelledby="three-things-title">
+    <section className="ground-brand relative" aria-labelledby="three-things-title">
       <div className="mx-auto max-w-site px-gutter py-section">
         <h2 id="three-things-title" className="sc-display max-w-[20ch] text-t-2xl md:text-t-3xl" data-sc-in>
           Three things the record shows
