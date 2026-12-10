@@ -1,10 +1,10 @@
 import { getCountryFootprint, getOrganisation, getProjects, getSectors, getSolutions } from "@/lib/content";
 
 /**
- * The figures band on the logo blue (the brand ground), between the navy hero and the paper intro. Every number is counted from the
- * content files at build time, except the clients figure, which is GARTS's own
- * published figure and says so in the line beneath. No founding year is on
- * record, so there is no years-of-practice figure.
+ * The figures band on the logo blue (the brand ground), between the navy hero and the paper
+ * intro. Every number is counted from the content files at build time, except the clients
+ * figure, which is GARTS's own published figure. No founding year is on record, so there is
+ * no years-of-practice figure.
  */
 export function StatsBand() {
   const org = getOrganisation();
@@ -29,12 +29,6 @@ export function StatsBand() {
             </div>
           ))}
         </dl>
-        {clients ? (
-          <p className="mx-auto mt-9 max-w-measure text-center type-label">
-            {clients.value} clients is GARTS&rsquo;s published figure. The other numbers are counted from the projects and platforms documented on
-            this site.
-          </p>
-        ) : null}
       </div>
     </section>
   );

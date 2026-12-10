@@ -101,7 +101,7 @@ The homepage was rebuilt on 2026-12-05 as a conventional consultancy homepage (d
 - Hero eyebrow (`HomeHero.tsx`): "Research · Data · GIS · Digital systems · Energy".
 - Hero button (`src/lib/site.ts`, `CTA.work`): "See our work".
 - Hero location line (`HomeHero.tsx`): "Based in {Nairobi} · Working across {Eastern Africa} and the Horn".
-- Figures band (`StatsBand.tsx`): labels "Projects on record", "Clients", "Countries in the project record", "Sectors", "Digital solutions"; accessible name "GARTS Africa in figures"; the line "{50+} clients is GARTS's published figure. The other numbers are counted from the projects and platforms documented on this site."
+- Figures band (`StatsBand.tsx`): labels "Projects on record", "Clients", "Countries in the project record", "Sectors", "Digital solutions"; accessible name "GARTS Africa in figures"
 - Who we are (`WhoWeAreIntro.tsx`): eyebrow "Who we are"; button "More about us".
 - Capabilities (`CapabilityGrid.tsx`): eyebrow "What we do"; card cue "Learn more"; last cell "All capabilities".
 - Platforms (`PlatformsSection.tsx`): eyebrow "Platforms"; card cue "Explore {product}"; button "See all platforms".
