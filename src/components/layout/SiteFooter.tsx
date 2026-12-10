@@ -19,7 +19,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-site px-gutter pb-10 pt-14">
         <div className="grid gap-12 border-b border-hairline pb-10 lg:grid-cols-[1.1fr_2fr]">
           <div>
-            <Wordmark inverse alt="GARTS, GeoAnalytics Research & Technology Solutions" className="wordmark-fit" />
+            <Wordmark inverse alt="GARTS Africa: Data-driven Insights and Decisions" className="wordmark-fit" />
             <p className="mt-6 max-w-measure-display font-display text-t-xl leading-[1.15]">{SITE.tagline}</p>
             <p className="mt-4 max-w-measure-caption type-body-sm text-ink-soft">{SITE.expansion}. Research, data intelligence and technology from Nairobi, across Eastern Africa and the Horn.</p>
             <Link

@@ -113,9 +113,10 @@ cuts, never gradients.
     numerals (`.sc-nums`).
   - `titleSize.ts` holds measured Source Serif 4 600 advance widths: re-measure if the display
     face, weight or tracking changes.
-- Logo: the original horizontal lockup (`2019_09_logo-garts-1`, globe, "GARTS" and the tagline
-  "GeoAnalytics Research & Technology Solutions"), in `Wordmark.tsx`. Dark grounds use a recoloured
-  copy whose lettering is light.
+- Logo (client, 2026-12-10): the GARTS Africa lockup (globe, "GARTS" in navy `#0b3d7a`,
+  "AFRICA" in blue `#1e88e5`, tagline "Data-driven Insights and Decisions" in slate `#546880`),
+  `public/images/garts-africa-logo*.webp`, in `Wordmark.tsx`. The globe is made opaque (the
+  source draws it at 37%). Dark grounds use a copy with "GARTS" and the tagline recoloured light.
 - Scale: scroll-craft fluid ramp `--sc-t-xs … --sc-t-4xl` (Tailwind `text-t-*`).
   No hand-rolled sizes below the display tier; nothing under `--sc-t-xs` (12px).
 - Roles (`globals.css`, `@utility`): `type-lead` (display-face opening paragraph, leading 1.3),

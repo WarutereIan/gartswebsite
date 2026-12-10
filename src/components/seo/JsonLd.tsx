@@ -22,7 +22,7 @@ export function organisationJsonLd(): Json {
     name: org.name,
     alternateName: [SITE.shortName, SITE.expansion],
     url: SITE.url,
-    logo: absoluteUrl("/images/2019_09_logo-garts-1.webp"),
+    logo: absoluteUrl("/images/garts-africa-logo.png"),
     description: SITE.description,
     email: org.contact.email,
     telephone: org.contact.phone,
