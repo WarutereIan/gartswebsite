@@ -21,11 +21,11 @@ export function DisciplineIndex({ disciplines }: { disciplines: Discipline[] }) 
           </p>
         </div>
 
-        <ul className="mt-12 border-b border-hairline md:mt-16">
+        <ul className="mt-10 border-b border-hairline md:mt-12">
           {disciplines.map((d) => (
             <li
               key={d.slug}
-              className="grid gap-x-[clamp(2rem,4vw,4.5rem)] gap-y-6 border-t border-hairline py-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[minmax(0,4fr)_minmax(0,5fr)_minmax(0,3fr)] lg:py-12"
+              className="grid gap-x-[clamp(2rem,4vw,4.5rem)] gap-y-6 border-t border-hairline py-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[minmax(0,4fr)_minmax(0,5fr)_minmax(0,3fr)] lg:py-10"
               data-sc-in
             >
               <div>

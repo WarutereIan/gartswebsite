@@ -47,13 +47,13 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
 
   return (
     <section className="ground-paper" aria-labelledby="featured-title">
-      <div className="mx-auto max-w-site px-gutter pb-section pt-8 md:pt-12">
+      <div className="mx-auto max-w-site px-gutter pb-section pt-8 md:pt-10">
         <h2 id="featured-title" className="sc-display max-w-[18ch] text-t-2xl md:text-t-3xl" data-sc-in>
           Selected case studies
         </h2>
 
         {/* Lead story */}
-        <article className="group relative mt-12 grid gap-8 md:mt-16 lg:grid-cols-12 lg:items-end lg:gap-x-12">
+        <article className="group relative mt-10 grid gap-8 md:mt-12 lg:grid-cols-12 lg:items-end lg:gap-x-12">
           {leadImg ? (
             <WorkFrame
               image={leadImg}
@@ -80,7 +80,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
 
         {/* Staggered pair */}
         {pair.length ? (
-          <div className="mt-20 grid gap-16 md:mt-28 md:grid-cols-12 md:gap-x-10">
+          <div className="mt-14 grid gap-16 md:mt-20 md:grid-cols-12 md:gap-x-10">
             {pair.map((p, i) => {
               const img = resolveImage(p.images[0])!;
               return (
@@ -88,7 +88,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                   key={p.slug}
                   className={clsx(
                     "group relative",
-                    i === 0 ? "md:col-span-5" : "md:col-span-6 md:col-start-7 md:mt-32",
+                    i === 0 ? "md:col-span-5" : "md:col-span-6 md:col-start-7 md:mt-20",
                   )}
                 >
                   <WorkFrame
@@ -116,7 +116,7 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
 
         {/* Further case studies */}
         {rest.length ? (
-          <div className="mt-24 grid gap-8 md:mt-36 lg:grid-cols-12 lg:gap-x-12">
+          <div className="mt-16 grid gap-8 md:mt-36 lg:grid-cols-12 lg:gap-x-12">
             <div className="lg:col-span-4">
               <h3 className="font-display text-t-xl leading-tight lg:sticky lg:top-[calc(var(--header-h)+2rem)]">More case studies</h3>
             </div>

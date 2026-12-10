@@ -104,7 +104,7 @@ export function Faq() {
       <div className="mx-auto max-w-site px-gutter py-section">
         <SectionIntro id="faq-title" eyebrow="Questions" title="Questions about working with GARTS" align="center" />
 
-        <div className="mx-auto mt-12 max-w-[52rem] space-y-3 md:mt-14">
+        <div className="mx-auto mt-10 max-w-[52rem] space-y-3 md:mt-10">
           {faqs.map((f) => (
             <details key={f.q} className="home-faq group rounded-md border border-hairline-strong bg-surface">
               <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-6 rounded-md px-5 py-4 font-semibold leading-snug hover:text-accent-text md:px-6">

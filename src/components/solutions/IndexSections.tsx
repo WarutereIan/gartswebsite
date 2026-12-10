@@ -44,10 +44,10 @@ export function SolutionsHero() {
 
       <div className={wrap}>
         <Breadcrumbs items={[{ name: "Solutions", path: "/solutions" }]} />
-        <h1 id="solutions-title" className="sc-display mt-10 max-w-[13ch] text-[clamp(2.2rem,1.2rem+4.4vw,5rem)] text-balance md:mt-14 lg:max-w-[22ch]">
+        <h1 id="solutions-title" className="sc-display mt-10 max-w-[13ch] text-[clamp(2.2rem,1.2rem+4.4vw,5rem)] text-balance md:mt-10 lg:max-w-[22ch]">
           Technology that makes complex work <em>simpler.</em>
         </h1>
-        <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:mt-14 lg:grid-cols-12 lg:gap-10">
+        <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-12 lg:mt-10 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
             <p className="sc-lede max-w-measure-caption text-ink-soft">
               The {n} platforms GARTS has built for monitoring and evaluation, digital marketplaces, operations, mapping and learning.
@@ -55,7 +55,7 @@ export function SolutionsHero() {
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href={CTA.demo.href}>{CTA.demo.label}</ButtonLink>
             </div>
-            <nav aria-label="Product families" className="mt-12 hidden lg:block">
+            <nav aria-label="Product families" className="mt-10 hidden lg:block">
               <ul className="border-b border-hairline">
                 {FAMILIES.map((f) => (
                   <li key={f.id}>
@@ -151,24 +151,24 @@ export function DimesFamily() {
   const biImg = productScreens(bi)[0];
   return (
     <section id="dimes" className="ground-brand relative isolate scroll-mt-[var(--header-h)]" aria-labelledby="dimes-title">
-      <div className={clsx(wrap, "pb-section pt-[clamp(4rem,8vw,7rem)]")}>
+      <div className={clsx(wrap, "pb-section pt-[clamp(2rem,4vw,3.25rem)]")}>
         <FamilyHead
           id="dimes"
           title="The DIMES suite"
           intro="Three connected products for monitoring, evaluation and analysis. DIMES Collect gathers data in the field and syncs to DIMES IDMS, where programmes are planned, tracked and reported. DIMES BI turns existing data into KPI, budget and map dashboards."
         />
 
-        <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-10 lg:grid-cols-12 lg:items-end">
+        <div className="mt-[clamp(2.25rem,4.5vw,3.75rem)] grid gap-10 lg:grid-cols-12 lg:items-end">
           {idmsImg ? <ScreenLink s={idms} image={idmsImg} sizes="(min-width: 1024px) 60vw, 100vw" className="lg:col-span-8" /> : null}
           <Entry s={idms} ground="brand" body className="lg:col-span-4" />
         </div>
 
-        <div className="mt-[clamp(4.5rem,9vw,8rem)] grid gap-14 lg:grid-cols-12 lg:gap-10">
+        <div className="mt-[clamp(2.75rem,5.5vw,5rem)] grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] items-end gap-6 sm:gap-8 lg:col-span-5">
             {phone ? <ScreenLink s={collect} image={phone} sizes="(min-width: 1024px) 14vw, 38vw" className="max-w-[13rem]" /> : null}
             <Entry s={collect} ground="brand" size="md" />
           </div>
-          <div className="lg:col-span-6 lg:col-start-7 lg:mt-24">
+          <div className="lg:col-span-6 lg:col-start-7 lg:mt-16">
             {biImg ? <ScreenLink s={bi} image={biImg} sizes="(min-width: 1024px) 46vw, 100vw" /> : null}
             <Entry s={bi} ground="brand" className="mt-8" />
           </div>
@@ -194,11 +194,11 @@ export function MarketplaceFamily() {
           title="Digital marketplaces"
           intro="Mobile-first marketplaces with full access through WhatsApp: one for African MSMEs, one for the orange-fleshed sweet potato value chain in Kenya."
         />
-        <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-10 lg:grid-cols-12 lg:items-center">
+        <div className="mt-[clamp(2.25rem,4.5vw,3.75rem)] grid gap-10 lg:grid-cols-12 lg:items-center">
           {jImg ? <ScreenLink s={jirani} image={jImg} sizes="(min-width: 1024px) 56vw, 100vw" className="lg:col-span-7" /> : null}
           <Entry s={jirani} ground="paper" body className="lg:col-span-4 lg:col-start-9" />
         </div>
-        <div className="mt-[clamp(4.5rem,9vw,8rem)] grid gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="mt-[clamp(2.75rem,5.5vw,5rem)] grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-4 lg:pt-10">
             <Entry s={ofsp} ground="paper" body />
             {produce ? <PhotoFrame image={produce} sizes="(min-width: 1024px) 24vw, 60vw" ratio={16 / 9} className="mt-10 hidden max-w-[22rem] lg:block" /> : null}
@@ -225,7 +225,7 @@ export function OperationsFamily() {
           title="Operations and business data"
           intro="For delivery operators and private companies: track a fleet and its orders, or bring ERP, CRM, finance, HR and operations data into one place."
         />
-        <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-14 lg:grid-cols-12 lg:gap-10">
+        <div className="mt-[clamp(2.25rem,4.5vw,3.75rem)] grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-8">
             {mImg ? <ScreenLink s={msafiri} image={mImg} sizes="(min-width: 1024px) 60vw, 100vw" /> : null}
             <Entry s={msafiri} ground="sunken" className="mt-8 max-w-[34rem]" />
@@ -264,7 +264,7 @@ export function SpatialFamily() {
           title="Spatial data and learning"
           intro="A web GIS portal that brings spatial data together for analysis and mapping, and a learning management system for schools, institutions and organisations."
         />
-        <div className="mt-[clamp(3.5rem,7vw,6rem)] grid gap-6 lg:grid-cols-12">
+        <div className="mt-[clamp(2.25rem,4.5vw,3.75rem)] grid gap-6 lg:grid-cols-12">
           <div className="lg:col-span-7">
             {big ? <ScreenLink s={geo} image={big} sizes="(min-width: 1024px) 58vw, 100vw" /> : null}
             <Entry s={geo} ground="navy" body className="mt-10 max-w-[40rem]" />
@@ -276,7 +276,7 @@ export function SpatialFamily() {
           </div>
         </div>
 
-        <div className="mt-[clamp(4.5rem,9vw,8rem)] grid gap-10 border-t border-hairline pt-[clamp(3rem,6vw,5rem)] lg:grid-cols-12 lg:items-center">
+        <div className="mt-[clamp(2.75rem,5.5vw,5rem)] grid gap-10 border-t border-hairline pt-[clamp(1.5rem,2.5vw,2.25rem)] lg:grid-cols-12 lg:items-center">
           <Entry s={elms} ground="navy" body className="lg:col-span-5" />
           {laptop ? (
             <figure className="lg:col-span-6 lg:col-start-7">

@@ -36,7 +36,7 @@ export function PageHero({
       <div className="pointer-events-none absolute inset-0 -z-10" data-sc-parallax="-0.08">
         <ContourField seed={seed} className="absolute -right-[10%] top-0 h-full w-[85%] text-[color:var(--data)] opacity-[0.13]" />
       </div>
-      <div className="mx-auto max-w-site px-gutter pb-16 md:pb-24">
+      <div className="mx-auto max-w-site px-gutter pb-12 md:pb-16">
         {crumbs ? <Breadcrumbs items={crumbs} /> : null}
         <div className={clsx("mt-10 grid gap-10", aside && "lg:grid-cols-[1.4fr_1fr] lg:items-end")}>
           <div>

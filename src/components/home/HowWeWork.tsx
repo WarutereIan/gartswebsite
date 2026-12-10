@@ -52,7 +52,7 @@ export function HowWeWork() {
           Our approach in detail<span aria-hidden="true">&nbsp;&rarr;</span>
         </Link>
 
-        <ol className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5 md:mt-12" data-sc-in data-sc-stagger="60">
+        <ol className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5 md:mt-10" data-sc-in data-sc-stagger="60">
           {STAGES.map((s, i) => (
             <li key={s.title}>
               <span aria-hidden="true" className="sc-nums block font-display text-[clamp(2.5rem,2rem+1.6vw,3.5rem)] leading-none text-accent-text">
@@ -64,9 +64,9 @@ export function HowWeWork() {
           ))}
         </ol>
 
-        <div className="mt-[clamp(4.5rem,9vw,7.5rem)]">
+        <div className="mt-[clamp(2.75rem,5.5vw,4.75rem)]">
           <SectionIntro id="why-title" eyebrow="Why GARTS" title="Why organisations choose GARTS" />
-          <ul className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 md:mt-12" data-sc-in data-sc-stagger="60">
+          <ul className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4 md:mt-10" data-sc-in data-sc-stagger="60">
             {reasons.map((r) => (
               <li key={r.title} className="border-t-2 border-accent pt-5">
                 <h3 className="text-t-lg font-semibold leading-snug">{r.title}</h3>

@@ -6,7 +6,7 @@ export const stageId = (title: string) => `stage-${title.toLowerCase().replace(/
 /** The five stage names as an in-page route, set under the hero. */
 export function StageRoute() {
   return (
-    <nav aria-label="The five stages" className="mt-14 border-t border-hairline-strong pt-5 md:mt-20">
+    <nav aria-label="The five stages" className="mt-10 border-t border-hairline-strong pt-5 md:mt-14">
       <ol className="flex flex-wrap items-center gap-x-3 gap-y-1">
         {STAGES.map((s, i) => (
           <li key={s.title} className="flex items-center gap-3">
@@ -34,7 +34,7 @@ export function StageRoute() {
 export function StageSequence() {
   return (
     <section className="ground-paper" aria-labelledby="stages-title">
-      <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(3rem,6vw,6rem)]">
+      <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(1.5rem,2.5vw,2.75rem)]">
         <div className="grid gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-end">
           <h2 id="stages-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl" data-sc-in>
             Five stages, four kinds of work
@@ -45,10 +45,10 @@ export function StageSequence() {
           </p>
         </div>
 
-        <ol className="relative mt-14 md:mt-20">
+        <ol className="relative mt-10 md:mt-14">
           <span aria-hidden="true" className="absolute bottom-0 left-[5px] top-0 w-px bg-[color:var(--data)] opacity-40" />
           {STAGES.map((s) => (
-            <li key={s.title} id={stageId(s.title)} className="relative scroll-mt-[calc(var(--header-h)+1.5rem)] pb-16 pl-9 last:pb-0 md:pb-24 md:pl-14">
+            <li key={s.title} id={stageId(s.title)} className="relative scroll-mt-[calc(var(--header-h)+1.5rem)] pb-12 pl-9 last:pb-0 md:pb-16 md:pl-14">
               <span aria-hidden="true" className="absolute left-0 top-[0.7rem] h-[11px] w-[11px] rounded-full border-2 border-[color:var(--data)] bg-paper" />
               <div className="grid gap-x-[clamp(2rem,6vw,7rem)] gap-y-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
                 <div className="lg:sticky lg:top-[calc(var(--header-h)+2.5rem)] lg:self-start" data-sc-in>

@@ -44,7 +44,7 @@ export default function InsightsPage() {
       />
 
       <section aria-labelledby="insights-index-title" className="ground-sunken">
-        <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(4rem,7vw,7rem)]">
+        <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(2rem,3.5vw,3.25rem)]">
           <div className="grid gap-x-10 gap-y-4 pb-8 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] md:items-end" data-sc-in>
             <h2 id="insights-index-title" className="sc-display text-t-2xl md:text-t-3xl">
               Published so far

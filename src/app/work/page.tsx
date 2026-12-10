@@ -68,7 +68,7 @@ export default async function WorkPage({ searchParams }: { searchParams: Search 
       <FeaturedWork projects={featured} />
 
       <section id="index" className="ground-sunken" aria-labelledby="index-title">
-        <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(4rem,7vw,8rem)]">
+        <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(2rem,3.5vw,3.75rem)]">
           <div data-sc-in>
             <h2 id="index-title" className="sc-display max-w-[20ch] text-t-2xl md:text-t-3xl">
               Every project in the record
@@ -77,7 +77,7 @@ export default async function WorkPage({ searchParams }: { searchParams: Search 
               The full project index, newest first. Narrow it by sector, capability, country or type of work, or switch to the table to scan.
             </p>
           </div>
-          <div className="mt-12 md:mt-16">
+          <div className="mt-10 md:mt-12">
             <WorkIndex items={items} facets={facets} initialSearch={query.toString()} />
           </div>
         </div>

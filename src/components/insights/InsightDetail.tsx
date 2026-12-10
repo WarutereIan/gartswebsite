@@ -84,7 +84,7 @@ export function InsightHero({ insight }: { insight: Insight }) {
       <div className="pointer-events-none absolute inset-0 -z-10" data-sc-parallax="-0.08">
         <ContourField seed={slugSeed(insight.slug)} className="absolute -right-[12%] top-0 h-full w-[80%] text-[color:var(--data)] opacity-[0.12]" />
       </div>
-      <div className="mx-auto max-w-site px-gutter pb-14 md:pb-20">
+      <div className="mx-auto max-w-site px-gutter pb-10 md:pb-14">
         <Breadcrumbs items={[{ name: "Insights", path: "/insights" }, { name: insight.title, path: `/insights/${insight.slug}` }]} />
         <div className="mt-10 grid gap-x-[clamp(2.5rem,6vw,6rem)] gap-y-10 lg:grid-cols-[minmax(0,1.7fr)_minmax(15rem,1fr)] lg:items-end">
           <div>
@@ -125,7 +125,7 @@ export function InsightBody({ insight, more, actions }: { insight: Insight; more
   if (!insight.body.length && !more.length) return null;
   return (
     <section aria-labelledby="insight-body-title" className="ground-paper">
-      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,6vw,6rem)] gap-y-6 px-gutter pb-section pt-[clamp(4rem,8vw,8rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,2.2fr)]">
+      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,6vw,6rem)] gap-y-6 px-gutter pb-section pt-[clamp(2rem,4vw,3.75rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,2.2fr)]">
         <h2 id="insight-body-title" className="sc-display text-t-xl md:text-t-2xl lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:self-start" data-sc-in>
           About this {noun}
         </h2>
@@ -139,7 +139,7 @@ export function InsightBody({ insight, more, actions }: { insight: Insight; more
           </div>
           {actions ? <div className="mt-10 flex flex-wrap gap-3">{actions}</div> : null}
           {more.length ? (
-            <div className="mt-16 grid gap-10">
+            <div className="mt-12 grid gap-10">
               {more.map((img) => (
                 <MapFigure
                   key={img.file}
@@ -175,7 +175,7 @@ export function InsightEmbed({ insight, ground = "sunken" }: { insight: Insight;
             Pan and zoom the {noun} here. If it does not load, open it in a new tab with the link above the frame.
           </p>
         </div>
-        <div className="mt-10 md:mt-14">
+        <div className="mt-10 md:mt-10">
           <EmbedFrame url={url} title={`Interactive ${noun}: ${insight.title}`} noun={noun} poster={poster ? poster.src : null} />
         </div>
       </div>
@@ -194,7 +194,7 @@ export function InsightProjects({ projects, ground = "paper" }: { projects: Proj
         <h2 id="insight-projects-title" className="sc-display text-t-2xl md:text-t-3xl" data-sc-in>
           {single ? "The project behind it" : "The projects behind it"}
         </h2>
-        <ul className="mt-10 border-b border-hairline md:mt-14" data-sc-in data-sc-stagger="60">
+        <ul className="mt-10 border-b border-hairline md:mt-10" data-sc-in data-sc-stagger="60">
           {projects.map((p) => {
             const img = resolveImage(p.images[0]);
             return (
@@ -249,7 +249,7 @@ export function MoreInsights({ insights, ground = "sunken" }: { insights: Insigh
   if (!insights.length) return null;
   return (
     <section aria-labelledby="more-insights-title" className={`ground-${ground}`}>
-      <div className="mx-auto max-w-site px-gutter py-[clamp(4rem,7vw,7rem)]">
+      <div className="mx-auto max-w-site px-gutter py-[clamp(2rem,3.5vw,3.25rem)]">
         <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
           <h2 id="more-insights-title" className="sc-display text-t-xl md:text-t-2xl">
             More insights

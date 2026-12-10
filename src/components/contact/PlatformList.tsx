@@ -13,7 +13,7 @@ export function PlatformList({ solutions }: { solutions: Solution[] }) {
   return (
     <section aria-labelledby="platforms-title" className="ground-sunken relative isolate overflow-clip">
       <ContourField seed={31} peaks={2} rings={8} className="absolute -bottom-1/4 -left-[12%] -z-10 h-[90%] w-[55%] text-[color:var(--data)] opacity-[0.1]" />
-      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,6vw,7rem)] gap-y-12 px-gutter py-section lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
+      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,6vw,7rem)] gap-y-10 px-gutter py-section lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)]">
         <div data-sc-in className="lg:sticky lg:top-[calc(var(--header-h)+2rem)] lg:self-start">
           <h2 id="platforms-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl">
             Want to see a platform first?

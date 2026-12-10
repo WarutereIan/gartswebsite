@@ -324,7 +324,7 @@ export function EnquiryForm({
       </fieldset>
 
       {/* Details --------------------------------------------------------- */}
-      <fieldset className="m-0 mt-16 min-w-0 border-0 p-0 md:mt-20">
+      <fieldset className="m-0 mt-12 min-w-0 border-0 p-0 md:mt-14">
         <legend className="p-0">
           <h2 className="sc-display text-t-2xl">Your details</h2>
         </legend>
@@ -461,7 +461,7 @@ export function EnquiryForm({
 
       {/* Result of a failed send: honest, with the typed text kept. ----------- */}
       {phase === "unavailable" || phase === "failed" ? (
-        <div ref={resultRef} tabIndex={-1} role="alert" className="mt-12 rounded-md border border-ink/40 bg-surface p-6 shadow-e1 outline-none md:p-8">
+        <div ref={resultRef} tabIndex={-1} role="alert" className="mt-10 rounded-md border border-ink/40 bg-surface p-6 shadow-e1 outline-none md:p-8">
           <h3 className="text-t-lg font-semibold">
             {phase === "unavailable" ? "Online sending is unavailable right now" : "Your enquiry could not be sent"}
           </h3>

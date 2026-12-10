@@ -67,7 +67,7 @@ export function ContactBlock() {
           {CTA.conversation.label}
         </h2>
 
-        <div className="mt-12 grid gap-x-[clamp(2.5rem,6vw,7rem)] gap-y-14 md:mt-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <div className="mt-10 grid gap-x-[clamp(2.5rem,6vw,7rem)] gap-y-10 md:mt-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div>
             <h3 className="font-display text-t-xl leading-tight">Rather write or call?</h3>
             <FactList items={facts} className="mt-6 max-w-[30rem]" />

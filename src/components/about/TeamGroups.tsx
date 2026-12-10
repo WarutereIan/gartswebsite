@@ -66,19 +66,19 @@ export function TeamGroups({ team }: { team: TeamMember[] }) {
   if (!groups.length) return null;
   return (
     <section className="ground-paper" aria-label="Team profiles">
-      <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(3rem,6vw,6rem)]">
+      <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(1.5rem,2.5vw,2.75rem)]">
         {groups.map((g) => {
           const lead = g.key === "leadership";
           return (
-            <section key={g.key} aria-labelledby={`team-${g.key}`} className="mt-16 first:mt-0 md:mt-24">
+            <section key={g.key} aria-labelledby={`team-${g.key}`} className="mt-12 first:mt-0 md:mt-16">
               <h2 id={`team-${g.key}`} className="sc-label border-b border-hairline-strong pb-3">
                 {g.title}
               </h2>
               <ul
                 className={
                   lead
-                    ? "mt-10 grid gap-x-[clamp(2rem,5vw,5rem)] gap-y-14 lg:grid-cols-2"
-                    : "mt-10 grid grid-cols-2 gap-x-6 gap-y-12 sm:grid-cols-3 lg:grid-cols-4"
+                    ? "mt-10 grid gap-x-[clamp(2rem,5vw,5rem)] gap-y-10 lg:grid-cols-2"
+                    : "mt-10 grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-4"
                 }
                 data-sc-in
                 data-sc-stagger="60"

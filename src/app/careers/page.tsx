@@ -68,7 +68,7 @@ export default function CareersPage() {
 
       {org.careers.length ? (
         <section className="ground-paper" aria-labelledby="roles-title">
-          <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(3rem,6vw,6rem)]">
+          <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(1.5rem,2.5vw,2.75rem)]">
             <div className="grid gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-end">
               <h2 id="roles-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl" data-sc-in>
                 Ways to work with us
@@ -77,7 +77,7 @@ export default function CareersPage() {
                 {sentence(plural(org.careers.length, "role"))}, each engaged on a project basis. Choose the one closest to your experience and tell us your sector.
               </p>
             </div>
-            <ul className="mt-12 border-b border-hairline md:mt-16">
+            <ul className="mt-10 border-b border-hairline md:mt-12">
               {org.careers.map((r) => (
                 <li
                   key={r.title}
@@ -104,7 +104,7 @@ export default function CareersPage() {
       ) : null}
 
       <section className="ground-brand" aria-labelledby="apply-title">
-        <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-12 px-gutter py-section lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-10 px-gutter py-section lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div>
             <h2 id="apply-title" className="sc-display max-w-[12ch] text-t-2xl md:text-t-3xl" data-sc-in>
               How to apply

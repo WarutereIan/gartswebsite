@@ -64,7 +64,7 @@ export function Disciplines({
 
   return (
     <section className="ground-paper" aria-labelledby="disciplines-title">
-      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-14 px-gutter pb-section pt-[clamp(3rem,6vw,6rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-10 px-gutter pb-section pt-[clamp(1.5rem,2.5vw,2.75rem)] lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <div className="lg:sticky lg:top-[calc(var(--header-h)+2.5rem)] lg:self-start">
           <h2 id="disciplines-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl" data-sc-in>
             One organisation, four disciplines
@@ -165,11 +165,11 @@ export function ThreeThings({
         <h2 id="three-things-title" className="sc-display max-w-[20ch] text-t-2xl md:text-t-3xl" data-sc-in>
           Three things the record shows
         </h2>
-        <ol className="mt-12 border-b border-hairline md:mt-16">
+        <ol className="mt-10 border-b border-hairline md:mt-12">
           {rows.map((r) => (
             <li
               key={r.evidenceLabel}
-              className="grid gap-x-[clamp(2rem,6vw,7rem)] gap-y-6 border-t border-hairline py-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:py-14"
+              className="grid gap-x-[clamp(2rem,6vw,7rem)] gap-y-6 border-t border-hairline py-10 lg:grid-cols-[minmax(0,6fr)_minmax(0,6fr)] lg:py-10"
               data-sc-in
             >
               <div>

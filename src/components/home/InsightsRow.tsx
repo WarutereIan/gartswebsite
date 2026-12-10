@@ -17,7 +17,7 @@ export function InsightsRow() {
 
   return (
     <section id="insights" aria-labelledby="insights-title" className="ground-paper">
-      <div className="mx-auto grid max-w-site gap-x-[clamp(2rem,5vw,5rem)] gap-y-12 px-gutter py-section lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+      <div className="mx-auto grid max-w-site gap-x-[clamp(2rem,5vw,5rem)] gap-y-10 px-gutter py-section lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
         <div>
           <p className="sc-label text-accent-text">Insights</p>
           <h2 id="insights-title" className="sc-display mt-4 max-w-[14ch] text-t-2xl md:text-t-3xl">

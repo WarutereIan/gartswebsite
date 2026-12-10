@@ -68,6 +68,9 @@
   --sc-leading-tight: 1.12;
 
   --sc-maxw: 88rem;
+  /* Section padding, much tighter than the engine's 4.5-11rem: 36px on a phone, about 58px at
+     1440, 64px at most. Two neighbouring sections put twice this between their content. */
+  --sc-section: clamp(2.25rem, 4vw, 4rem);
   --sc-r-sm: 4px;
   --sc-r-md: 8px;
   --sc-r-lg: 14px;
@@ -145,6 +148,16 @@
    nowrap utility still wins). Progressive: browsers without it keep the default wrap. */
 @layer base {
   :where(p, li, dd, figcaption) { text-wrap: pretty; }
+  /* Body paragraphs are justified, with hyphenation so narrow columns don't open wide gaps
+     between words. Scope: paragraphs and the list items of long-form prose, at body size. Left
+     alone: headings, ledes and other large text (few words a line, so gaps would show), fact
+     lists (dd), captions, centred or right-aligned containers, and balanced text. The last line
+     of a block stays flush left, so one-line labels and meta lines are unaffected. text-wrap:
+     pretty is switched off here: it shortens earlier lines to save the last, which justification
+     then turns into gaps. */
+  :where(p, blockquote, .prose-garts li) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; text-wrap: wrap; }
+  :where(p, blockquote, .prose-garts li):where(.text-balance, .sc-label, .sc-lede, .type-lead, .sc-display, .font-display, [class*="text-t-lg"], [class*="text-t-xl"], [class*="text-t-2xl"], [class*="text-t-3xl"], [class*="text-t-4xl"]),
+  :where(.text-center, .text-right) :where(p, blockquote, li) { text-align: inherit; hyphens: manual; -webkit-hyphens: manual; text-wrap: pretty; }
 }
 
 /* Type roles ---------------------------------------------------------------

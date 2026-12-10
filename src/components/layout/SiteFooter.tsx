@@ -16,8 +16,8 @@ export function SiteFooter() {
   return (
     <footer className="ground-navy relative isolate overflow-hidden">
       <ContourField className="absolute -right-40 -top-24 -z-10 h-[38rem] w-[60rem] text-[color:var(--data)] opacity-[0.16]" seed={7} />
-      <div className="mx-auto max-w-site px-gutter pb-10 pt-20">
-        <div className="grid gap-12 border-b border-hairline pb-14 lg:grid-cols-[1.1fr_2fr]">
+      <div className="mx-auto max-w-site px-gutter pb-10 pt-14">
+        <div className="grid gap-12 border-b border-hairline pb-10 lg:grid-cols-[1.1fr_2fr]">
           <div>
             <Wordmark inverse alt="GARTS, GeoAnalytics Research & Technology Solutions" className="wordmark-fit" />
             <p className="mt-6 max-w-measure-display font-display text-t-xl leading-[1.15]">{SITE.tagline}</p>
@@ -42,7 +42,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="grid gap-10 py-12 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-10 py-10 md:grid-cols-2 lg:grid-cols-3">
           <address className="not-italic">
             <p className="sc-label">Write</p>
             <a href={`mailto:${org.contact.email}`} className="link-line mt-2 inline-block max-w-full text-t-lg">

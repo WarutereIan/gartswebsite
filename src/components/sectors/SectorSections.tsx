@@ -41,7 +41,7 @@ export function SectorHero({
           className="absolute -left-[8%] top-0 h-full w-[80%] text-[color:var(--data)] opacity-[0.12]"
         />
       </div>
-      <div className="mx-auto max-w-site px-gutter pb-16 md:pb-24">
+      <div className="mx-auto max-w-site px-gutter pb-12 md:pb-16">
         <Breadcrumbs
           items={[
             { name: "Sectors", path: "/sectors" },
@@ -199,7 +199,7 @@ export function SectorCapabilities({ sector }: { sector: Sector }) {
             Each links to the full capability: what it covers, the services and deliverables, and the methods we use.
           </p>
         </div>
-        <ul className="mt-12 border-b border-hairline md:mt-16" data-sc-in data-sc-stagger="60">
+        <ul className="mt-10 border-b border-hairline md:mt-12" data-sc-in data-sc-stagger="60">
           {capabilities.map((c) => (
             <li key={c.slug} className="group relative border-t border-hairline">
               <div className="grid gap-3 py-7 md:grid-cols-12 md:gap-x-10 md:py-9">
@@ -255,7 +255,7 @@ export function SectorProjects({ sector, projects }: { sector: Sector; projects:
         </div>
 
         {lead && leadImg ? (
-          <article className="group relative mt-12 grid gap-8 md:mt-16 lg:grid-cols-12 lg:items-center lg:gap-x-10">
+          <article className="group relative mt-10 grid gap-8 md:mt-12 lg:grid-cols-12 lg:items-center lg:gap-x-10">
             <SectorFrame
               image={leadImg}
               ratio={isScreen(leadImg) ? 16 / 10 : 3 / 2}
@@ -284,12 +284,12 @@ export function SectorProjects({ sector, projects }: { sector: Sector; projects:
         ) : null}
 
         {pair.length ? (
-          <div className={clsx("mt-16 grid gap-x-10 gap-y-14 md:mt-20", pair.length > 1 && "sm:grid-cols-2")} data-sc-in data-sc-stagger="80">
+          <div className={clsx("mt-12 grid gap-x-10 gap-y-10 md:mt-14", pair.length > 1 && "sm:grid-cols-2")} data-sc-in data-sc-stagger="80">
             {pair.map((p, i) => (
               <SectorProjectCard
                 key={p.slug}
                 project={p}
-                className={clsx(pair.length > 1 && i === 1 && "sm:mt-16")}
+                className={clsx(pair.length > 1 && i === 1 && "sm:mt-12")}
                 sizes="(min-width: 1024px) 40vw, (min-width: 640px) 45vw, 100vw"
               />
             ))}
@@ -297,7 +297,7 @@ export function SectorProjects({ sector, projects }: { sector: Sector; projects:
         ) : null}
 
         {rest.length ? (
-          <div className="mt-16 md:mt-24">
+          <div className="mt-12 md:mt-16">
             <h3 className="sc-label text-ink">{lead ? "Also on record" : "On record"}</h3>
             <ul className="mt-4 border-b border-hairline" data-sc-in data-sc-stagger="40">
               {rest.map((p) => (
@@ -320,7 +320,7 @@ export function SectorProjects({ sector, projects }: { sector: Sector; projects:
           </div>
         ) : null}
 
-        <div className="mt-12">
+        <div className="mt-10">
           <ButtonLink href="/work" variant="secondary" arrow>
             See all our work
           </ButtonLink>
@@ -379,7 +379,7 @@ export function SectorSolutions({ solutions }: { solutions: Solution[] }) {
             GARTS products used in this sector, each with its own page, features and ways to get started.
           </p>
         </div>
-        <div className={clsx("mt-12 grid gap-14 md:mt-16", others.length && "lg:grid-cols-12 lg:gap-x-12")}>
+        <div className={clsx("mt-10 grid gap-14 md:mt-12", others.length && "lg:grid-cols-12 lg:gap-x-12")}>
           <SolutionCard solution={lead} className={others.length ? "lg:col-span-7" : "max-w-3xl"} />
           {others.length ? (
             <ul className="self-start border-b border-hairline lg:col-span-5" data-sc-in data-sc-stagger="60">

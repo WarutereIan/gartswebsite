@@ -28,7 +28,7 @@ export function PlatformsSection() {
           intro="Alongside the consulting work, GARTS runs its own platforms: from monitoring and evaluation to marketplaces, logistics and maps."
         />
 
-        <ul className="mt-12 grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 md:mt-14" data-sc-in data-sc-stagger="50">
+        <ul className="mt-10 grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 md:mt-10" data-sc-in data-sc-stagger="50">
           {shown.map((s) => (
             <li key={s.slug} className="flex">
               <SolutionCard solution={s} cta={`Explore ${s.name}`} className="w-full has-focus-visible:outline-2 has-focus-visible:outline-offset-4 has-focus-visible:outline-accent-text" />
@@ -36,7 +36,7 @@ export function PlatformsSection() {
           ))}
         </ul>
 
-        <div className="mt-14 flex flex-wrap items-center gap-3">
+        <div className="mt-10 flex flex-wrap items-center gap-3">
           <ButtonLink href="/solutions" variant="accent">
             See all platforms
           </ButtonLink>

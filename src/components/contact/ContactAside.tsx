@@ -64,7 +64,7 @@ export function ContactAside({ details }: { details: ContactDetails }) {
         <FactList items={facts} className="mt-6" />
       </section>
 
-      <section aria-labelledby="next-title" className="mt-14" data-sc-in>
+      <section aria-labelledby="next-title" className="mt-10" data-sc-in>
         <h2 id="next-title" className="sc-display text-t-xl">
           What happens next
         </h2>

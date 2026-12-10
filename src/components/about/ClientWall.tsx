@@ -74,13 +74,13 @@ export function ClientWall({ logos, showRoles = false, id }: { logos: ClientLogo
           </p>
         </div>
         {onRecord.length ? (
-          <div className="mt-12 md:mt-16">
+          <div className="mt-10 md:mt-12">
             <h3 className="sc-label">Named on projects documented on this site</h3>
             <Wall logos={onRecord} showRoles={showRoles} />
           </div>
         ) : null}
         {others.length ? (
-          <div className="mt-12">
+          <div className="mt-10">
             <h3 className="sc-label">Also in the GARTS partner record</h3>
             <Wall logos={others} showRoles={showRoles} />
           </div>

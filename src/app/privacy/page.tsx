@@ -52,7 +52,7 @@ export default function PrivacyPage() {
       />
 
       <section className="ground-paper" aria-label="Privacy notice">
-        <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-10 px-gutter pb-section pt-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
+        <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-10 px-gutter pb-section pt-[clamp(1.5rem,2vw,2.25rem)] lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
           <aside className="lg:sticky lg:top-[calc(var(--header-h)+2.5rem)] lg:self-start">
             <p className="sc-label">
               Last updated <time dateTime={UPDATED}>{fmtDate(UPDATED)}</time>

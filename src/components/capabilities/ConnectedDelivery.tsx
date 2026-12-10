@@ -82,7 +82,7 @@ export function ConnectedDelivery({ capabilities, products }: { capabilities: Ca
           </p>
         </div>
 
-        <figure className="mt-14 md:mt-20" aria-labelledby="connected-delivery-caption">
+        <figure className="mt-10 md:mt-14" aria-labelledby="connected-delivery-caption">
           <figcaption id="connected-delivery-caption" className="sr-only">
             Connected delivery: five capabilities ({capabilities.map((c) => c.title).join(", ")}) feed two ways of
             engaging GARTS, consulting engagements and digital products. Both resolve into better decisions, better

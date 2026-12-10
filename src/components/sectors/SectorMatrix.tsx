@@ -26,7 +26,7 @@ export function SectorMatrix({ sectors }: { sectors: Sector[] }) {
         </div>
 
         {/* Wider screens: the full matrix. */}
-        <div className="mt-12 hidden md:mt-16 md:block" data-sc-in>
+        <div className="mt-10 hidden md:mt-12 md:block" data-sc-in>
           <table className="w-full border-collapse text-left">
             <caption className="sr-only">Capabilities applied in each sector</caption>
             <thead>

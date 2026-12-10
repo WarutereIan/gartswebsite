@@ -130,9 +130,18 @@ cuts, never gradients.
   `titleSize()` (`components/ui/titleSize.ts`): the largest step that wraps to two
   lines at 1024, 1280 and 1440 and three on a phone, in the hero's real width.
   Body 45 to 75 characters a line; `p`, `li`, `dd` and `figcaption` wrap `pretty`.
+- Alignment (client, 2026-12-10): body paragraphs (and long-form prose list items) are
+  justified with `hyphens: auto`, in the base layer of `globals.css`. Not justified: headings,
+  ledes and other text at `text-t-lg` or larger, labels, fact lists (`dd`), captions, balanced
+  text and anything inside a centred container. Justified text drops `text-wrap: pretty`,
+  which would otherwise widen word gaps.
 
 ### Space, radius, depth
-4px-based scale (`--sc-1 … --sc-11`), fluid section padding (`py-section`),
+4px-based scale (`--sc-1 … --sc-11`), fluid section padding (`py-section`,
+`--sc-section: clamp(2.25rem, 4vw, 4rem)`, set in `globals.css`: 36px on a phone, about 58px at
+1440; tightened on 2026-12-10 from the engine's 4.5-11rem, which left large empty bands between
+sections). Fixed `pt-[clamp(…)]` values on sections that follow a same-ground hero stay below
+the section padding,
 fluid gutters (`px-gutter`), max width 88rem (`max-w-site`). Radius 4/8/14px.
 Three elevations `shadow-e1/e2/e3`, canvas-tinted.
 

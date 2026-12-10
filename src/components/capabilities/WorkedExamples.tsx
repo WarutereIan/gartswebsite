@@ -23,7 +23,7 @@ export function WorkedExamples({ examples }: { examples: WorkedExample[] }) {
 
         <ol className="border-b border-hairline-strong">
           {examples.map((e) => (
-            <li key={e.id} className="border-t border-hairline-strong py-10 first:pt-8 md:py-12" data-sc-in>
+            <li key={e.id} className="border-t border-hairline-strong py-10 first:pt-8 md:py-10" data-sc-in>
               <article
                 aria-labelledby={`example-${e.id}`}
                 className="grid gap-x-10 md:grid-cols-[minmax(0,1fr)_minmax(0,15rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,17rem)]"

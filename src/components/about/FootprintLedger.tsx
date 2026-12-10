@@ -18,7 +18,7 @@ export function FootprintLedger({
   const max = Math.max(1, ...footprint.map((f) => f.count));
   return (
     <section className="ground-paper" aria-labelledby="footprint-title">
-      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-14 px-gutter py-section lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <div className="mx-auto grid max-w-site gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-10 px-gutter py-section lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
         <div>
           <h2 id="footprint-title" className="sc-display max-w-[14ch] text-t-2xl md:text-t-3xl" data-sc-in>
             Based in Nairobi, working across the region
@@ -28,7 +28,7 @@ export function FootprintLedger({
             {plural(footprint.length, "country", "countries")}, mostly in Eastern Africa and the Horn.
           </p>
           {stats.length ? (
-            <dl className="mt-12 grid max-w-[26rem] grid-cols-2 gap-x-8" data-sc-in data-sc-stagger="70">
+            <dl className="mt-10 grid max-w-[26rem] grid-cols-2 gap-x-8" data-sc-in data-sc-stagger="70">
               {stats.map((s) => (
                 <div key={s.label} className="flex flex-col-reverse justify-end border-t border-hairline-strong pt-4">
                   <dt className="mt-1 text-t-sm font-medium text-ink-soft">{s.label}</dt>

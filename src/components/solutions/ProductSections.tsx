@@ -29,12 +29,12 @@ const wrap = "mx-auto max-w-site px-gutter";
 export function ProductOverview({ solution }: { solution: Solution }) {
   return (
     <section className="ground-paper" style={hueVars(solution, "paper")} aria-labelledby="problem-title">
-      <div className={clsx(wrap, "pb-section pt-[clamp(4rem,8vw,7.5rem)]")}>
+      <div className={clsx(wrap, "pb-section pt-[clamp(2rem,4vw,3.5rem)]")}>
         <div data-sc-in>
           <span aria-hidden="true" className="block h-[3px] w-14 bg-[var(--hue)]" />
           <p className="sc-display mt-7 max-w-measure-display text-t-xl text-balance md:text-t-2xl">{solution.positioning}</p>
         </div>
-        <div className="mt-[clamp(4rem,9vw,8rem)] grid gap-6 lg:grid-cols-12 lg:gap-10" data-sc-in>
+        <div className="mt-[clamp(2.5rem,5.5vw,5rem)] grid gap-6 lg:grid-cols-12 lg:gap-10" data-sc-in>
           <h2 id="problem-title" className="sc-display text-t-xl md:text-t-2xl lg:col-span-4">
             The problem
           </h2>
@@ -53,7 +53,7 @@ export function ProductFeatures({ solution }: { solution: Solution }) {
   return (
     <section className="ground-paper" style={hueVars(solution, "paper")} aria-labelledby="features-title">
       <div className={clsx(wrap, "pb-section")}>
-        <div className="grid gap-10 border-t border-hairline pt-[clamp(3.5rem,7vw,6rem)] lg:grid-cols-12">
+        <div className="grid gap-10 border-t border-hairline pt-[clamp(1.75rem,3.5vw,2.75rem)] lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="lg:sticky lg:top-[calc(var(--header-h)+2.5rem)]">
               <h2 id="features-title" className="sc-display max-w-[12ch] text-t-2xl text-balance">
@@ -169,11 +169,11 @@ export function ProductProjects({ projects }: { projects: Project[] }) {
   return (
     <section className="ground-paper" aria-labelledby="projects-title">
       <div className={clsx(wrap, "pb-section")}>
-        <div className="grid gap-10 border-t border-hairline pt-[clamp(3.5rem,7vw,6rem)] lg:grid-cols-12">
+        <div className="grid gap-10 border-t border-hairline pt-[clamp(1.75rem,3.5vw,2.75rem)] lg:grid-cols-12">
           <h2 id="projects-title" className="sc-display text-t-2xl lg:col-span-4">
             Related projects
           </h2>
-          <div className="grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:col-span-8" data-sc-in data-sc-stagger="70">
+          <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:col-span-8" data-sc-in data-sc-stagger="70">
             {projects.map((p) => (
               <ProjectCard key={p.slug} project={p} sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" />
             ))}
@@ -202,7 +202,7 @@ export function DimesSuite({ current }: { current: Solution }) {
             DIMES Collect gathers data in the field, offline if needed, and syncs it to DIMES IDMS, where programmes are planned, tracked and reported. DIMES BI turns data from existing collection systems into KPI, budget and map dashboards.
           </p>
         </div>
-        <ol className="mt-14 grid gap-10 md:grid-cols-[minmax(0,0.6fr)_minmax(0,1fr)_minmax(0,1fr)] md:gap-8" data-sc-in data-sc-stagger="70">
+        <ol className="mt-10 grid gap-10 md:grid-cols-[minmax(0,0.6fr)_minmax(0,1fr)_minmax(0,1fr)] md:gap-8" data-sc-in data-sc-stagger="70">
           {suite.map((s) => {
             const here = s.slug === current.slug;
             const img = productScreens(s)[0];
@@ -323,7 +323,7 @@ export function OtherSolutions({ current }: { current: Solution }) {
             See the full portfolio<span aria-hidden="true"> &rarr;</span>
           </Link>
         </div>
-        <ul className="mt-12 grid gap-x-12 border-b border-hairline sm:grid-cols-2" data-sc-in data-sc-stagger="40">
+        <ul className="mt-10 grid gap-x-12 border-b border-hairline sm:grid-cols-2" data-sc-in data-sc-stagger="40">
           {others.map((s) => {
             // Too small for a caption: a stock stand-in photo becomes the neutral hue tile instead.
             const hero = heroImage(s);

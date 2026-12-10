@@ -59,7 +59,7 @@ export default function TeamPage() {
       <TeamGroups team={team} />
 
       <section className="ground-sunken" aria-labelledby="who-title">
-        <div className="mx-auto grid max-w-site items-center gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-12 px-gutter py-section md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+        <div className="mx-auto grid max-w-site items-center gap-x-[clamp(2.5rem,7vw,8rem)] gap-y-10 px-gutter py-section md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           {people ? (
             <FieldFrame
               image={people.image}

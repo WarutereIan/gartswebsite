@@ -39,7 +39,7 @@ export function WorkGrid() {
           intro={`${sentence(plural(total, "project"))} documented on this site, ${num(featured.length)} of them written up as featured case studies, from baselines and evaluations to data systems and digital marketplaces.`}
         />
 
-        <ul className="mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 md:mt-14" data-sc-in data-sc-stagger="50">
+        <ul className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 md:mt-10" data-sc-in data-sc-stagger="50">
           {shown.map((p) => (
             <li key={p.slug} className="flex">
               <ProjectCard
@@ -54,7 +54,7 @@ export function WorkGrid() {
           ))}
         </ul>
 
-        <div className="mt-14 flex justify-center">
+        <div className="mt-10 flex justify-center">
           <ButtonLink href="/work">See all {total} projects</ButtonLink>
         </div>
       </div>

@@ -75,7 +75,7 @@ export function CapabilityProblems({ capability, images }: { capability: Capabil
               sizes="(min-width: 1024px) 30vw, 100vw"
               ratio={isScreen(side) ? 16 / 10 : 4 / 3}
               position={isScreen(side) ? "top" : "center"}
-              className="mt-12 hidden lg:block"
+              className="mt-10 hidden lg:block"
               parallax={0.5}
             />
           ) : null}
@@ -132,7 +132,7 @@ export function CapabilityServices({ capability }: { capability: Capability }) {
         <h2 id="services-title" className="sc-display max-w-[16ch] text-t-2xl md:text-t-3xl" data-sc-in>
           Services and what you receive
         </h2>
-        <div className="mt-12 grid gap-14 md:mt-16 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:gap-16">
+        <div className="mt-10 grid gap-14 md:mt-12 lg:grid-cols-[minmax(0,8fr)_minmax(0,4fr)] lg:gap-16">
           {capability.services.length ? (
             <dl className="border-b border-hairline">
               {capability.services.map((s, i) => (
@@ -237,24 +237,24 @@ export function CapabilitySolutions({ solutions }: { solutions: Solution[] }) {
           <p className="sc-body mt-5 max-w-measure">GARTS platforms where this capability is put into practice, each with its own page.</p>
         </div>
         {n === 1 ? (
-          <div className="mt-12 max-w-2xl md:mt-16" data-sc-in>
+          <div className="mt-10 max-w-2xl md:mt-12" data-sc-in>
             <SolutionCard solution={solutions[0]} />
           </div>
         ) : staggered ? (
-          <div className="mt-12 grid gap-14 sm:grid-cols-2 sm:gap-x-10 md:mt-16 lg:gap-x-16">
+          <div className="mt-10 grid gap-14 sm:grid-cols-2 sm:gap-x-10 md:mt-12 lg:gap-x-16">
             <div className="flex flex-col gap-14" data-sc-in data-sc-stagger="60">
               {left.map((s) => (
                 <SolutionCard key={s.slug} solution={s} />
               ))}
             </div>
-            <div className="flex flex-col gap-14 sm:pt-24" data-sc-in data-sc-stagger="60">
+            <div className="flex flex-col gap-14 sm:pt-16" data-sc-in data-sc-stagger="60">
               {right.map((s) => (
                 <SolutionCard key={s.slug} solution={s} />
               ))}
             </div>
           </div>
         ) : (
-          <div className="mt-12 grid gap-x-10 gap-y-14 sm:grid-cols-2 md:mt-16 lg:grid-cols-3" data-sc-in data-sc-stagger="60">
+          <div className="mt-10 grid gap-x-10 gap-y-10 sm:grid-cols-2 md:mt-12 lg:grid-cols-3" data-sc-in data-sc-stagger="60">
             {solutions.map((s, i) => (
               <SolutionCard key={s.slug} solution={s} className={clsx(n % 2 === 1 && i === n - 1 && "sm:max-lg:col-span-2 sm:max-lg:w-1/2")} />
             ))}
@@ -291,7 +291,7 @@ export function CapabilityProjects({ capability, projects }: { capability: Capab
         </div>
         {n ? (
           <div
-            className={clsx("mt-12 grid gap-x-8 gap-y-14 sm:grid-cols-2 md:mt-16", threeCol && "lg:grid-cols-3")}
+            className={clsx("mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 md:mt-12", threeCol && "lg:grid-cols-3")}
             data-sc-in
             data-sc-stagger="60"
           >
@@ -306,7 +306,7 @@ export function CapabilityProjects({ capability, projects }: { capability: Capab
           </div>
         ) : null}
         {entries.length ? (
-          <div className={clsx("grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,9fr)] lg:gap-10", n ? "mt-16 md:mt-20" : "mt-12 md:mt-16")}>
+          <div className={clsx("grid gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,9fr)] lg:gap-10", n ? "mt-12 md:mt-14" : "mt-10 md:mt-12")}>
             <h3 className="sc-label lg:pt-6">{n ? "Also on record" : "On record"}</h3>
             <ul className="border-b border-hairline-strong" data-sc-in data-sc-stagger="60">
               {entries.map((p) => {
@@ -360,7 +360,7 @@ export function CapabilityInsights({ capability, insights }: { capability: Capab
             All insights <span aria-hidden="true">&rarr;</span>
           </Link>
         </div>
-        <ul className="mt-12 grid gap-x-12 border-b border-hairline md:mt-14 lg:grid-cols-2" data-sc-in data-sc-stagger="60">
+        <ul className="mt-10 grid gap-x-12 border-b border-hairline md:mt-10 lg:grid-cols-2" data-sc-in data-sc-stagger="60">
           {insights.map((i) => {
             const img = resolveImage(i.images[0]);
             const year = i.date?.slice(0, 4);
@@ -416,7 +416,7 @@ export function OtherCapabilities({ current }: { current: string }) {
   const others = getCapabilities().filter((c) => c.slug !== current);
   return (
     <nav aria-labelledby="other-capabilities-title" className="ground-paper">
-      <div className="mx-auto max-w-site px-gutter py-16 md:py-20">
+      <div className="mx-auto max-w-site px-gutter py-12 md:py-14">
         <h2 id="other-capabilities-title" className="sc-label">
           Other capabilities
         </h2>

@@ -25,7 +25,7 @@ export function CapabilityGrid() {
           intro="Most engagements draw on more than one. Each links to its services, platforms and project record."
         />
 
-        <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 md:mt-14" data-sc-in data-sc-stagger="50">
+        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 md:mt-10" data-sc-in data-sc-stagger="50">
           {capabilities.map((c) => (
             <li key={c.slug} className={CARD}>
               <span aria-hidden="true" className="relative block size-12 overflow-hidden rounded-sm border border-hairline bg-canvas">

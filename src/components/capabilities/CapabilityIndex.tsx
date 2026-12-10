@@ -13,7 +13,7 @@ export function CapabilityIndex({ capabilities }: { capabilities: Capability[] }
         <h2 id="capability-index-title" className="sc-display max-w-[18ch] text-t-2xl md:text-t-3xl" data-sc-in>
           What each capability covers
         </h2>
-        <ul className="mt-12 border-b border-hairline md:mt-16">
+        <ul className="mt-10 border-b border-hairline md:mt-12">
           {capabilities.map((c, i) => {
             const img = resolveImage(c.images[0]);
             const shown = c.services.slice(0, 4);
@@ -21,7 +21,7 @@ export function CapabilityIndex({ capabilities }: { capabilities: Capability[] }
             return (
               <li
                 key={c.slug}
-                className="grid gap-6 border-t border-hairline py-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,5fr)_minmax(0,3fr)] lg:py-14"
+                className="grid gap-6 border-t border-hairline py-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,5fr)_minmax(0,3fr)] lg:py-10"
                 data-sc-in
               >
                 <h3 className="sc-display text-t-xl md:text-t-2xl">

@@ -9,7 +9,7 @@ export function AboutNext({ current, title = "More about GARTS" }: { current: st
   const items = ABOUT_NAV.filter((i) => i.href !== current);
   return (
     <section className="ground-paper" aria-labelledby="about-next-title">
-      <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(3.5rem,7vw,7rem)]">
+      <div className="mx-auto max-w-site px-gutter pb-section pt-[clamp(1.75rem,3.5vw,3.25rem)]">
         <div className="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)]">
           <h2 id="about-next-title" className="sc-display text-t-xl md:text-t-2xl">
             {title}

@@ -69,7 +69,7 @@ export default function ApproachPage() {
               </blockquote>
               <p className="mt-6 type-body-sm text-ink-soft">From the GARTS organisation profile.</p>
               {practices.length ? (
-                <ul className="mt-12 border-b border-hairline" aria-label="Quality assurance in research and fieldwork">
+                <ul className="mt-10 border-b border-hairline" aria-label="Quality assurance in research and fieldwork">
                   {practices.map((q) => (
                     <li key={q.title} className="grid gap-x-8 gap-y-2 border-t border-hairline py-6 md:grid-cols-[minmax(0,12rem)_minmax(0,1fr)]">
                       <h3 className="text-t-lg font-semibold leading-snug">{q.title}</h3>

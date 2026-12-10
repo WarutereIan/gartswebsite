@@ -91,7 +91,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Sear
       </PageHero>
 
       <div className="ground-paper">
-        <div className="mx-auto grid max-w-site grid-cols-1 gap-x-[clamp(3rem,7vw,8rem)] gap-y-20 px-gutter pb-section pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(17rem,23rem)] lg:pt-8">
+        <div className="mx-auto grid max-w-site grid-cols-1 gap-x-[clamp(3rem,7vw,8rem)] gap-y-14 px-gutter pb-section pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(17rem,23rem)] lg:pt-8">
           <EnquiryForm
             key={`${intent}|${solution?.slug ?? ""}|${topic}|${status ?? ""}`}
             initialIntent={intent}

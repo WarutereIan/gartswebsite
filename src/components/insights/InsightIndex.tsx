@@ -78,7 +78,7 @@ export function InsightIndex({ items, kinds }: { items: InsightItem[]; kinds: Ki
       {lead ? <LeadInsight item={lead} label="Latest" /> : null}
 
       {years.length ? (
-        <div className="mt-[clamp(4rem,7vw,7rem)]">
+        <div className="mt-[clamp(2.5rem,4.5vw,4.25rem)]">
           {years.map((g) => (
             <section
               key={g.year}
@@ -122,7 +122,7 @@ function KindButton({ pressed, onClick, label, count }: { pressed: boolean; onCl
 
 function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
   return (
-    <article className="group relative mt-10 grid gap-x-[clamp(2rem,5vw,5rem)] gap-y-8 md:mt-14 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-end">
+    <article className="group relative mt-10 grid gap-x-[clamp(2rem,5vw,5rem)] gap-y-8 md:mt-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-end">
       <div className="relative aspect-[16/10] overflow-hidden rounded-md border border-hairline bg-surface">
         {item.image ? (
           <Image

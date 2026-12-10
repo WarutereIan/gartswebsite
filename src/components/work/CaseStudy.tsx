@@ -80,20 +80,20 @@ export function CaseHero({ project, thin }: { project: Project; thin: boolean })
       <div className="pointer-events-none absolute inset-0 -z-10" data-sc-parallax="-0.08">
         <ContourField seed={slugSeed(project.slug)} className="absolute -right-[12%] top-0 h-full w-[80%] text-[color:var(--data)] opacity-[0.12]" />
       </div>
-      <div className="mx-auto max-w-site px-gutter pb-14 md:pb-20">
+      <div className="mx-auto max-w-site px-gutter pb-10 md:pb-14">
         <Breadcrumbs
           items={[
             { name: "Our work", path: "/work" },
             { name: project.title, path: `/work/${project.slug}` },
           ]}
         />
-        <p className="sc-label mt-10 md:mt-14">
+        <p className="sc-label mt-10 md:mt-10">
           {thin ? "Project record" : "Case study"}
           <span aria-hidden="true"> / </span>
           {PROJECT_TYPE_LABEL[project.type]}
         </p>
         <h1 className={clsx("sc-display mt-5 leading-[1.1]", caseTitle(project.title))}>{project.title}</h1>
-        <div className="mt-10 grid gap-10 md:mt-14 lg:grid-cols-12 lg:gap-x-12">
+        <div className="mt-10 grid gap-10 md:mt-10 lg:grid-cols-12 lg:gap-x-12">
           <p className="sc-lede max-w-measure-caption text-ink-soft lg:col-span-5">{project.summary}</p>
           <div className="lg:col-span-7 lg:col-start-6 xl:col-span-6 xl:col-start-7">
             <h2 className="sr-only">Project details</h2>
@@ -125,7 +125,7 @@ function NarrativeFigure({ image }: { image: ResolvedImage }) {
         ratio={isScreen(image) ? undefined : Math.min(image.width / image.height, 16 / 9)}
         reveal
         parallax={isScreen(image) ? 0 : 0.5}
-        className="my-14 md:my-20"
+        className="my-10 md:my-14"
       />
     );
   }
@@ -136,7 +136,7 @@ function NarrativeFigure({ image }: { image: ResolvedImage }) {
       sizes="(min-width: 768px) 26rem, 90vw"
       ratio={Math.max(image.width / image.height, 0.78)}
       parallax={0.4}
-      className="my-14 w-full sm:ml-[12%] sm:w-[72%] md:my-20 lg:ml-[34%] lg:w-[46%]"
+      className="my-10 w-full sm:ml-[12%] sm:w-[72%] md:my-14 lg:ml-[34%] lg:w-[46%]"
     />
   );
 }
@@ -208,7 +208,7 @@ export function CaseNarrative({
 
   return (
     <section className="ground-paper" aria-label={thin ? "About this project" : "Case study"}>
-      <div className={clsx("mx-auto max-w-site px-gutter pb-section", afterFigure ? "pt-16 md:pt-24" : thin ? "pt-4" : "pt-8 md:pt-12")}>
+      <div className={clsx("mx-auto max-w-site px-gutter pb-section", afterFigure ? "pt-12 md:pt-16" : thin ? "pt-4" : "pt-8 md:pt-10")}>
         <div className="grid gap-10 lg:grid-cols-[12rem_minmax(0,1fr)] lg:gap-x-16 xl:grid-cols-[14rem_minmax(0,1fr)] xl:gap-x-24">
           {thin ? (
             <aside aria-label="About this record">
@@ -236,7 +236,7 @@ export function CaseNarrative({
           <div className="min-w-0 max-w-[58rem]">
             {chapters.map((c, i) => (
               <div key={c.id}>
-                <h2 id={c.id} className={clsx("sc-display scroll-mt-[calc(var(--header-h)+2rem)] text-t-xl md:text-t-2xl", i > 0 && "mt-16 md:mt-24")} data-sc-in>
+                <h2 id={c.id} className={clsx("sc-display scroll-mt-[calc(var(--header-h)+2rem)] text-t-xl md:text-t-2xl", i > 0 && "mt-12 md:mt-16")} data-sc-in>
                   {c.title}
                 </h2>
                 <div className="mt-6 md:mt-8">
@@ -255,7 +255,7 @@ export function CaseNarrative({
 
 function FigurePair({ images }: { images: ResolvedImage[] }) {
   return (
-    <div className="mt-16 grid gap-10 sm:grid-cols-12 sm:gap-x-8 md:mt-24">
+    <div className="mt-12 grid gap-10 sm:grid-cols-12 sm:gap-x-8 md:mt-16">
       {images.map((img, i) => (
         <WorkFrame
           key={img.src}
@@ -264,7 +264,7 @@ function FigurePair({ images }: { images: ResolvedImage[] }) {
           sizes="(min-width: 640px) 45vw, 100vw"
           ratio={i % 2 === 0 ? 4 / 5 : 4 / 3}
           parallax={0.35}
-          className={clsx(i % 2 === 0 ? "sm:col-span-5" : "sm:col-span-7 sm:mt-24")}
+          className={clsx(i % 2 === 0 ? "sm:col-span-5" : "sm:col-span-7 sm:mt-16")}
         />
       ))}
     </div>
@@ -316,7 +316,7 @@ export function CaseFigures({ facts, compact = false }: { facts: KeyFact[]; comp
   if (compact) {
     return (
       <section className="ground-paper" aria-labelledby="figures">
-        <div className="mx-auto max-w-site px-gutter pb-16">
+        <div className="mx-auto max-w-site px-gutter pb-12">
           <div className="max-w-[58rem] lg:ml-[16rem] xl:ml-[20rem]">
             <h2 id="figures" className="sc-display scroll-mt-[calc(var(--header-h)+2rem)] text-t-xl">
               Key facts
@@ -329,7 +329,7 @@ export function CaseFigures({ facts, compact = false }: { facts: KeyFact[]; comp
   }
   return (
     <section className="ground-sunken" aria-labelledby="figures">
-      <div className="mx-auto grid max-w-site gap-10 px-gutter py-[clamp(4rem,7vw,7.5rem)] lg:grid-cols-12 lg:gap-x-12">
+      <div className="mx-auto grid max-w-site gap-10 px-gutter py-[clamp(2rem,3.5vw,3.5rem)] lg:grid-cols-12 lg:gap-x-12">
         <h2 id="figures" className="sc-display scroll-mt-[calc(var(--header-h)+2rem)] max-w-[10ch] text-t-2xl lg:col-span-3" data-sc-in>
           The project in figures
         </h2>
@@ -363,7 +363,7 @@ function RuledList({ items, columns = 1 }: { items: string[]; columns?: 1 | 2 })
 }
 
 /** Top padding for a section that follows another on the same ground: half a section, so the gap is not doubled. */
-const SAME_GROUND_TOP = "pt-[clamp(2.5rem,4.5vw,5.5rem)]";
+const SAME_GROUND_TOP = "pt-[clamp(1.5rem,2vw,2.5rem)]";
 
 export function CaseMethods({ project, sameGround = false }: { project: Project; sameGround?: boolean }) {
   const methods = project.methods ?? [];
@@ -377,7 +377,7 @@ export function CaseMethods({ project, sameGround = false }: { project: Project;
         <h2 id="methods" className="sc-display scroll-mt-[calc(var(--header-h)+2rem)] text-t-2xl" data-sc-in>
           {heading}
         </h2>
-        <div className="mt-12 grid gap-14 md:mt-16 lg:grid-cols-12 lg:gap-x-12">
+        <div className="mt-10 grid gap-14 md:mt-12 lg:grid-cols-12 lg:gap-x-12">
           {methods.length ? (
             <div className={deliverables.length ? "lg:col-span-7" : "lg:col-span-9"}>
               {deliverables.length ? <h3 className="sc-label mb-4 text-ink">Methods and tools</h3> : null}
@@ -431,12 +431,12 @@ export function CaseRelated({ projects, sameGround = false }: { projects: Projec
           </Link>
         </div>
         {projects.length ? (
-          <div className="mt-12 grid gap-14 md:mt-16 md:grid-cols-12 md:gap-x-8" data-sc-in data-sc-stagger="60">
+          <div className="mt-10 grid gap-14 md:mt-12 md:grid-cols-12 md:gap-x-8" data-sc-in data-sc-stagger="60">
             {projects.map((p, i) => (
               <ProjectCard
                 key={p.slug}
                 project={p}
-                className={clsx(i === 0 ? "md:col-span-6" : "md:col-span-3", i === 2 && "md:mt-20")}
+                className={clsx(i === 0 ? "md:col-span-6" : "md:col-span-3", i === 2 && "md:mt-14")}
                 sizes={i === 0 ? "(min-width: 768px) 45vw, 100vw" : "(min-width: 768px) 22vw, 100vw"}
               />
             ))}

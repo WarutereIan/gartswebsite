@@ -30,8 +30,8 @@ export function HomeHero() {
         <ContourField seed={21} peaks={3} rings={10} className="absolute -left-[8%] top-[4%] h-[96%] w-[72%] text-[color:var(--data)] opacity-[0.14]" />
       </div>
 
-      <div className="mx-auto max-w-site px-gutter pb-[clamp(3.5rem,8vw,6.5rem)] pt-[calc(var(--header-h)+clamp(2.5rem,6vw,5.5rem))]">
-        <div className="grid items-center gap-x-[clamp(2rem,5vw,5rem)] gap-y-12 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
+      <div className="mx-auto max-w-site px-gutter pb-[clamp(1.75rem,4vw,3rem)] pt-[calc(var(--header-h)+clamp(1.75rem,4vw,3.75rem))]">
+        <div className="grid items-center gap-x-[clamp(2rem,5vw,5rem)] gap-y-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
           <div>
             <p className="sc-label text-accent-text">
               {PRACTICE_AREAS.map((a, i) => (
