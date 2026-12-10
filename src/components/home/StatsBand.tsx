@@ -1,7 +1,7 @@
 import { getCountryFootprint, getOrganisation, getProjects, getSectors, getSolutions } from "@/lib/content";
 
 /**
- * The figures band on the accent ground. Every number is counted from the
+ * The figures band on the logo blue (the brand ground), between the navy hero and the paper intro. Every number is counted from the
  * content files at build time, except the clients figure, which is GARTS's own
  * published figure and says so in the line beneath. No founding year is on
  * record, so there is no years-of-practice figure.
@@ -19,7 +19,7 @@ export function StatsBand() {
   ];
 
   return (
-    <section aria-label="GARTS Africa in figures" className="home-stats">
+    <section aria-label="GARTS Africa in figures" className="home-stats ground-brand">
       <div className="mx-auto max-w-site px-gutter py-[clamp(2.75rem,5vw,4rem)]">
         <dl className="home-stats__grid grid grid-cols-2 gap-x-6 gap-y-9 lg:grid-cols-5">
           {figures.map((f) => (

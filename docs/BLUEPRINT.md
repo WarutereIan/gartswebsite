@@ -71,7 +71,7 @@ white tinted toward the logo blue.
 | paper-2 | `#e8edf3` | sunken paper ground |
 | brand | `#085196` | the logo blue: primary dark ground; primary buttons on paper |
 | navy | `#112b49` | navy of the logo hue: secondary dark ground; hero, approach, footer. `navy-ink` `#0a1e36` is the text colour on azure fills |
-| azure | `#2a9df0` | the globe highlight, the one accent: fills, the figures band, buttons on navy |
+| azure | `#2a9df0` | the globe highlight, the one accent: fills and buttons on navy |
 | azure-light / azure-pale | `#8fcbf6` / `#b9def9` | accent text on navy / on brand |
 | GARTS blue | `#085196` / `#5aa2e6` on navy | accent text on paper (7.4:1) and the data colour: maps, charts, contour line work |
 | ink | `#0f1722` | text on paper |
@@ -157,7 +157,7 @@ consultancy homepage in GARTS's grounds and type, components in
    only h1 "Turning knowledge into action.", the lede, See our work (accent)
    and Start a conversation, the location line, and the survey lens photograph
    (the LCP image, `fetchPriority="high"`).
-2. `StatsBand` (azure): five figures, two per row below lg. Projects, countries,
+2. `StatsBand` (brand): five figures, two per row below lg. Projects, countries,
    sectors and digital solutions are counted from the content files; clients is
    the published `organisation.stats` figure, and the band says so.
 3. `WhoWeAreIntro` (`#who-we-are`): tagline as h2, the About lede and one

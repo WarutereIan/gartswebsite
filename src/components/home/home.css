@@ -55,18 +55,7 @@ html:not(.js) .atlas-lens__live { display: none; }
 }
 
 /* ---------------------------------------------------------- figures band -- */
-/* The one accent ground: the globe's azure with navy ink (5.7:1). Roles are restated
-   so shared utilities (hairlines, focus ring) read correctly on it. */
-.home-stats {
-  --sc-canvas: var(--g-azure);
-  --sc-ink: var(--g-navy-ink);
-  --sc-ink-soft: var(--g-navy-ink);
-  --accent-text: var(--g-navy-ink);
-  --sc-hairline: color-mix(in oklab, var(--g-navy-ink) 18%, transparent);
-  --sc-hairline-strong: color-mix(in oklab, var(--g-navy-ink) 30%, transparent);
-  background: var(--sc-canvas);
-  color: var(--sc-ink);
-}
+/* Colours come from .ground-brand (the logo blue) on the section itself. */
 /* Five figures, two per row below lg: the odd one out takes the full row. */
 @media (max-width: 63.99rem) {
   .home-stats__grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
