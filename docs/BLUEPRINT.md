@@ -70,7 +70,7 @@ white tinted toward the logo blue.
 | paper | `#f5f7fa` | default canvas (cool white) |
 | paper-2 | `#e8edf3` | sunken paper ground |
 | brand | `#085196` | the logo blue: primary dark ground; primary buttons on paper |
-| navy | `#0a1e36` | deep navy of the logo hue: secondary dark ground; hero, approach, footer |
+| navy | `#112b49` | navy of the logo hue: secondary dark ground; hero, approach, footer. `navy-ink` `#0a1e36` is the text colour on azure fills |
 | azure | `#2a9df0` | the globe highlight, the one accent: fills, the figures band, buttons on navy |
 | azure-light / azure-pale | `#8fcbf6` / `#b9def9` | accent text on navy / on brand |
 | GARTS blue | `#085196` / `#5aa2e6` on navy | accent text on paper (7.4:1) and the data colour: maps, charts, contour line work |

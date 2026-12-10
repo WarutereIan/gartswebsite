@@ -137,7 +137,7 @@ function LeadInsight({ item, label }: { item: InsightItem; label: string }) {
         ) : (
           <div className="ground-navy absolute inset-0">
             <ContourField seed={item.seed} peaks={3} rings={10} className="absolute inset-0 h-full w-full text-[color:var(--data)] opacity-60" />
-            <p className="sc-label absolute bottom-5 left-5 text-ink sm:bottom-6 sm:left-6">{item.kindLabel}</p>
+            <p className="sc-label absolute bottom-4 left-4 rounded-sm bg-canvas px-2 py-1 text-ink sm:bottom-5 sm:left-5">{item.kindLabel}</p>
           </div>
         )}
       </div>

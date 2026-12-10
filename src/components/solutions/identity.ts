@@ -31,7 +31,7 @@ export type Ground = "brand" | "navy" | "paper";
 /** Ground canvases for the contrast maths. Must equal --g-paper, --g-paper-2, --g-brand and --g-navy in globals.css (checked by groundCheck.ts). */
 export const GROUND_HEX: Record<Ground | "sunken", string> = {
   brand: "#085196",
-  navy: "#0a1e36",
+  navy: "#112b49",
   paper: "#f5f7fa",
   sunken: "#e8edf3",
 };

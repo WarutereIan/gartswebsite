@@ -26,8 +26,9 @@
   --g-brand: #085196;        /* the logo lettering's blue: primary ground and fills */
   --g-brand-2: #0b5da8;      /* raised surface and hover on the brand ground */
   --g-brand-ink: #062c52;    /* deep blue for text on light accent fills */
-  --g-navy: #0a1e36;         /* deep navy of the same hue: secondary dark ground */
-  --g-navy-2: #112a48;
+  --g-navy: #112b49;         /* navy of the same hue: secondary dark ground */
+  --g-navy-2: #18395c;
+  --g-navy-ink: #0a1e36;     /* deepest navy: text on azure fills (5.7:1) */
   --g-azure: #2a9df0;        /* the globe's bright highlight: the one accent */
   --g-azure-light: #8fcbf6;  /* accent text on navy */
   --g-azure-pale: #b9def9;   /* accent text and fills on the brand ground */
@@ -194,10 +195,10 @@
 @layer components {
 /* Ground families. Restate `color` with the token (taste.md: inherited colour
    is computed on body, so redefining the token alone does not re-ink text). */
-.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfcfd; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-azure); --sc-accent-ink: var(--g-navy); --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-paper { --sc-canvas: var(--g-paper); --sc-surface: #fbfcfd; --sc-ink: var(--g-ink); --sc-ink-soft: var(--g-ink-soft); --sc-accent: var(--g-azure); --sc-accent-ink: var(--g-navy-ink); --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
 .ground-sunken { --sc-canvas: var(--g-paper-2); --sc-surface: var(--g-paper); --sc-ink: var(--g-ink); --sc-ink-soft: #465160; --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); background: var(--sc-canvas); color: var(--sc-ink); }
 .ground-brand { --sc-canvas: var(--g-brand); --sc-surface: var(--g-brand-2); --sc-ink: #eef4fb; --sc-ink-soft: #c9dcef; --sc-accent: var(--g-azure-pale); --sc-accent-ink: var(--g-brand-ink); --accent-text: var(--g-azure-pale); --data: var(--g-azure-pale); --status-error: #ffd0c8; --sc-shadow-color: 212 80% 8%; background: var(--sc-canvas); color: var(--sc-ink); }
-.ground-navy { --sc-canvas: var(--g-navy); --sc-surface: var(--g-navy-2); --sc-ink: #edf2f7; --sc-ink-soft: #a6b5c6; --sc-accent: var(--g-azure); --sc-accent-ink: var(--g-navy); --accent-text: var(--g-azure-light); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 212 60% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
+.ground-navy { --sc-canvas: var(--g-navy); --sc-surface: var(--g-navy-2); --sc-ink: #edf2f7; --sc-ink-soft: #a6b5c6; --sc-accent: var(--g-azure); --sc-accent-ink: var(--g-navy-ink); --accent-text: var(--g-azure-light); --data: var(--g-blue-bright); --status-error: var(--g-error-light); --sc-shadow-color: 212 60% 5%; background: var(--sc-canvas); color: var(--sc-ink); }
 
 :root { --accent-text: var(--g-blue); --data: var(--g-blue); --status-error: var(--g-error); }
   /* Hairlines are mixed from the ground's own ink, so restate them wherever a ground changes --sc-ink. */
