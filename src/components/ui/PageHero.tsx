@@ -5,7 +5,9 @@ import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 /**
  * Inner-page title plate: paper (or a named ground), serif headline,
  * a lede of at most ~30 words, optional actions and aside. Contour line work
- * sits behind on a slow parallax plane.
+ * sits behind on a slow parallax plane. With no aside the title stands alone above the page,
+ * so the title group is centred (client, 2026-12-10); beside an aside it stays flush left.
+ * Set here, not by `lib/centre.ts`, so the title never moves after the page appears.
  */
 export function PageHero({
   title,
@@ -39,11 +41,11 @@ export function PageHero({
       <div className="mx-auto max-w-site px-gutter pb-12 md:pb-16">
         {crumbs ? <Breadcrumbs items={crumbs} /> : null}
         <div className={clsx("mt-10 grid gap-10", aside && "lg:grid-cols-[1.4fr_1fr] lg:items-end")}>
-          <div>
+          <div className={clsx(!aside && "text-center")}>
             {eyebrow ? <p className="sc-label mb-5">{eyebrow}</p> : null}
-            <h1 className={clsx("sc-display", size === "compact" ? "max-w-[22ch] text-t-2xl md:text-t-3xl" : "max-w-[20ch] text-t-3xl md:text-t-4xl")}>{title}</h1>
-            {lede ? <p className="sc-lede mt-7 max-w-measure text-ink-soft">{lede}</p> : null}
-            {actions ? <div className="mt-9 flex flex-wrap gap-3">{actions}</div> : null}
+            <h1 className={clsx("sc-display", !aside && "mx-auto", size === "compact" ? "max-w-[22ch] text-t-2xl md:text-t-3xl" : "max-w-[20ch] text-t-3xl md:text-t-4xl")}>{title}</h1>
+            {lede ? <p className={clsx("sc-lede mt-7 max-w-measure text-ink-soft", !aside && "mx-auto")}>{lede}</p> : null}
+            {actions ? <div className={clsx("mt-9 flex flex-wrap gap-3", !aside && "justify-center")}>{actions}</div> : null}
           </div>
           {aside ? <div>{aside}</div> : null}
         </div>

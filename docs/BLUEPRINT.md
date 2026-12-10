@@ -132,7 +132,7 @@ cuts, never gradients.
   lines at 1024, 1280 and 1440 and three on a phone, in the hero's real width.
   Body 45 to 75 characters a line; `p`, `li`, `dd` and `figcaption` wrap `pretty`.
 - Alignment (client, 2026-12-10): body text is justified only where it measures well.
-  `lib/justify.ts` (run by `AdaptiveJustify` in the root layout) predicts, from the ragged
+  `lib/justify.ts` (run by `AdaptiveAlignment` in the root layout) predicts, from the ragged
   layout, the word gaps justification would give each line, and marks a group of blocks (same
   element and class in one section) `data-justify` when at least 92% of its lines keep gaps
   within 2x a normal space and none passes 2.6x. Measured over 23 pages at 390/768/1024/1440,
@@ -140,6 +140,16 @@ cuts, never gradients.
   of 3-8x and are never justified. Body-size text is hyphenated either way; justified blocks
   wrap plainly (Chrome's `pretty` wrapping breaks justified lines differently). Without JS,
   everything stays flush left.
+- Centring (client, 2026-12-10): what is too short to justify, headings above all, is centred
+  where it measures well. `lib/centre.ts` runs before `justify.ts` and centres:
+  a section heading (with its eyebrow, its paragraphs of up to three lines, its buttons and a
+  lone link line) when it spans the content width and what follows is centred cards, images,
+  logo tiles or a closed question list, never running text; and a grid of cards when every card
+  has one heading, stacks vertically and keeps every text block within four lines and no list
+  of more than two items. Headings of one kind in a section share one decision. Side-column
+  headings, label rows, long paragraphs, lists, fact tables and forms stay flush left, as does
+  a heading above them. Inner-page titles (`PageHero`) are centred statically when there is no
+  aside, so they never move after load.
 
 ### Space, radius, depth
 4px-based scale (`--sc-1 … --sc-11`), fluid section padding (`py-section`,

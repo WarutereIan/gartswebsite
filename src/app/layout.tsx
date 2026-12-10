@@ -4,7 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { ScrollCraftRoot } from "@/components/motion/ScrollCraftRoot";
-import { AdaptiveJustify } from "@/components/layout/AdaptiveJustify";
+import { AdaptiveAlignment } from "@/components/layout/AdaptiveAlignment";
 import { JsonLd, organisationJsonLd } from "@/components/seo/JsonLd";
 import { getCapabilities, getSectors, getSolutions } from "@/lib/content";
 import { SITE } from "@/lib/site";
@@ -62,7 +62,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         </main>
         <SiteFooter />
         <ScrollCraftRoot />
-        <AdaptiveJustify />
+        <AdaptiveAlignment />
       </body>
     </html>
   );

@@ -160,6 +160,16 @@
    because Chrome's pretty wrapping breaks justified lines differently from the measured ones. */
 [data-justify] { text-align: justify; text-wrap: wrap; }
 [data-justify-measure] { text-wrap: wrap; }
+/* Centring decided by measurement (lib/centre.ts): short heading groups that sit above their
+   content, and grids of short cards. Capped measures (max-w-*) are centred with auto margins. */
+[data-centre] { text-align: center; margin-inline: auto; }
+[data-centre-row] { justify-content: center; }
+a[data-centre-row] { display: flex; width: fit-content; margin-inline: auto; }
+[data-centre-card] { text-align: center; }
+[data-centre-card] :is(p, h2, h3, h4) { margin-inline: auto; }
+[data-centre-card] :is(ul, ol, .flex):not(.flex-col) { justify-content: center; }
+[data-centre-card] .inline-flex { margin-inline: auto; justify-content: center; }
+[data-centre-card] > :is(span, img, svg) { margin-inline: auto; }
 
 /* Type roles ---------------------------------------------------------------
    Repeated roles below the display headings, set once on the --sc-t-* ramp so retuning the ramp

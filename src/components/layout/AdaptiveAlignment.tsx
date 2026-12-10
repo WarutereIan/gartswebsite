@@ -2,14 +2,16 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { applyCentre } from "@/lib/centre";
 import { applyJustify } from "@/lib/justify";
 
 /**
- * Justifies body text only where it measures well (see `lib/justify.ts`). Runs after fonts
- * load, again when the viewport width changes, when a disclosure opens and when page content
- * changes (filters, client navigation). Without JS every block simply stays flush left.
+ * Centres short heading groups and card text, then justifies body text, each only where the
+ * layout measures well (see `lib/centre.ts` and `lib/justify.ts`). Centring runs first: what it
+ * centres is no longer a candidate for justification. Runs after fonts load, again when the viewport width changes, when a disclosure opens and when page content
+ * changes (filters, client navigation). Without JS every block keeps its designed alignment.
  */
-export function AdaptiveJustify() {
+export function AdaptiveAlignment() {
   const pathname = usePathname();
 
   useEffect(() => {
@@ -18,7 +20,10 @@ export function AdaptiveJustify() {
     let width = window.innerWidth;
     const run = () => {
       cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(() => applyJustify());
+      frame = requestAnimationFrame(() => {
+        applyCentre();
+        applyJustify();
+      });
     };
     const later = () => {
       window.clearTimeout(timer);
