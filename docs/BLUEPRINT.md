@@ -152,12 +152,13 @@ consultancy homepage in GARTS's grounds and type, components in
    description paragraph, More about us.
 4. `CapabilityGrid` (`#capabilities`, sunken): five capability cards, each
    with a "Learn more" cue, and an All capabilities cell.
-5. `PlatformsSection` (`#solutions`, forest): six `SolutionCard`s, products
-   with real screenshots first, See all platforms and Request a demo.
-6. `WorkGrid` (`#selected-work`): six featured case studies as `ProjectCard`s
+5. `WorkGrid` (`#selected-work`): six featured case studies as `ProjectCard`s
    with sector and capability pills, then See all N projects.
-7. `SectorGrid` (`#sectors`, sunken): six sector cards with photograph,
+6. `SectorGrid` (`#sectors`, sunken): six sector cards with photograph,
    summary and "Explore N projects".
+7. `PlatformsSection` (`#solutions`, forest): six `SolutionCard`s, products
+   with real screenshots first, See all platforms and Request a demo.
+   Placed after work and sectors (client request, 2026-12-10).
 8. `HowWeWork` (`#approach`, midnight): the five approach stages, then Why
    organisations choose GARTS (four reasons written from facts on the site).
 9. `InsightsRow` (`#insights`): the three most recent insights.

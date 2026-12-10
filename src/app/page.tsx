@@ -45,7 +45,7 @@ function websiteJsonLd() {
 /**
  * Home (docs/BLUEPRINT.md §4, "Homepage"): a conventional consultancy
  * homepage in GARTS's own grounds and type. Hero, figures band, who we are,
- * capabilities, platforms, selected work, sectors, approach and reasons,
+ * capabilities, selected work, sectors, platforms, approach and reasons,
  * insights, clients and partners, FAQ, the enquiry band and a contact block.
  */
 export default function HomePage() {
@@ -56,9 +56,9 @@ export default function HomePage() {
       <StatsBand />
       <WhoWeAreIntro />
       <CapabilityGrid />
-      <PlatformsSection />
       <WorkGrid />
       <SectorGrid />
+      <PlatformsSection />
       <HowWeWork />
       <InsightsRow />
       <ClientWall logos={getClientLogos()} showRoles id="clients" />
