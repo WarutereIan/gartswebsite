@@ -164,8 +164,8 @@ Three elevations `shadow-e1/e2/e3`, canvas-tinted.
 - **Contour line work** (`<ContourField seed>`): seeded topographic lines in the
   data colour, the recurring spatial identity.
 - **Mono caps labels** (`.sc-label`) for facts, section eyebrows and meta lines.
-- **Graticule ticks** and the coordinate readout on the homepage hero's survey
-  lens (`SurveyLens`).
+- **Fieldwork in motion** on the homepage hero (`HeroVideo`): a muted loop cut from GARTS's own
+  project photographs, to be replaced by filmed footage when there is some.
 
 ### Components (src/components)
 `layout/` SiteHeader (mega menus), SiteFooter, Wordmark ·
@@ -177,10 +177,18 @@ Three elevations `shadow-e1/e2/e3`, canvas-tinted.
 **Homepage** (`/`, replaced the field atlas on 2026-12-05): a conventional
 consultancy homepage in GARTS's grounds and type, components in
 `src/components/home/`. In order:
-1. `HomeHero` (`#cover`, navy): eyebrow of the five practice areas, the
-   only h1 "Turning knowledge into action.", the lede, See our work (accent)
-   and Start a conversation, the location line, and the survey lens photograph
-   (the LCP image, `fetchPriority="high"`).
+1. `HomeHero` (`#cover`, navy; client, 2026-12-10, after the pattern of a full-width moving
+   picture with an insights band at its foot): the fieldwork photograph (the LCP image,
+   `priority`) under a muted 31-second loop, `public/video/garts-fieldwork.mp4` (720p H.264,
+   2.6 MB, six project photographs with slow pans and crossfades). `HeroVideo` attaches the file
+   only after hydration, never under reduced motion or Save-Data, pauses it off screen and gives
+   it a pause control. A navy shade from the left and the foot keeps the type at 5.6:1 or more
+   over every frame (measured at 390 and 1440). Over it, flush left: the practice-area eyebrow,
+   the only h1 "Turning knowledge into action.", the lede, See our work (accent) and Start a
+   conversation. Along the foot, the insights band: the four newest insights (kind, month,
+   title, "Read more"), four columns from lg, a sideways scroll below. To swap in real footage,
+   replace the file (16:9, muted, about 30 seconds, under 3 MB) and keep the photograph as its
+   first frame.
 2. `StatsBand` (brand): five figures, two per row below lg. Projects, countries,
    sectors and digital solutions are counted from the content files; clients is
    the published `organisation.stats` figure, and the band says so.
@@ -197,7 +205,7 @@ consultancy homepage in GARTS's grounds and type, components in
    Placed after work and sectors (client request, 2026-12-10).
 8. `HowWeWork` (`#approach`, navy): the five approach stages, then Why
    organisations choose GARTS (four reasons written from facts on the site).
-9. `InsightsRow` (`#insights`): the three most recent insights.
+9. `InsightsRow` (`#insights`, "More from the field"): the next three insights after the four in the hero band.
 10. `ClientWall` (`#clients`, with role captions).
 11. `Faq` (`#faq`): native details/summary, FAQPage JSON-LD; answers are
     composed from the content files and await client confirmation.

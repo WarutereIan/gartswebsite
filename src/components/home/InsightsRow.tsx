@@ -6,14 +6,15 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ContourField } from "@/components/ui/ContourField";
 import { KIND_LABEL, slugSeed } from "@/components/insights/data";
 import { isScreen } from "@/components/work/WorkFrame";
+import { HERO_INSIGHTS } from "./HomeHero";
 
 /**
- * Insights: a short introduction with a button on the left, and the three
- * most recent insights as cards on the right (image or contour plate, kind,
- * year, title). Each card has one link.
+ * Insights: a short introduction with a button on the left, and three insights as cards on the
+ * right (image or contour plate, kind, year, title). Each card has one link. The newest ones
+ * are in the band under the hero, so this row takes the next three.
  */
 export function InsightsRow() {
-  const insights = getInsights().slice(0, 3);
+  const insights = getInsights().slice(HERO_INSIGHTS, HERO_INSIGHTS + 3);
 
   return (
     <section id="insights" aria-labelledby="insights-title" className="ground-paper">
@@ -21,7 +22,7 @@ export function InsightsRow() {
         <div>
           <p className="sc-label text-accent-text">Insights</p>
           <h2 id="insights-title" className="sc-display mt-4 max-w-[14ch] text-t-2xl md:text-t-3xl">
-            Latest from the field
+            More from the field
           </h2>
           <p className="mt-5 max-w-measure-caption text-ink-soft">
             Maps, dashboards and updates from our research, GIS and data systems work, published so the evidence can be seen and used beyond the project

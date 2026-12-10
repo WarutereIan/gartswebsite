@@ -1,58 +1,38 @@
 /* =============================================================================
    Homepage. Sections are built from the shared grounds and type roles; this
    file holds only what they cannot express: the hero headline size, the
-   survey lens furniture (SurveyLens.tsx keeps its atlas-* class names), the
-   accent figures band and the FAQ disclosure.
+   shade over the hero's moving picture, the figures band and the FAQ disclosure.
    ========================================================================== */
 
 /* ------------------------------------------------------------------ hero -- */
 .home-hero-title {
-  /* Two lines on desktop: "Turning knowledge / into action." The phrase is
-     about 6em wide, so the size tracks the column width. */
+  /* Two lines on desktop, "Turning knowledge / into action.", over the left of the picture:
+     the phrase is about 8.6em wide, so the measure holds the first two words together. */
   font-size: clamp(3rem, 5.2vw, 5.2rem);
   line-height: 0.96;
-  max-width: 7.4em;
+  max-width: 9.2em;
 }
 @media (max-width: 700px) {
   .home-hero-title { font-size: clamp(2.7rem, 1.6rem + 5.4vw, 3.6rem); }
 }
 
-/* Graticule ticks round the lens photograph: printed plate furniture, inked
-   by the ground so they read on paper and on the dark hero alike. */
-.atlas-graticule::before,
-.atlas-graticule::after {
-  content: "";
-  position: absolute;
-  pointer-events: none;
-  color: var(--sc-ink);
-  opacity: 0.55;
+/* Shade over the moving picture: navy from the left, where the type sits, and from the foot,
+   into the insights band. On narrow screens the type spans the width, so the shade is even.
+   Measured over every frame of the loop: the label, headline and lede keep 4.5:1 or more. */
+.hero-shade {
+  background:
+    linear-gradient(to top, rgb(10 30 54 / 0.85) 0%, rgb(10 30 54 / 0) 45%),
+    linear-gradient(to right, rgb(10 30 54 / 0.86) 0%, rgb(10 30 54 / 0.74) 42%, rgb(10 30 54 / 0.25) 72%, rgb(10 30 54 / 0.08) 100%);
 }
-.atlas-graticule::before {
-  inset: -10px 0 auto 0;
-  height: 7px;
-  background: repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 10%) left / calc(100% + 1px) 100% no-repeat;
+@media (max-width: 47.99rem) {
+  .hero-shade { background: linear-gradient(to top, rgb(10 30 54 / 0.9) 0%, rgb(10 30 54 / 0.7) 55%, rgb(10 30 54 / 0.6) 100%); }
 }
-.atlas-graticule::after {
-  inset: 0 auto 0 -10px;
-  width: 7px;
-  background: repeating-linear-gradient(to bottom, currentColor 0 1px, transparent 1px 10%) top / 100% calc(100% + 1px) no-repeat;
+@media (forced-colors: active) {
+  .hero-shade { background: Canvas; }
 }
-.atlas-lens__frame { box-shadow: var(--sc-e2); }
-/* Without JS there is no index, so the claim and its key are not shown. */
-html:not(.js) .atlas-lens__live { display: none; }
-.atlas-lens__handle { touch-action: none; will-change: transform; }
-.atlas-lens:focus-visible { outline-offset: 6px; }
-.atlas-lens[data-mode="lens"] .atlas-lens__frame { touch-action: pan-y; }
-.atlas-chip {
-  font-family: var(--sc-font-mono);
-  font-weight: 600;
-  font-size: var(--sc-t-xs);
-  letter-spacing: var(--sc-track-wide);
-  text-transform: uppercase;
-  background: var(--g-paper);
-  color: var(--g-ink);
-  padding: 0.25rem 0.5rem;
-}
+
+/* Insights band: a thin scrollbar while it scrolls sideways (below lg). */
+.hero-insights { scrollbar-width: thin; scrollbar-color: var(--sc-hairline-strong) transparent; }
 
 /* ---------------------------------------------------------- figures band -- */
 /* Colours come from .ground-brand (the logo blue) on the section itself. */
