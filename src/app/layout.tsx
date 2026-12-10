@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Quicksand, Open_Sans } from "next/font/google";
+import { Source_Serif_4, Libre_Franklin } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -9,9 +9,10 @@ import { getCapabilities, getSectors, getSolutions } from "@/lib/content";
 import { SITE } from "@/lib/site";
 import { TWITTER_SITE } from "@/lib/seo";
 
-// The two faces of the original gartsafrica.com: Quicksand for headings, Open Sans for text.
-const display = Quicksand({ subsets: ["latin"], weight: "variable", variable: "--font-quicksand", display: "swap" });
-const text = Open_Sans({ subsets: ["latin"], weight: "variable", variable: "--font-open-sans", display: "swap" });
+// Source Serif 4 for headings and ledes; Libre Franklin, the gothic of the logo's tagline, for text.
+// The opsz axis gives large headings the finer display cut; without it every size uses the text cut.
+const display = Source_Serif_4({ subsets: ["latin"], weight: "variable", axes: ["opsz"], variable: "--font-source-serif", display: "swap" });
+const text = Libre_Franklin({ subsets: ["latin"], weight: "variable", variable: "--font-libre-franklin", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

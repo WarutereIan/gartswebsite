@@ -96,11 +96,15 @@ cuts, never gradients.
   from `globals.css`.
 
 ### Type
-- The two faces of the original gartsafrica.com (changed 2026-12-10 at the client's request):
-  - Display and headings: **Quicksand** (variable; headings 600, ledes 400). No italic: emphasis
-    inside a headline is carried by weight.
-  - Text, UI and labels: **Open Sans** (variable). `.sc-label` is Open Sans 600, uppercase and
-    tracked; figures use tabular numerals (`.sc-nums`).
+- Two faces, chosen by the client on 2026-12-10 (replacing Quicksand + Open Sans from the
+  original site):
+  - Display and headings: **Source Serif 4** (variable weight; headings 600, ledes 400). Only the
+    roman is loaded: emphasis inside a headline is carried by weight.
+  - Text, UI and labels: **Libre Franklin** (variable), the Franklin gothic of the logo's
+    tagline. `.sc-label` is Libre Franklin 600, uppercase and tracked; figures use tabular
+    numerals (`.sc-nums`).
+  - `titleSize.ts` holds measured Source Serif 4 600 advance widths: re-measure if the display
+    face, weight or tracking changes.
 - Logo: the original horizontal lockup (`2019_09_logo-garts-1`, globe, "GARTS" and the tagline
   "GeoAnalytics Research & Technology Solutions"), in `Wordmark.tsx`. Dark grounds use a recoloured
   copy whose lettering is light.

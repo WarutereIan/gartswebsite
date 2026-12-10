@@ -8,24 +8,28 @@
  * desktop and three on a phone wins; titles too long for any step get the smallest.
  */
 
-/** Advance widths of Quicksand 600 in em, measured in the browser at the hero's tracking (-0.015em). */
+/**
+ * Advance widths of Source Serif 4 600 in em, measured in the browser at 44px with optical sizing on
+ * and the hero's tracking (-0.012em). The opsz axis narrows the face as it grows (lowercase is about
+ * 3% wider at 32px and 4% narrower at 64px), so SAFETY below also covers the smaller phone sizes.
+ */
 const ADVANCE: Record<string, number> = {
-  " ": 0.263, "!": 0.225, "\"": 0.399, "&": 0.684, "'": 0.191, "(": 0.348, ")": 0.348, ",": 0.233,
-  "-": 0.379, ".": 0.211, "/": 0.538, ":": 0.229, ";": 0.247, "?": 0.498,
-  "0": 0.593, "1": 0.368, "2": 0.549, "3": 0.518, "4": 0.553, "5": 0.551, "6": 0.533, "7": 0.522, "8": 0.53,
-  "9": 0.55,
-  A: 0.627, B: 0.639, C: 0.621, D: 0.701, E: 0.556, F: 0.548, G: 0.681, H: 0.704, I: 0.252, J: 0.544,
-  K: 0.647, L: 0.537, M: 0.807, N: 0.718, O: 0.746, P: 0.586, Q: 0.747, R: 0.666, S: 0.57, T: 0.604,
-  U: 0.693, V: 0.659, W: 0.936, X: 0.624, Y: 0.569, Z: 0.632,
-  a: 0.606, b: 0.606, c: 0.504, d: 0.606, e: 0.567, f: 0.396, g: 0.618, h: 0.565, i: 0.214, j: 0.258,
-  k: 0.543, l: 0.242, m: 0.904, n: 0.575, o: 0.602, p: 0.606, q: 0.606, r: 0.403, s: 0.463, t: 0.371,
-  u: 0.566, v: 0.536, w: 0.748, x: 0.471, y: 0.566, z: 0.467,
+  " ": 0.198, "!": 0.274, "\"": 0.363, "&": 0.682, "'": 0.186, "(": 0.334, ")": 0.334, ",": 0.264,
+  "-": 0.297, ".": 0.264, "/": 0.323, ":": 0.264, ";": 0.264, "?": 0.392,
+  "0": 0.489, "1": 0.489, "2": 0.489, "3": 0.489, "4": 0.489, "5": 0.489, "6": 0.489, "7": 0.489,
+  "8": 0.489, "9": 0.489,
+  A: 0.625, B: 0.579, C: 0.58, D: 0.654, E: 0.55, F: 0.525, G: 0.623, H: 0.717, I: 0.335, J: 0.344,
+  K: 0.635, L: 0.533, M: 0.833, N: 0.672, O: 0.655, P: 0.546, Q: 0.655, R: 0.628, S: 0.487, T: 0.58,
+  U: 0.67, V: 0.622, W: 0.912, X: 0.618, Y: 0.595, Z: 0.517,
+  a: 0.477, b: 0.554, c: 0.452, d: 0.541, e: 0.472, f: 0.326, g: 0.494, h: 0.569, i: 0.278, j: 0.266,
+  k: 0.531, l: 0.28, m: 0.855, n: 0.57, o: 0.519, p: 0.553, q: 0.528, r: 0.41, s: 0.403, t: 0.314,
+  u: 0.555, v: 0.48, w: 0.727, x: 0.489, y: 0.483, z: 0.426,
 };
 const FALLBACK_ADVANCE = 0.6;
 /** Width of "0" (1ch) in the display face, before tracking. */
-const CH = 0.608;
-/** Sub-pixel rounding. The table has no kerning, which only tightens a line, so the estimate errs long. */
-const SAFETY = 0.99;
+const CH = 0.501;
+/** Optical-size drift and sub-pixel rounding. The table has no kerning, which only tightens a line, so the estimate errs long. */
+const SAFETY = 0.97;
 /** Desktop widths the two-line rule is checked at (lg and up, where the large steps apply). */
 const REFERENCE_VW = [1024, 1280, 1440];
 /** A common phone width: there the title may take three lines, never more (a quarter of the screen). */

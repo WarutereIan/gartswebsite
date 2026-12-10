@@ -41,7 +41,7 @@ export function PageHero({
         <div className={clsx("mt-10 grid gap-10", aside && "lg:grid-cols-[1.4fr_1fr] lg:items-end")}>
           <div>
             {eyebrow ? <p className="sc-label mb-5">{eyebrow}</p> : null}
-            <h1 className={clsx("sc-display", size === "compact" ? "max-w-[22ch] text-t-2xl md:text-t-3xl" : "max-w-[18ch] text-t-3xl md:text-t-4xl")}>{title}</h1>
+            <h1 className={clsx("sc-display", size === "compact" ? "max-w-[22ch] text-t-2xl md:text-t-3xl" : "max-w-[20ch] text-t-3xl md:text-t-4xl")}>{title}</h1>
             {lede ? <p className="sc-lede mt-7 max-w-measure text-ink-soft">{lede}</p> : null}
             {actions ? <div className="mt-9 flex flex-wrap gap-3">{actions}</div> : null}
           </div>

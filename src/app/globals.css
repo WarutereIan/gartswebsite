@@ -15,8 +15,8 @@
    mark) is kept as the data colour for maps and charts so the brand stays
    recognisable.
 
-   Two families, both from the original gartsafrica.com: Quicksand for headings
-   and Open Sans for everything else, labels included.
+   Two families: Source Serif 4 for headings and ledes, Libre Franklin (the
+   gothic of the logo's tagline) for everything else, labels included.
    ========================================================================== */
 
 :root {
@@ -46,20 +46,20 @@
   --sc-accent-ink: var(--g-forest-ink);
   --sc-shadow-color: 150 30% 12%;
 
-  /* The original gartsafrica.com faces: Quicksand (headings) and Open Sans (text). Labels, which
-     the vendored kit sets in a mono, use Open Sans too, so the site carries only the two faces. */
-  --sc-font-display: var(--font-quicksand), "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --sc-font-text: var(--font-open-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --sc-font-mono: var(--font-open-sans), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  /* Source Serif 4 (headings, ledes) over Libre Franklin (text). Labels, which the vendored kit
+     sets in a mono, use Libre Franklin too, so the site carries only the two faces. */
+  --sc-font-display: var(--font-source-serif), "Iowan Old Style", Georgia, serif;
+  --sc-font-text: var(--font-libre-franklin), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sc-font-mono: var(--font-libre-franklin), "Helvetica Neue", Helvetica, Arial, sans-serif;
 
-  /* Quicksand is a wide, rounded geometric face: the vendored ramp and tracking assume a narrow
-     display face, so the display steps are smaller, tracking is near zero and leading is opened. */
+  /* The vendored ramp assumes a condensed display face. Source Serif 4 is a normal-width text
+     serif, so the display steps are smaller, tracking is light and leading is a little open. */
   --sc-t-xl:   clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem);
   --sc-t-2xl:  clamp(1.75rem, 1.4rem + 1.7vw, 2.7rem);
   --sc-t-3xl:  clamp(2.2rem, 1.6rem + 2.9vw, 3.9rem);
   --sc-t-4xl:  clamp(2.5rem, 1.6rem + 4.4vw, 5.25rem);
-  --sc-track-tight:  -0.015em;
-  --sc-track-snug:   -0.01em;
+  --sc-track-tight:  -0.012em;
+  --sc-track-snug:   -0.006em;
   --sc-track-normal: 0em;
   --sc-track-wide:   0.1em;
   --sc-leading-none: 1.06;
@@ -223,11 +223,11 @@ html:not(.js) [data-sc-in],
 html:not(.js) [data-sc-stagger] > * { opacity: 1; transform: none; }
 html:not(.js) [data-sc-cue] { opacity: 1; }
 
-/* Headings in Quicksand semibold, as on the original site. Quicksand has no italic: an <em> in a
-   heading is carried by weight instead of a synthesised slant. */
+/* Headings in Source Serif 4 semibold. Only the roman is loaded: an <em> in a heading is carried
+   by weight instead of a synthesised slant. */
 .sc-display, .font-display { font-weight: 600; font-synthesis: none; }
 .sc-display em, .font-display em { font-style: normal; font-weight: 700; }
-/* Labels: the kit's mono role, set in Open Sans semibold. */
+/* Labels: the kit's mono role, set in Libre Franklin semibold. */
 .sc-label { font-weight: 600; }
 
 /* Light text on dark grounds needs compensation (taste.md). */
