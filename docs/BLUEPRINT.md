@@ -179,11 +179,11 @@ consultancy homepage in GARTS's grounds and type, components in
 `src/components/home/`. In order:
 1. `HomeHero` (`#cover`, navy; client, 2026-12-10, after the pattern of a full-width moving
    picture with an insights band at its foot): the fieldwork photograph (the LCP image,
-   `priority`) under a muted 31-second loop, `public/video/garts-fieldwork.mp4` (720p H.264,
-   2.6 MB, six project photographs with slow pans and crossfades). `HeroVideo` attaches the file
+   `priority`) under a muted 24-second loop, `public/video/garts-fieldwork.mp4` (720p H.264,
+   2.3 MB, six project photographs, 5 s each with slow pans and 1.2 s crossfades). `HeroVideo` attaches the file
    only after hydration, never under reduced motion or Save-Data, and pauses it off screen;
    it has no control (client: it should run like an animated image; an animated GIF of the same
-   loop weighed 94 MB at 960px against 2.6 MB for the video, so it stays a video). A navy shade from the left and the foot keeps the type at 5.6:1 or more
+   31 s loop weighed 94 MB at 960px against 2.6 MB for the video, so it stays a video). A navy shade from the left and the foot keeps the type at 5.6:1 or more
    over every frame (measured at 390 and 1440). Over it, flush left: the practice-area eyebrow,
    the only h1 "Turning knowledge into action.", the lede, See our work (accent) and Start a
    conversation. Along the foot, the insights band, tightly padded: the four newest insights
